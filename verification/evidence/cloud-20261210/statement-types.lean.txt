@@ -1,0 +1,142 @@
+import Core.Solution
+import Solution
+
+set_option autoImplicit false
+
+/-! Full-type consumers of the frozen statement contracts. -/
+
+
+section Core
+
+open KM MeasureTheory Filter Finset Set
+open scoped ENNReal NNReal Topology BigOperators
+open KM.ScalingLimit
+namespace KMPaperCheck
+open KM.PrefixProbability KM.TorusCharacteristic
+
+example : (∀ (R : Rates) (hA : AdmissibleRates R) (n : ℕ)
+    (t : ℝ) (ht : 0 ≤ t) (x : Chamber R.lattice (n+1)) (y : Chamber R.lattice n),
+  ∃ c : ℝ, HasSum (fun z => kmDet R false t x z * linkUp R z y) c ∧
+      HasSum (fun z => linkUp R x z * kmDet R true t z y) c) := @KMPaperCheck.theorem11_up_real
+
+example : (∀ (R : Rates) (hA : AdmissibleRates R) (n : ℕ)
+    (t : ℝ) (ht : 0 ≤ t) (x y : Chamber R.lattice n),
+  ∃ c : ℝ, HasSum (fun z => kmDet R true t x z * linkSame R z y) c ∧
+      HasSum (fun z => linkSame R x z * kmDet R false t z y) c) := @KMPaperCheck.theorem11_same_real
+
+example : (∀ (R : Rates) (hL : R.lattice = .halfLine) (hR : PositiveRates R)
+    (w : Measure ℝ) (hw : SpectralMeasureSpec R w) (hc : IsCompact w.support),
+  (∀ t : ℝ, 0 ≤ t → ∃! μ : Measure InfiniteState, PackedLaw R t μ) ∧
+      ∀ t : ℝ, 0 ≤ t → ∀ r : ℝ, GoodRadius w r →
+        ∀ μ : Measure InfiniteState, PackedLaw R t μ → Correlations μ (kernel R w t r)) := @KMPaperCheck.theorem13_compact
+
+example : (∀ (R : Rates) (hA : AdmissibleRates R) (t : ℝ) (ht : 0 ≤ t)
+    (x y : Site R.lattice),
+  (∑' z : Site R.lattice, if z ≤ y then transitionMass R false t x z else 0) =
+    (∑' z : Site R.lattice, if x ≤ z then transitionMass R true t y z else 0)) := @KMPaperCheck.lemma21
+
+example : (∀ (R : Rates), R.lattice = .halfLine → PositiveRates R →
+    ∀ (w : Measure ℝ), SpectralMeasureSpec R w → IsCompact w.support →
+    ∀ (r : ℝ), GoodRadius w r →
+    ∀ (τ η : ℝ), 0 < τ → 0 < η → ∀ z z' : Point,
+      Tendsto (fun N : ℕ => KM.kernel R w ((N : ℝ) * τ) r
+          (shiftPoint (displacement η N) z) (shiftPoint (displacement η N) z'))
+        atTop (𝓝 (correctedKernel R w (η/τ) z z'))) := @KMPaperCheck.theorem14_and_105
+
+example : (∀ {Index : ℕ → Type*}
+    (B : PositiveTorusBasis Index) {F : EventuallyUnit → ℂ}
+    (hF : F ∈ torusMixtureClass B) (p : PMF (Index 0))
+    (hfactor : ∀ n z, F (insertPrefix n z) = ∏ i, mixture B 0 p (fun _ => z i)),
+  F ∈ (torusMixtureClass B).extremePoints ℝ) := @KMPaperCheck.proposition112
+
+example : (∀ {R : Rates} {w : Measure ℝ} (hR : PositiveRates R)
+    (hL : R.lattice = .halfLine) (hw : SpectralMeasureSpec R w)
+    (hc : IsCompact w.support) {τ η : ℝ} (hτ : 0 < τ) (hη : 0 < η),
+  ∃! μ : ProbabilityMeasure (Point → Bool),
+      (∀ (k : ℕ) (z : Fin k → Point), Function.Injective z →
+        ((μ : Measure (Point → Bool)).real {ω | ∀ i, ω (z i) = true} : ℂ) =
+          (Matrix.of fun i j => correctedKernel R w (η / τ) (z i) (z j)).det) ∧
+      Tendsto (scaledPackedOccupation (CompactPaths.environment hR hL hw hc) τ η)
+        atTop (@nhds _ occupationWeakTopology μ) ∧
+      (∀ᵐ ω ∂(μ : Measure (Point → Bool)), InterlacingConfiguration ω)) := @KMPaperCheck.scaling_weak
+
+example : (∀ {R : Rates} {w : Measure ℝ} (hR : PositiveRates R)
+    (hL : R.lattice = .halfLine) (hw : SpectralMeasureSpec R w)
+    {α : ℝ} {μ : Measure (Point → Bool)} [IsProbabilityMeasure μ]
+    (hμ : ∀ (k : ℕ) (z : Fin k → Point), Function.Injective z →
+      (μ.real {ω | ∀ i, ω (z i) = true} : ℂ) =
+        (Matrix.of fun i j => correctedKernel R w α (z i) (z j)).det)
+    (l : Level) {k : ℕ} (z : Fin k → ℕ) (hz : Function.Injective z),
+  ((μ.real {ω | ∀ i, ω (l, z i) = true} : ℂ) =
+      (Matrix.of fun i j => (singleLevelParticleKernel R w α l (z i) (z j) : ℂ)).det) ∧
+    ((μ.real {ω | ∀ i, ω (l, z i) = false} : ℂ) =
+      (Matrix.of fun i j => (singleLevelHoleKernel R w α l (z i) (z j) : ℂ)).det)) := @KMPaperCheck.remark106
+
+
+end KMPaperCheck
+end Core
+
+
+section Extended
+
+open KM MeasureTheory Filter Finset Set
+open scoped ENNReal NNReal Topology BigOperators
+open KM.GeneralGibbs KM.ScalingLimit KM.CoherentFactorLaw KM.CoherentFactorKernel
+open KM.FactorizationExtremality KM.Remark114 KM.CoherentSpectralMass KM.HalfLineChambers
+open DetStructures (CountingProbability)
+namespace KMPaperCheck
+
+example : (∀ (L : Lattice) (n : ℕ) (D : Increasing L n), D.Compatible →
+    ∀ w : Chamber L (n+1) → ℝ, CountingProbability w →
+      ∃ μ : Measure (ArrayPath L .increasing (n+1)),
+        IsProbabilityMeasure μ ∧ ArrayPathFDD μ D.freeRates (D.legalGibbsMass w) ∧
+        RowPathFDD μ (D.legalGibbsMass w) (fun a => ((increasingStateEquiv L n).symm a).row 0)
+          (bottomKernel D.bottom) ∧
+        (∀ i : Fin n, RowPathFDD μ (D.legalGibbsMass w)
+          (fun a => ((increasingStateEquiv L n).symm a).row i.succ) (D.up i).upperKernel) ∧
+        ∀ (T : ℝ), 0 < T → ∀ a : LegalState L .increasing (n+1),
+          μ {f | PathSpace.eval T f = a} =
+            ENNReal.ofReal (D.legalGibbsMass (evolveTop w D.topKernel T) a)) := @KMPaperCheck.proposition36
+
+example : (∀ (L : Lattice) (n : ℕ) (D : Alternating L n), D.Compatible →
+    ∀ w : Chamber L (n+1) → ℝ, CountingProbability w →
+      ∃ μ : Measure (ArrayPath L .alternating (2*n+1)),
+        IsProbabilityMeasure μ ∧ ArrayPathFDD μ D.freeRates (D.legalGibbsMass w) ∧
+        RowPathFDD μ (D.legalGibbsMass w) (fun a => ((alternatingStateEquiv L n).symm a).odd 0)
+          (bottomKernel D.bottom) ∧
+        (∀ i : Fin n, RowPathFDD μ (D.legalGibbsMass w)
+          (fun a => ((alternatingStateEquiv L n).symm a).even i) (D.same i).upperKernel) ∧
+        (∀ i : Fin n, RowPathFDD μ (D.legalGibbsMass w)
+          (fun a => ((alternatingStateEquiv L n).symm a).odd i.succ) (D.up i).upperKernel) ∧
+        ∀ (T : ℝ), 0 < T → ∀ a : LegalState L .alternating (2*n+1),
+          μ {f | PathSpace.eval T f = a} =
+            ENNReal.ofReal (D.legalGibbsMass (evolveTop w D.topKernel T) a)) := @KMPaperCheck.proposition38
+
+example : (∀ {R : Rates} (hL : R.lattice = .halfLine) (hA : AdmissibleRates R)
+    {w : Measure ℝ} (hw : SpectralMeasureSpec R w) (hc : IsCompact w.support)
+    (t : ℝ) (ht : 0 ≤ t) {m : ℕ} (α : Fin m → ℝ) (hα : SourceRange R α),
+  let P := ofSourceRange hA.1 hL hw hc t ht α hα
+    let p := factorPolynomial (List.ofFn α)
+    ∃! μ : Measure InfiniteState, LawSpec hL (w := w) P μ ∧
+      Correlations μ (paperFiniteKernel R w t p) ∧
+      ∀ r : ℝ, SeparatedRadius w t p r → Correlations μ (contourKernel R w t p r)) := @KMPaperCheck.theorem104
+
+example : (∀ {R : Rates} (hL : R.lattice = .halfLine)
+    (hA : AdmissibleRates R) {w : Measure ℝ} (hw : SpectralMeasureSpec R w)
+    {Iplus : ℝ} (hI : 0 < Iplus) (hS : w.support ⊆ Icc 0 Iplus)
+    (hP : LaurentPositive R hL Iplus) (t : ℝ) (ht : 0 ≤ t)
+    (p : Polynomial ℝ) (h₀ : p.eval 0 = 1)
+    (hn : ∀ n y, 0 ≤ mass R hL false w (fun x => Real.exp (-t*x)*p.eval x) n y),
+  (fun n ν => mass R hL false w (fun x => Real.exp (-t*x)*p.eval x) n
+      (sourceOrdered R hL ν)) ∈ (originalCoherentClass hA.1 hL).extremePoints ℝ) := @KMPaperCheck.remark114
+
+example : (∀ {R : Rates} (hL : R.lattice = .halfLine)
+    (hA : AdmissibleRates R) {w : Measure ℝ} (hw : SpectralMeasureSpec R w)
+    {Iplus : ℝ} (hI : 0 < Iplus) (hS : w.support ⊆ Icc 0 Iplus)
+    (hP : LaurentPositive R hL Iplus) (P : CoherentFactorLaw.Parameters R),
+  (fun n ν => mass R hL false w (CoherentFactorLaw.multiplier P) n
+      (sourceOrdered R hL ν)) ∈ (originalCoherentClass hA.1 hL).extremePoints ℝ) := @KMPaperCheck.remark114_factor
+
+
+end KMPaperCheck
+end Extended

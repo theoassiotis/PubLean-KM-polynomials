@@ -1,0 +1,1966 @@
+✔ [2814/2829] Built KM.Rates (2.2s)
+✔ [2815/2834] Built DetStructures.Basic (2.2s)
+✔ [2816/2834] Built KM.Geometry (1.3s)
+✔ [2818/2834] Built DetStructures.Statements (1.9s)
+✔ [2819/2834] Built KM.Spectral (1.8s)
+✔ [2820/2834] Built KM.Semigroups (1.8s)
+✔ [2821/2834] Built DetStructures.EynardMehta.ExtendedKernel (2.1s)
+✔ [2822/2835] Built DetStructures.KarlinMcGregor.Delta (2.3s)
+✔ [2823/2835] Built KM.Dynamics (2.1s)
+✔ [2824/2836] Built DetStructures.KarlinMcGregor.CauchyBinet (1.9s)
+✔ [2825/2836] Built KM.Statements (1.7s)
+✔ [2826/2836] Built DetStructures.EynardMehta.GenericCauchyBinet (1.0s)
+✔ [2828/2838] Built DetStructures.EynardMehta.Bordered (2.0s)
+✔ [2829/2838] Built DetStructures.Uniformization (13s)
+✔ [2831/2841] Built DetStructures.EynardMehta.VirtualChain (2.1s)
+✔ [2833/2855] Built DetStructures.EynardMehta.FiniteBiorthogonal (2.0s)
+✔ [2845/2859] Built DetStructures.EynardMehta.VirtualGenerating (2.2s)
+✔ [2846/2859] Built DetStructures.EynardMehta.PrincipalMinors (2.1s)
+✔ [2847/2862] Built DetStructures.EynardMehta.Coefficients (1.9s)
+✔ [2848/2865] Built DetStructures.EynardMehta.BlockTransfer (2.2s)
+✔ [2850/2865] Built DetStructures.EynardMehta.FinitePointProcess (1.7s)
+✔ [2851/2865] Built DetStructures.EynardMehta.BlockHistory (1.0s)
+✔ [2854/2865] Built DetStructures.EynardMehta.VirtualFredholm (1.8s)
+✔ [2855/2867] Built DetStructures.EynardMehta.VirtualCorrelations (1.7s)
+✔ [2856/2867] Built DetStructures.EynardMehta.TestPoints (1.7s)
+✔ [2858/2867] Built DetStructures.Uniformization.Semigroup (13s)
+✔ [2859/2869] Built DetStructures.Path.Interpolation (1.8s)
+✔ [2860/2869] Built DetStructures.Uniformization.Generator (2.3s)
+✔ [2861/2873] Built DetStructures.Harmonic (1.0s)
+✔ [2862/2873] Built DetStructures.Uniformization.Lumping (1.7s)
+✔ [2863/2873] Built DetStructures.Uniformization.FiniteTruncation (1.9s)
+✔ [2864/2873] Built DetStructures.Uniformization.BirthTruncation (1.8s)
+✔ [2865/2873] Built DetStructures.Patterns (2.4s)
+✔ [2866/2875] Built DetStructures.Uniformization.BoundsIndependence (2.1s)
+✔ [2867/2875] Built DetStructures.Projection (1.6s)
+✔ [2869/2875] Built DetStructures.KarlinMcGregor.FiniteSemigroup (2.1s)
+✔ [2871/2875] Built DetStructures.KarlinMcGregor.MinorSemigroup (2.4s)
+ℹ [2872/2962] Built KM.ReuseCheck (1.9s)
+info: KM/ReuseCheck.lean:58:0: 'KM.Reuse.finiteVirtualCorrelations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ReuseCheck.lean:59:0: 'KM.Reuse.finiteCompoundExponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ReuseCheck.lean:60:0: 'KM.Reuse.finiteFredholm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ReuseCheck.lean:61:0: 'KM.Reuse.finiteInclusionCorrelations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ReuseCheck.lean:62:0: 'KM.Reuse.positiveTonelli' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ReuseCheck.lean:63:0: 'KM.Reuse.uniformizedRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3213/3277] Built DetStructures.Path.PoissonClock.Definitions (1.5s)
+✔ [3271/3281] Built DetStructures.Path.PoissonClock.Probability (1.9s)
+✔ [3272/3281] Built DetStructures.Path.PoissonClock.Erlang.Integral (2.1s)
+✔ [3273/3281] Built DetStructures.Gibbs.Tower (11s)
+✔ [3274/3284] Built DetStructures.Path.PoissonClock.Erlang (2.1s)
+✔ [3275/3285] Built DetStructures.MarkovFunctions.Path (1.7s)
+✔ [3276/3285] Built DetStructures.Path.PoissonClock.Marginal (1.6s)
+✔ [3277/3286] Built DetStructures.Path.PoissonClock.Erlang.Memoryless (2.0s)
+✔ [3278/3286] Built DetStructures.Path.Discrete (2.2s)
+✔ [3279/3286] Built DetStructures.Path.PoissonClock.FDD (2.1s)
+✔ [3280/3286] Built DetStructures.Path.ProductSemigroup (2.2s)
+✔ [3281/3290] Built DetStructures.Path.Discrete.FDD (1.0s)
+⚠ [3282/3290] Built DetStructures.Path.Continuous (1.8s)
+warning: DetStructures/Path/Continuous.lean:67:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: DetStructures/Path/Continuous.lean:78:0: automatically included section variable(s) unused in theorem `DetStructures.Path.timeState_survival_iff`:
+  [Countable α]
+  [MeasurableSpace α]
+  [MeasurableSingletonClass α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Countable α] [MeasurableSpace α] [MeasurableSingletonClass α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DetStructures/Path/Continuous.lean:96:46: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+✔ [3283/3290] Built DetStructures.Path.Continuous.FDD.Algebra (1.8s)
+✔ [3284/3290] Built DetStructures.SpectralAlgebra (1.6s)
+⚠ [3285/3293] Built DetStructures.Path.Survival (1.6s)
+warning: DetStructures/Path/Survival.lean:67:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [3286/3323] Built DetStructures.Path.Hitting (2.2s)
+✔ [3287/3339] Built DetStructures.KarlinMcGregor.Scan (2.5s)
+✔ [3289/3339] Built DetStructures.MarkovFunctions.Projection (2.3s)
+✔ [3290/3339] Built KM.RateLemmas (1.0s)
+ℹ [3291/3339] Built KM.SiegmundGenerator (2.3s)
+info: KM/SiegmundGenerator.lean:28:0: 'KM.generatorSiegmund' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3292/3339] Built KM.DiscreteDuality (2.3s)
+✔ [3293/3339] Built KM.Graphical.Arrows (2.3s)
+✔ [3294/3339] Built KM.Graphical.CoalescingMaps (2.3s)
+ℹ [3295/3346] Built KM.DiscreteCadlag (1.8s)
+info: KM/DiscreteCadlag.lean:217:0: 'KM.DiscreteCadlag.measurable_rightDecode' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/DiscreteCadlag.lean:218:0: 'KM.DiscreteCadlag.rightDecode_cadlag_ratTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/DiscreteCadlag.lean:219:0: 'KM.DiscreteCadlag.rightDecode_isCadlag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/DiscreteCadlag.lean:220:0: 'KM.DiscreteCadlag.cadlag_ratTrace_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/DiscreteCadlag.lean:221:0: 'KM.DiscreteCadlag.cadlag_ext_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/DiscreteCadlag.lean:222:0: 'KM.DiscreteCadlag.measurable_decodeCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/DiscreteCadlag.lean:223:0: 'KM.DiscreteCadlag.decodeCoordinates_isCadlag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/DiscreteCadlag.lean:224:0: 'KM.DiscreteCadlag.decodeCoordinates_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3296/3350] Built DetStructures.KarlinMcGregor.Generator (2.3s)
+✔ [3297/3350] Built DetStructures.MarkovFunctions.Evolution (2.1s)
+✔ [3298/3350] Built KM.PolynomialLemmas (3.2s)
+ℹ [3299/3350] Built KM.UniformizationClock (3.9s)
+info: KM/UniformizationClock.lean:356:0: 'KM.UniformizationClock.Kernel.binomial_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/UniformizationClock.lean:357:0: 'KM.UniformizationClock.expSeries_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/UniformizationClock.lean:358:0: 'KM.UniformizationClock.poissonEvolution_lazify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/UniformizationClock.lean:359:0: 'KM.UniformizationClock.clock_thinning' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/UniformizationClock.lean:360:0: 'KM.UniformizationClock.natural_clock_thinning' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3300/3350] Built KM.Graphical.ClockRegularity (2.1s)
+ℹ [3301/3350] Built KM.DiscreteCadlagOscillation (1.7s)
+info: KM/DiscreteCadlagOscillation.lean:424:0: 'KM.DiscreteCadlagOscillation.measurableSet_finiteOscillation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/DiscreteCadlagOscillation.lean:425:0: 'KM.DiscreteCadlagOscillation.finiteOscillation_goodTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/DiscreteCadlagOscillation.lean:426:0: 'KM.DiscreteCadlagOscillation.finiteOscillation_decode_isCadlag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/DiscreteCadlagOscillation.lean:427:0: 'KM.DiscreteCadlagOscillation.measurableSet_regularTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/DiscreteCadlagOscillation.lean:428:0: 'KM.DiscreteCadlagOscillation.cadlag_ratTrace_finiteOscillation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/DiscreteCadlagOscillation.lean:429:0: 'KM.DiscreteCadlagOscillation.regularTrace_iff_existsUnique_cadlag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/DiscreteCadlagOscillation.lean:430:0: 'KM.DiscreteCadlagOscillation.measurable_decodePath' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/DiscreteCadlagOscillation.lean:431:0: 'KM.DiscreteCadlagOscillation.decodePath_rationalTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/DiscreteCadlagOscillation.lean:432:0: 'KM.DiscreteCadlagOscillation.map_decodePath_rationalTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/DiscreteCadlagOscillation.lean:433:0: 'KM.DiscreteCadlagOscillation.map_rationalTrace_decodePath' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3302/3350] Built KM.Graphical.FiniteFlow (2.6s)
+✔ [3303/3350] Built DetStructures.Intertwining.CauchyBinet (1.7s)
+✔ [3305/3351] Built DetStructures.Path.IndependentTransitions (1.7s)
+✔ [3306/3351] Built DetStructures.MarkovFunctions (1.9s)
+✔ [3307/3354] Built KM.SpectralBounds (2.3s)
+✔ [3308/3354] Built KM.Graphical.DualEnvironment (1.9s)
+✔ [3310/3354] Built KM.PolynomialBasis (1.8s)
+✔ [3311/3354] Built DetStructures.Path.ProcessIndependence (2.1s)
+✔ [3312/3354] Built DetStructures.MarkovFunctions.Lumping (1.9s)
+✔ [3314/3354] Built KM.DualSpectralMeasure (1.0s)
+✔ [3315/3354] Built DetStructures.Path.Continuous.FDD (1.9s)
+✔ [3317/3354] Built KM.SupportedLumping (1.9s)
+ℹ [3318/3363] Built KM.BoundedPaths (2.6s)
+info: KM/BoundedPaths.lean:547:0: 'KM.BoundedPaths.holding_countingProbability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedPaths.lean:548:0: 'KM.BoundedPaths.pathLaw_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedPaths.lean:549:0: 'KM.BoundedPaths.pathLaw_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedPaths.lean:550:0: 'KM.BoundedPaths.process_cadlag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedPaths.lean:551:0: 'KM.BoundedPaths.pathLaw_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedPaths.lean:552:0: 'KM.BoundedPaths.pathLaw_survival' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedPaths.lean:553:0: 'KM.BoundedPaths.kernel_stochasticSemigroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedPaths.lean:554:0: 'KM.BoundedPaths.kernel_hasDerivAt_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedPaths.lean:555:0: 'KM.BoundedPaths.pathLaw_ae_absorbing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedPaths.lean:556:0: 'KM.BoundedPaths.pathLaw_original_ae_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedPaths.lean:557:0: 'KM.BoundedPaths.generator_live_eq_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedPaths.lean:558:0: 'KM.BoundedPaths.holding_siegmund' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3319/3363] Built KM.PathReuseCheck (1.9s)
+info: KM/PathReuseCheck.lean:50:0: 'KM.PathReuse.cadlagPaths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/PathReuseCheck.lean:51:0: 'KM.PathReuse.constructedProbability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/PathReuseCheck.lean:52:0: 'KM.PathReuse.actualExitMeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/PathReuseCheck.lean:53:0: 'KM.PathReuse.actualSurvivalProbability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/PathReuseCheck.lean:54:0: 'KM.PathReuse.actualFiniteDimensionalLaws' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3320/3365] Built KM.PackedPolynomial (1.0s)
+ℹ [3321/3365] Built KM.BoundedAlternating (3.2s)
+info: KM/BoundedAlternating.lean:635:0: 'KM.BoundedAlternating.clockMove_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedAlternating.lean:636:0: 'KM.BoundedAlternating.holding_countingProbability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedAlternating.lean:637:0: 'KM.BoundedAlternating.pathLaw_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedAlternating.lean:638:0: 'KM.BoundedAlternating.process_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedAlternating.lean:639:0: 'KM.BoundedAlternating.process_cadlag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedAlternating.lean:640:0: 'KM.BoundedAlternating.pathLaw_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedAlternating.lean:641:0: 'KM.BoundedAlternating.generator_eq_holding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedAlternating.lean:642:0: 'KM.BoundedAlternating.kernel_hasDerivAt_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedAlternating.lean:643:0: 'KM.BoundedAlternating.pathLaw_ae_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedAlternating.lean:644:0: 'KM.BoundedAlternating.pathLaw_ae_clock_updates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedAlternating.lean:645:0: 'KM.BoundedAlternating.pathLaw_ae_goodClock' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3322/3365] Built KM.PathSpace (1.9s)
+ℹ [3323/3365] Built KM.BoundedDuality (1.9s)
+info: KM/BoundedDuality.lean:175:0: 'KM.BoundedDuality.kernel_siegmund' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedDuality.lean:176:0: 'KM.BoundedDuality.pathLaw_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedDuality.lean:177:0: 'KM.BoundedDuality.pathLaw_lower_eq_dual_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedDuality.lean:178:0: 'KM.BoundedDuality.pathLaw_strictUpper_eq_dual_deadOrLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BoundedDuality.lean:179:0: 'KM.BoundedDuality.pathLaw_lower_eq_dual_survivingUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3324/3365] Built KM.BoundedNoncolliding (2.0s)
+✔ [3327/3365] Built KM.InfiniteArraySpace (1.6s)
+ℹ [3328/3365] Built KM.BlockBorder (1.9s)
+info: KM/BlockBorder.lean:199:0: 'KM.BlockBorder.det_borderRow_padded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BlockBorder.lean:200:0: 'KM.BlockBorder.det_borderRow_padded_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3329/3365] Built KM.RationalSafety (1.6s)
+✔ [3330/3365] Built KM.ProjectiveTrace (1.9s)
+✔ [3331/3365] Built KM.CompactPaths (1.7s)
+✔ [3333/3365] Built KM.FiniteBoxComparison (2.2s)
+✔ [3334/3365] Built KM.InfiniteArrayDecode (2.0s)
+✔ [3335/3365] Built KM.JacobiSpectral (3.3s)
+✔ [3336/3365] Built KM.InfiniteArrayUniqueness (2.2s)
+✔ [3338/3365] Built KM.BoundedAdmissibility (2.4s)
+✔ [3339/3365] Built KM.KilledProduct (2.7s)
+✔ [3340/3365] Built KM.BoundedCoalescing (3.2s)
+ℹ [3341/3365] Built KM.AlternatingBoxComparison (2.1s)
+info: KM/AlternatingBoxComparison.lean:233:0: 'KM.AlternatingBoxComparison.pathLaw_box_eq_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/AlternatingBoxComparison.lean:234:0: 'KM.AlternatingBoxComparison.ofReal_finitePushBlock_eq_pathLaw_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/AlternatingBoxComparison.lean:235:0: 'KM.AlternatingBoxComparison.jointEvent_box_exhaustion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/AlternatingBoxComparison.lean:236:0: 'KM.AlternatingBoxComparison.kernel_eq_pushBlockMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/AlternatingBoxComparison.lean:237:0: 'KM.AlternatingBoxComparison.pushBlockMass_sum_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/AlternatingBoxComparison.lean:238:0: 'KM.AlternatingBoxComparison.kernel_matches_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3342/3365] Built KM.SpectralTransition (3.4s)
+✔ [3343/3365] Built KM.FiniteKarlinMcGregor (3.1s)
+✔ [3344/3366] Built KM.Reversibility (2.2s)
+✔ [3346/3366] Built KM.BlockKernels (2.1s)
+✔ [3347/3366] Built KM.ConstructedPathLaws (1.0s)
+✔ [3348/3366] Built KM.CoalescingProjectivity (2.6s)
+ℹ [3349/3366] Built KM.AlternatingProjectivity (2.4s)
+info: KM/AlternatingProjectivity.lean:339:0: 'KM.AlternatingProjectivity.clockMove_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/AlternatingProjectivity.lean:340:0: 'KM.AlternatingProjectivity.restrict_admissible' depends on axioms: [propext, Quot.sound]
+info: KM/AlternatingProjectivity.lean:341:0: 'KM.AlternatingProjectivity.holding_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/AlternatingProjectivity.lean:342:0: 'KM.AlternatingProjectivity.matrixPower_lumping_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/AlternatingProjectivity.lean:343:0: 'KM.AlternatingProjectivity.poissonEvolution_lumping_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/AlternatingProjectivity.lean:344:0: 'KM.AlternatingProjectivity.kernel_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/AlternatingProjectivity.lean:345:0: 'KM.AlternatingProjectivity.kernel_packed_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/AlternatingProjectivity.lean:346:0: 'KM.AlternatingProjectivity.pushBlockMass_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3350/3366] Built KM.BoundedKarlinMcGregor (3.0s)
+✔ [3352/3366] Built KM.CompactSpectralUniqueness (2.1s)
+✔ [3353/3372] Built KM.BlockKernelIdentities (3.1s)
+✔ [3354/3372] Built KM.InfiniteCoalescing (2.8s)
+ℹ [3355/3372] Built KM.AlternatingTrace (2.8s)
+info: KM/AlternatingTrace.lean:346:0: 'KM.AlternatingTrace.pathLaw_projected_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/AlternatingTrace.lean:347:0: 'KM.AlternatingTrace.finiteTraceMeasure_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/AlternatingTrace.lean:348:0: 'KM.AlternatingTrace.finiteTraceMeasure_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/AlternatingTrace.lean:349:0: 'KM.AlternatingTrace.finiteTraceMeasure_ae_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/AlternatingTrace.lean:350:0: 'KM.AlternatingTrace.finiteTraceMeasure_ae_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/AlternatingTrace.lean:351:0: 'KM.AlternatingTrace.finiteTraceMeasure_ae_constant_nonpositive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/AlternatingTrace.lean:352:0: 'KM.AlternatingTrace.finiteTraceMeasure_ae_packed_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/AlternatingTrace.lean:353:0: 'KM.AlternatingTrace.rightDecode_traceOfSample' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3356/3372] Built KM.LinkIntertwining (2.6s)
+info: KM/LinkIntertwining.lean:478:0: 'KM.LinkIntertwining.oneParticle_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/LinkIntertwining.lean:479:0: 'KM.LinkIntertwining.bounded_oneParticle_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/LinkIntertwining.lean:480:0: 'KM.LinkIntertwining.bounded_intertwiningSame_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/LinkIntertwining.lean:481:0: 'KM.LinkIntertwining.linkSame_eq_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/LinkIntertwining.lean:482:0: 'KM.LinkIntertwining.bounded_same_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/LinkIntertwining.lean:483:0: 'KM.LinkIntertwining.bounded_intertwiningSame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/LinkIntertwining.lean:484:0: 'KM.LinkIntertwining.bounded_intertwiningUp_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3357/3372] Built KM.IndependentKarlinMcGregor (1.6s)
+✔ [3359/3376] Built KM.CompactSpectralDeterminacy (2.1s)
+✔ [3360/3376] Built KM.InfiniteCoalescingProperties (1.8s)
+ℹ [3361/3376] Built KM.InfiniteAlternating (2.0s)
+info: KM/InfiniteAlternating.lean:244:0: 'KM.InfiniteAlternating.rationalLaw_ae_goodTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/InfiniteAlternating.lean:245:0: 'KM.InfiniteAlternating.processMeasure_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/InfiniteAlternating.lean:246:0: 'KM.InfiniteAlternating.processMeasure_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/InfiniteAlternating.lean:247:0: 'KM.InfiniteAlternating.processMeasure_processLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/InfiniteAlternating.lean:248:0: 'KM.InfiniteAlternating.construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/InfiniteAlternating.lean:249:0: 'KM.InfiniteAlternating.fixedTimeLaw_packedLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/InfiniteAlternating.lean:250:0: 'KM.InfiniteAlternating.packedLawExistence' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3364/3377] Built KM.UpIntertwining (2.3s)
+info: KM/UpIntertwining.lean:344:0: 'KM.UpIntertwining.oneParticle_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/UpIntertwining.lean:345:0: 'KM.UpIntertwining.linkUp_eq_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/UpIntertwining.lean:346:0: 'KM.UpIntertwining.bounded_up_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/UpIntertwining.lean:347:0: 'KM.UpIntertwining.bounded_intertwiningUp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/UpIntertwining.lean:348:0: 'KM.UpIntertwining.bounded_intertwinings' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3365/3377] Built KM.CompactInfinite (1.8s)
+✔ [3368/3377] Built KM.BoundsIndependence (2.1s)
+✔ [3369/3427] Built KM.CompactIntertwining (1.0s)
+✔ [3384/3427] Built KM.RecursiveHarmonic (2.1s)
+ℹ [3385/3427] Built KM.HalfLineChambers (2.3s)
+info: KM/HalfLineChambers.lean:209:0: 'KM.HalfLineChambers.sourceOrderedEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/HalfLineChambers.lean:210:0: 'KM.HalfLineChambers.interlacesUp_iff_mem_piFinset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/HalfLineChambers.lean:211:0: 'KM.HalfLineChambers.interlacesSame_iff_mem_piFinset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/HalfLineChambers.lean:212:0: 'KM.HalfLineChambers.linkUp_sourceOrdered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/HalfLineChambers.lean:213:0: 'KM.HalfLineChambers.linkSame_sourceOrdered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/HalfLineChambers.lean:214:0: 'KM.HalfLineChambers.tsum_ordered_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3386/3427] Built KM.KilledSemigroup (2.0s)
+info: KM/KilledSemigroup.lean:147:0: 'KM.KilledSemigroup.bounded_kmDet_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/KilledSemigroup.lean:148:0: 'KM.KilledSemigroup.bounded_kmDet_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/KilledSemigroup.lean:149:0: 'KM.KilledSemigroup.bounded_kmDet_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/KilledSemigroup.lean:150:0: 'KM.KilledSemigroup.bounded_killedMass_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/KilledSemigroup.lean:151:0: 'KM.KilledSemigroup.bounded_killedMass_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3387/3427] Built KM.MultivariatePolynomial (3.1s)
+✔ [3388/3427] Built KM.Graphical.Barriers (2.7s)
+✔ [3389/3427] Built KM.JacobiMoments (2.4s)
+✔ [3390/3427] Built KM.PolynomialBounds (1.0s)
+✔ [3392/3428] Built KM.WeakPolynomialMoments (2.4s)
+✔ [3393/3428] Built KM.SpectralTails (2.2s)
+ℹ [3394/3428] Built KM.RecursiveHarmonicity (2.2s)
+info: KM/RecursiveHarmonicity.lean:177:0: 'KM.RecursiveHarmonic.intertwining_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/RecursiveHarmonicity.lean:178:0: 'KM.RecursiveHarmonic.bounded_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/RecursiveHarmonicity.lean:179:0: 'KM.RecursiveHarmonic.bounded_original_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/RecursiveHarmonicity.lean:180:0: 'KM.RecursiveHarmonic.bounded_dual_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/RecursiveHarmonicity.lean:181:0: 'KM.RecursiveHarmonic.bounded_killed_original_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/RecursiveHarmonicity.lean:182:0: 'KM.RecursiveHarmonic.bounded_killed_dual_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3395/3428] Built KM.NormalizedLinks (1.9s)
+✔ [3397/3430] Built KM.PolynomialBranching (2.1s)
+✔ [3399/3430] Built KM.Graphical.InfiniteFlow (2.3s)
+ℹ [3400/3430] Built KM.GibbsTower (2.6s)
+info: KM/GibbsTower.lean:273:0: 'KM.GibbsTower.originalGiven_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsTower.lean:274:0: 'KM.GibbsTower.dualGiven_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsTower.lean:275:0: 'KM.GibbsTower.originalLaw_map_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsTower.lean:276:0: 'KM.GibbsTower.dualLaw_map_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsTower.lean:277:0: 'KM.GibbsTower.originalLaw_mem_support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsTower.lean:278:0: 'KM.GibbsTower.dualLaw_mem_support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3401/3430] Built KM.DoobTransform (1.0s)
+ℹ [3402/3430] Built KM.HarmonicPolynomialIdentification (1.9s)
+info: KM/HarmonicPolynomialIdentification.lean:126:0: 'KM.HarmonicPolynomialIdentification.sourceOrdered_identification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/HarmonicPolynomialIdentification.lean:127:0: 'KM.HarmonicPolynomialIdentification.original_eq_eval_normalizedQExtension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/HarmonicPolynomialIdentification.lean:128:0: 'KM.HarmonicPolynomialIdentification.dual_eq_eval_normalizedQExtension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/HarmonicPolynomialIdentification.lean:129:0: 'KM.HarmonicPolynomialIdentification.eval_normalizedQExtension_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [3405/3432] Built KM.FullPolynomialBranching (2.3s)
+ℹ [3406/3432] Built KM.GibbsState (2.8s)
+info: KM/GibbsState.lean:615:0: 'KM.GibbsState.originalState_admissible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsState.lean:616:0: 'KM.GibbsState.dualState_admissible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsState.lean:617:0: 'KM.GibbsState.originalEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsState.lean:618:0: 'KM.GibbsState.dualEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsState.lean:619:0: 'KM.GibbsState.originalStateLaw_support_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsState.lean:620:0: 'KM.GibbsState.dualStateLaw_support_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsState.lean:621:0: 'KM.GibbsState.originalStateLaw_map_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsState.lean:622:0: 'KM.GibbsState.dualStateLaw_map_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsState.lean:623:0: 'KM.GibbsState.originalStateMeasure_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsState.lean:624:0: 'KM.GibbsState.dualStateMeasure_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3407/3432] Built KM.DoobSemigroup (1.7s)
+✔ [3410/3432] Built KM.WeakMomentCompactness (2.4s)
+✔ [3411/3432] Built KM.PolynomialEigenfunction (2.7s)
+✔ [3412/3432] Built KM.CompactSpectralLimit (1.8s)
+ℹ [3413/3432] Built KM.GibbsPacked (1.9s)
+info: KM/GibbsPacked.lean:183:0: 'KM.GibbsPacked.upPMF_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsPacked.lean:184:0: 'KM.GibbsPacked.samePMF_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsPacked.lean:185:0: 'KM.GibbsPacked.originalGiven_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsPacked.lean:186:0: 'KM.GibbsPacked.dualGiven_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsPacked.lean:187:0: 'KM.GibbsPacked.originalStateLaw_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsPacked.lean:188:0: 'KM.GibbsPacked.dualStateLaw_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsPacked.lean:189:0: 'KM.GibbsPacked.originalStateMeasure_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsPacked.lean:190:0: 'KM.GibbsPacked.dualStateMeasure_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3414/3432] Built KM.PackedSpectralLaw (1.9s)
+ℹ [3416/3432] Built KM.GibbsEvolution (2.7s)
+info: KM/GibbsEvolution.lean:267:0: 'KM.GibbsEvolution.packed_originalStateLaw_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsEvolution.lean:268:0: 'KM.GibbsEvolution.kernel_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsEvolution.lean:269:0: 'KM.GibbsEvolution.kernel_singleton_eq_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3417/3432] Built KM.SpectralConstruction (1.8s)
+✔ [3418/3432] Built KM.DoobPaths (2.4s)
+✔ [3419/3432] Built KM.BoundedSpectralMeasure (1.8s)
+ℹ [3420/3432] Built KM.TwoRowGibbsGenerator (4.4s)
+info: KM/TwoRowGibbsGenerator.lean:443:0: 'KM.TwoRowGibbsGenerator.normalizedSame_generator_intertwining_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/TwoRowGibbsGenerator.lean:444:0: 'KM.TwoRowGibbsGenerator.scaled_dual_kernel_hasDerivAt_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/TwoRowGibbsGenerator.lean:445:0: 'KM.TwoRowGibbsGenerator.gibbs_generator_intertwining_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/TwoRowGibbsGenerator.lean:446:0: 'KM.TwoRowGibbsGenerator.weighted_generator_twoRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/TwoRowGibbsGenerator.lean:447:0: 'KM.TwoRowGibbsGenerator.weighted_generator_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/TwoRowGibbsGenerator.lean:448:0: 'KM.TwoRowGibbsGenerator.weighted_bottom_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/TwoRowGibbsGenerator.lean:449:0: 'KM.TwoRowGibbsGenerator.generator_twoRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3421/3435] Built KM.MultilevelGibbsGenerator (5.4s)
+info: KM/MultilevelGibbsGenerator.lean:815:0: 'KM.MultilevelGibbsGenerator.killed_generator_boundary_selection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/MultilevelGibbsGenerator.lean:816:0: 'KM.MultilevelGibbsGenerator.linkSame_eq_legalIndicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelGibbsGenerator.lean:817:0: 'KM.MultilevelGibbsGenerator.linkUp_eq_legalIndicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelGibbsGenerator.lean:818:0: 'KM.MultilevelGibbsGenerator.local_generator_boundary_selection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/MultilevelGibbsGenerator.lean:819:0: 'KM.MultilevelGibbsGenerator.upper_clock_boundary_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelGibbsGenerator.lean:820:0: 'KM.MultilevelGibbsGenerator.repairRow_eq_legal_neighbor' depends on axioms: [propext, Quot.sound]
+info: KM/MultilevelGibbsGenerator.lean:821:0: 'KM.MultilevelGibbsGenerator.clockMove_first_right_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelGibbsGenerator.lean:822:0: 'KM.MultilevelGibbsGenerator.clockMove_first_right_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelGibbsGenerator.lean:823:0: 'KM.MultilevelGibbsGenerator.clockMove_first_left_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelGibbsGenerator.lean:824:0: 'KM.MultilevelGibbsGenerator.clockMove_first_left_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelGibbsGenerator.lean:825:0: 'KM.MultilevelGibbsGenerator.repairRow_left_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelGibbsGenerator.lean:826:0: 'KM.MultilevelGibbsGenerator.repairRow_left_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelGibbsGenerator.lean:827:0: 'KM.MultilevelGibbsGenerator.repairRow_right_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelGibbsGenerator.lean:828:0: 'KM.MultilevelGibbsGenerator.repairRow_right_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelGibbsGenerator.lean:829:0: 'KM.MultilevelGibbsGenerator.clockMove_repair_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelGibbsGenerator.lean:830:0: 'KM.MultilevelGibbsGenerator.clockMove_stack_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelGibbsGenerator.lean:831:0: 'KM.MultilevelGibbsGenerator.clockMove_stack_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelGibbsGenerator.lean:832:0: 'KM.MultilevelGibbsGenerator.arrayGenerator_stack' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3422/3435] Built KM.GeneratorIntertwining (3.3s)
+info: KM/GeneratorIntertwining.lean:333:0: 'KM.GeneratorIntertwining.BoundedPoisson.action_hasDerivAt_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/GeneratorIntertwining.lean:334:0: 'KM.GeneratorIntertwining.BoundedPoisson.ofReal_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneratorIntertwining.lean:335:0: 'KM.GeneratorIntertwining.BoundedPoisson.generator_intertwining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/GeneratorIntertwining.lean:525:0: 'KM.GeneratorIntertwining.up_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneratorIntertwining.lean:526:0: 'KM.GeneratorIntertwining.same_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneratorIntertwining.lean:563:0: 'KM.GeneratorIntertwining.up_generator_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneratorIntertwining.lean:564:0: 'KM.GeneratorIntertwining.same_generator_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneratorIntertwining.lean:565:0: 'KM.GeneratorIntertwining.rawGenerator_sourceOrdered' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3423/3435] Built KM.UniformSpectralExpansion (2.7s)
+✔ [3424/3435] Built KM.CanonicalGibbsLaw (1.8s)
+ℹ [3426/3436] Built KM.TwoRowGibbsEvolution (2.4s)
+info: KM/TwoRowGibbsEvolution.lean:441:0: 'KM.TwoRowGibbsEvolution.packed_dualStateLaw_zero_packedRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/TwoRowGibbsEvolution.lean:442:0: 'KM.TwoRowGibbsEvolution.packed_originalStateLaw_zero_packedRow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/TwoRowGibbsEvolution.lean:443:0: 'KM.TwoRowGibbsEvolution.packed_dualStateLaw_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/TwoRowGibbsEvolution.lean:444:0: 'KM.TwoRowGibbsEvolution.dualStateLaw_twoRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/TwoRowGibbsEvolution.lean:445:0: 'KM.TwoRowGibbsEvolution.packed_kernel_twoRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/TwoRowGibbsEvolution.lean:446:0: 'KM.TwoRowGibbsEvolution.kernel_intertwining' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3427/3436] Built KM.FiniteWindowLimits (1.8s)
+ℹ [3428/3439] Built KM.GibbsCoherence (1.0s)
+info: KM/GibbsCoherence.lean:236:0: 'KM.GibbsCoherence.top_bind_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsCoherence.lean:237:0: 'KM.GibbsCoherence.top_bind_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsCoherence.lean:238:0: 'KM.GibbsCoherence.canonical_dual_map_dropTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsCoherence.lean:239:0: 'KM.GibbsCoherence.canonical_original_map_dropTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsCoherence.lean:240:0: 'KM.GibbsCoherence.canonical_original_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsCoherence.lean:241:0: 'KM.GibbsCoherence.canonical_dual_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsCoherence.lean:242:0: 'KM.GibbsCoherence.original_restrict_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsCoherence.lean:243:0: 'KM.GibbsCoherence.dual_restrict_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsCoherence.lean:244:0: 'KM.GibbsCoherence.dual_restrict_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsCoherence.lean:245:0: 'KM.GibbsCoherence.original_restrict_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3430/3441] Built KM.GibbsDeterminantalDensity (1.9s)
+✔ [3434/3463] Built KM.GibbsPoissonTransfer (1.8s)
+✔ [3443/3463] Built KM.Graphical.DualInfiniteFlow (3.3s)
+✔ [3444/3463] Built KM.FiniteAlternatingEnsemble (5.4s)
+✔ [3447/3463] Built KM.Graphical.ClockIncrements (2.3s)
+✔ [3448/3471] Built DetStructures.Path.PoissonClock.FDD.Ordered (2.6s)
+ℹ [3449/3471] Built KM.MultilevelGibbsTransfer (5.7s)
+info: KM/MultilevelGibbsTransfer.lean:931:0: 'KM.MultilevelGibbsTransfer.raw_generator_intertwinings' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelGibbsTransfer.lean:1112:0: 'KM.MultilevelGibbsTransfer.original_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelGibbsTransfer.lean:1113:0: 'KM.MultilevelGibbsTransfer.dual_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelGibbsTransfer.lean:1216:0: 'KM.MultilevelGibbsTransfer.original_kernel_intertwining' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelGibbsTransfer.lean:1217:0: 'KM.MultilevelGibbsTransfer.dual_kernel_intertwining' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelGibbsTransfer.lean:1218:0: 'KM.MultilevelGibbsTransfer.packed_original_evolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelGibbsTransfer.lean:1219:0: 'KM.MultilevelGibbsTransfer.packed_dual_evolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3450/3471] Built KM.Graphical.SiegmundFlow (1.9s)
+✔ [3451/3475] Built KM.VirtualPolynomialBasis (2.7s)
+✔ [3454/3475] Built KM.FiniteGibbsCorrelations (3.6s)
+ℹ [3456/3490] Built KM.MultilevelCanonicalGibbs (1.7s)
+info: KM/MultilevelCanonicalGibbs.lean:89:0: 'KM.MultilevelCanonicalGibbs.originalTopPMF_eq_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelCanonicalGibbs.lean:90:0: 'KM.MultilevelCanonicalGibbs.dualTopPMF_eq_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelCanonicalGibbs.lean:91:0: 'KM.MultilevelCanonicalGibbs.original_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelCanonicalGibbs.lean:92:0: 'KM.MultilevelCanonicalGibbs.dual_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelCanonicalGibbs.lean:93:0: 'KM.MultilevelCanonicalGibbs.infinite_original_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/MultilevelCanonicalGibbs.lean:94:0: 'KM.MultilevelCanonicalGibbs.infinite_dual_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3459/3490] Built KM.PropagatedPolynomialBasis (2.4s)
+info: KM/PropagatedPolynomialBasis.lean:221:0: 'KM.PropagatedPolynomialBasis.basis_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/PropagatedPolynomialBasis.lean:222:0: 'KM.PropagatedPolynomialBasis.original_row_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/PropagatedPolynomialBasis.lean:223:0: 'KM.PropagatedPolynomialBasis.original_row_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/PropagatedPolynomialBasis.lean:224:0: 'KM.PropagatedPolynomialBasis.dual_row_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/PropagatedPolynomialBasis.lean:225:0: 'KM.PropagatedPolynomialBasis.dual_row_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3460/3490] Built KM.GibbsWindowExhaustion (2.1s)
+✔ [3461/3490] Built KM.SpectralCoefficients (2.4s)
+✔ [3462/3490] Built DetStructures.EynardMehta.Correlations (1.8s)
+ℹ [3463/3490] Built KM.VirtualKernelExpansion (1.8s)
+info: KM/VirtualKernelExpansion.lean:78:0: 'KM.VirtualKernelExpansion.resolvent_mul_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/VirtualKernelExpansion.lean:79:0: 'KM.VirtualKernelExpansion.virtualKernel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/VirtualKernelExpansion.lean:80:0: 'KM.VirtualKernelExpansion.virtualKernel_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/VirtualKernelExpansion.lean:81:0: 'KM.VirtualKernelExpansion.virtualKernel_apply_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3464/3496] Built KM.GibbsMarkovProjection (2.4s)
+info: KM/GibbsMarkovProjection.lean:494:0: 'KM.GibbsMarkovProjection.originalConditional_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsMarkovProjection.lean:495:0: 'KM.GibbsMarkovProjection.dualConditional_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsMarkovProjection.lean:496:0: 'KM.GibbsMarkovProjection.original_intertwining_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsMarkovProjection.lean:497:0: 'KM.GibbsMarkovProjection.dual_intertwining_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsMarkovProjection.lean:498:0: 'KM.GibbsMarkovProjection.original_fdd_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsMarkovProjection.lean:499:0: 'KM.GibbsMarkovProjection.dual_fdd_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsMarkovProjection.lean:500:0: 'KM.GibbsMarkovProjection.original_pathLaw_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsMarkovProjection.lean:501:0: 'KM.GibbsMarkovProjection.dual_pathLaw_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsMarkovProjection.lean:502:0: 'KM.GibbsMarkovProjection.original_infinite_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsMarkovProjection.lean:503:0: 'KM.GibbsMarkovProjection.dual_infinite_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsMarkovProjection.lean:504:0: 'KM.GibbsMarkovProjection.original_source_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GibbsMarkovProjection.lean:505:0: 'KM.GibbsMarkovProjection.dual_source_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3465/3496] Built KM.FiniteTransferPropagation (1.9s)
+✔ [3466/3522] Built KM.Graphical.ClockShift (2.1s)
+ℹ [3467/3522] Built KM.CountableGibbsCorrelations (2.3s)
+info: KM/CountableGibbsCorrelations.lean:238:0: 'KM.CountableGibbsCorrelations.original_determinants_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CountableGibbsCorrelations.lean:239:0: 'KM.CountableGibbsCorrelations.dual_determinants_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CountableGibbsCorrelations.lean:240:0: 'KM.CountableGibbsCorrelations.original_restriction_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CountableGibbsCorrelations.lean:241:0: 'KM.CountableGibbsCorrelations.dual_restriction_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CountableGibbsCorrelations.lean:242:0: 'KM.CountableGibbsCorrelations.original_process_correlations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CountableGibbsCorrelations.lean:243:0: 'KM.CountableGibbsCorrelations.dual_process_correlations' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3468/3522] Built KM.ActualGramLimit (2.8s)
+info: KM/ActualGramLimit.lean:270:0: 'KM.ActualGramLimit.moment_coeff_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ActualGramLimit.lean:271:0: 'KM.ActualGramLimit.original_det_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ActualGramLimit.lean:272:0: 'KM.ActualGramLimit.dual_det_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ActualGramLimit.lean:273:0: 'KM.ActualGramLimit.originalGram_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ActualGramLimit.lean:274:0: 'KM.ActualGramLimit.dualGram_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ActualGramLimit.lean:275:0: 'KM.ActualGramLimit.original_limit_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ActualGramLimit.lean:276:0: 'KM.ActualGramLimit.dual_limit_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ActualGramLimit.lean:277:0: 'KM.ActualGramLimit.original_inverse_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ActualGramLimit.lean:278:0: 'KM.ActualGramLimit.dual_inverse_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3469/3522] Built KM.SpectralCoefficientDecay (2.3s)
+ℹ [3470/3522] Built KM.TaylorCoefficientDeterminant (1.8s)
+info: KM/TaylorCoefficientDeterminant.lean:68:0: 'KM.TaylorCoefficientDeterminant.expCoefficientMatrix_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/TaylorCoefficientDeterminant.lean:69:0: 'KM.TaylorCoefficientDeterminant.dualCoeff_matrix_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/TaylorCoefficientDeterminant.lean:70:0: 'KM.TaylorCoefficientDeterminant.det_dualCoeff_eq_coefficientDet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [3472/3545] Built KM.FiniteSpectralGram (2.0s)
+✔ [3473/3545] Built KM.TransferStabilization (1.9s)
+✔ [3474/3545] Built KM.BlockResolventProduct (2.1s)
+✔ [3476/3545] Built KM.Graphical.ClockRenewal (2.1s)
+✔ [3477/3545] Built KM.KernelGauge (1.5s)
+✔ [3478/3673] Built KM.Graphical.RandomMapComposition (1.4s)
+✔ [3479/3673] Built KM.Graphical.LocalJumpLaw (1.0s)
+✔ [3480/3673] Built KM.ElementaryGramLimit (1.0s)
+ℹ [3482/3673] Built KM.ConcreteSpectralTails (1.0s)
+info: KM/ConcreteSpectralTails.lean:104:0: 'KM.ConcreteSpectralTails.testFunction_memLp_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ConcreteSpectralTails.lean:105:0: 'KM.ConcreteSpectralTails.original_expansion_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ConcreteSpectralTails.lean:106:0: 'KM.ConcreteSpectralTails.original_ordered_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ConcreteSpectralTails.lean:107:0: 'KM.ConcreteSpectralTails.original_monomial_ordered_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ConcreteSpectralTails.lean:149:0: 'KM.ConcreteSpectralTails.dual_ordered_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ConcreteSpectralTails.lean:150:0: 'KM.ConcreteSpectralTails.dual_ordered_tail_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ConcreteSpectralTails.lean:151:0: 'KM.ConcreteSpectralTails.dual_monomial_ordered_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ConcreteSpectralTails.lean:152:0: 'KM.ConcreteSpectralTails.dual_monomial_ordered_tail_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3483/3673] Built KM.SameLevelKernel (2.7s)
+✔ [3484/3673] Built DetStructures.TwoLevel.FiniteODE (2.3s)
+✔ [3485/3673] Built KM.NaturalBoundaryLyapunov (1.4s)
+✔ [3486/3673] Built KM.CountableKernelExhaustion (1.2s)
+✔ [3487/3673] Built KM.BoundedRateLocalization (2.1s)
+✔ [3488/3673] Built KM.Graphical.FlowShift (2.1s)
+✔ [3489/3673] Built KM.Graphical.ClockPastFuture (2.3s)
+✔ [3491/3673] Built KM.IntegerCauchyBinet (2.3s)
+✔ [3492/3673] Built KM.BilateralFiniteKarlinMcGregor (2.8s)
+ℹ [3493/3673] Built KM.FiniteDimensionalAppend (1.9s)
+info: KM/FiniteDimensionalAppend.lean:98:0: 'KM.FiniteDimensionalAppend.fdd_snoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/FiniteDimensionalAppend.lean:99:0: 'KM.FiniteDimensionalAppend.fdd_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/FiniteDimensionalAppend.lean:100:0: 'KM.FiniteDimensionalAppend.monotone_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3494/3673] Built KM.UnitSegmentGlue (2.2s)
+ℹ [3495/3673] Built KM.StieltjesMeasureUniqueness (2.4s)
+info: KM/StieltjesMeasureUniqueness.lean:217:0: 'KM.StieltjesMeasureUniqueness.eq_of_resolvent_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3496/3673] Built KM.StieltjesResolventRecurrence (3.1s)
+✔ [3497/3673] Built KM.AlternatingGeneratorLocality (2.7s)
+✔ [3498/3673] Built KM.AlternatingGibbsPathMixture (2.2s)
+✔ [3499/3673] Built KM.Graphical.CoalescingCDFAlgebra (1.0s)
+ℹ [3500/3673] Built KM.CoherentSpectralMass (2.0s)
+info: KM/CoherentSpectralMass.lean:148:0: 'KM.CoherentSpectralMass.signedMatrix_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CoherentSpectralMass.lean:149:0: 'KM.CoherentSpectralMass.mass_eq_momentMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CoherentSpectralMass.lean:150:0: 'KM.CoherentSpectralMass.mass_eq_positiveMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3501/3673] Built KM.Graphical.BlockDoobProjectionAlgebra (2.3s)
+ℹ [3502/3673] Built KM.SignedCountableCauchyBinet (2.0s)
+info: KM/SignedCountableCauchyBinet.lean:139:0: 'KM.SignedCountableCauchyBinet.sum_box_minorProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/SignedCountableCauchyBinet.lean:140:0: 'KM.SignedCountableCauchyBinet.tendsto_box_minorProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/SignedCountableCauchyBinet.lean:141:0: 'KM.SignedCountableCauchyBinet.summable_abs_minorProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/SignedCountableCauchyBinet.lean:142:0: 'KM.SignedCountableCauchyBinet.determinant_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3503/3673] Built KM.Graphical.PoissonSkeleton (1.9s)
+✔ [3504/3673] Built KM.ElementaryGramInverse (2.9s)
+ℹ [3505/3673] Built KM.BackwardMomentPropagation (2.1s)
+info: KM/BackwardMomentPropagation.lean:151:0: 'KM.BackwardMomentPropagation.moment_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BackwardMomentPropagation.lean:152:0: 'KM.BackwardMomentPropagation.same_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BackwardMomentPropagation.lean:153:0: 'KM.BackwardMomentPropagation.up_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BackwardMomentPropagation.lean:154:0: 'KM.BackwardMomentPropagation.sameCoefficient_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BackwardMomentPropagation.lean:155:0: 'KM.BackwardMomentPropagation.upCoefficient_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3506/3673] Built KM.CompactCorrelationLimits (2.0s)
+ℹ [3507/3673] Built KM.SameLevelCorrelations (3.1s)
+info: KM/SameLevelCorrelations.lean:375:0: 'KM.SameLevelCorrelations.families_biorthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/SameLevelCorrelations.lean:376:0: 'KM.SameLevelCorrelations.family_weight_eq_top_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/SameLevelCorrelations.lean:377:0: 'KM.SameLevelCorrelations.finite_biorthogonal_dpp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/SameLevelCorrelations.lean:378:0: 'KM.SameLevelCorrelations.gram_det_eq_topWindow_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/SameLevelCorrelations.lean:379:0: 'KM.SameLevelCorrelations.finite_top_correlations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/SameLevelCorrelations.lean:380:0: 'KM.SameLevelCorrelations.window_determinants_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/SameLevelCorrelations.lean:381:0: 'KM.SameLevelCorrelations.top_correlations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/SameLevelCorrelations.lean:382:0: 'KM.SameLevelCorrelations.infinite_original_top_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/SameLevelCorrelations.lean:383:0: 'KM.SameLevelCorrelations.infinite_dual_top_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/SameLevelCorrelations.lean:384:0: 'KM.SameLevelCorrelations.original_process_correlations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/SameLevelCorrelations.lean:385:0: 'KM.SameLevelCorrelations.dual_process_correlations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/SameLevelCorrelations.lean:386:0: 'KM.SameLevelCorrelations.same_level_process_correlations' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3508/3673] Built KM.MixedLevelKernel (2.0s)
+ℹ [3509/3673] Built KM.Graphical.BanachSemigroupUniqueness (2.4s)
+info: KM/Graphical/BanachSemigroupUniqueness.lean:72:0: 'KM.Graphical.BanachSemigroupUniqueness.eq_exp_of_right_backward_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/BanachSemigroupUniqueness.lean:73:0: 'KM.Graphical.BanachSemigroupUniqueness.eq_exp_of_right_semigroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3510/3673] Built KM.ReflectedDualLyapunov (1.6s)
+info: KM/ReflectedDualLyapunov.lean:171:0: 'KM.ReflectedDualLyapunov.reflectedDual_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ReflectedDualLyapunov.lean:172:0: 'KM.ReflectedDualLyapunov.weight_reflectedDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ReflectedDualLyapunov.lean:173:0: 'KM.ReflectedDualLyapunov.reflected_firstSeries_eq_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ReflectedDualLyapunov.lean:174:0: 'KM.ReflectedDualLyapunov.reflected_potential_tendsto_atTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ReflectedDualLyapunov.lean:175:0: 'KM.ReflectedDualLyapunov.reflected_generator_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3511/3673] Built KM.UnboundedKarlinMcGregor (2.2s)
+ℹ [3512/3673] Built KM.StochasticOperators (5.6s)
+info: KM/StochasticOperators.lean:307:0: 'KM.StochasticOperators.norm_stochasticOperator_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/StochasticOperators.lean:308:0: 'KM.StochasticOperators.stochasticOperator_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/StochasticOperators.lean:309:0: 'KM.StochasticOperators.norm_operator_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/StochasticOperators.lean:310:0: 'KM.StochasticOperators.norm_stochasticOperator_remainder_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/StochasticOperators.lean:311:0: 'KM.StochasticOperators.hasDerivWithinAt_zero_of_quadratic_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/StochasticOperators.lean:312:0: 'KM.StochasticOperators.poissonEvolution_eq_exp_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3513/3673] Built KM.RateRowSubMarkov (2.1s)
+✔ [3514/3673] Built KM.Graphical.IsolatedJumpLaw (2.5s)
+✔ [3515/3673] Built KM.Graphical.FutureFlowIndependence (1.0s)
+ℹ [3516/3673] Built KM.AdmissibleSpectralMeasure (1.8s)
+info: KM/AdmissibleSpectralMeasure.lean:32:0: 'KM.AdmissibleSpectralMeasure.spectralExistence' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3517/3673] Built KM.DualSpectralUniqueness (2.3s)
+✔ [3518/3673] Built KM.NaturalAlternatingHorizon (2.5s)
+✔ [3519/3673] Built KM.AlternatingGibbsHorizon (2.4s)
+✔ [3520/3674] Built KM.Graphical.CoalescingCDFMoments (2.2s)
+✔ [3521/3674] Built KM.Graphical.PoissonGenerator (2.8s)
+ℹ [3522/3674] Built KM.WeightedMomentBounds (2.4s)
+info: KM/WeightedMomentBounds.lean:105:0: 'KM.WeightedMomentBounds.weighted_moment_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/WeightedMomentBounds.lean:106:0: 'KM.WeightedMomentBounds.sameReal_column_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/WeightedMomentBounds.lean:107:0: 'KM.WeightedMomentBounds.upReal_column_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3523/3674] Built KM.SourceCorrelationLimits (2.1s)
+✔ [3524/3674] Built KM.CompactSameLevelCorrelations (1.8s)
+✔ [3525/3674] Built KM.Graphical.ContractiveSemigroupContinuity (1.0s)
+✔ [3526/3674] Built KM.TaylorKernelRemainder (2.9s)
+ℹ [3527/3676] Built KM.ReflectedDualNatural (1.3s)
+info: KM/ReflectedDualNatural.lean:154:0: 'KM.ReflectedDualNatural.reflected_secondSeries_eq_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ReflectedDualNatural.lean:155:0: 'KM.ReflectedDualNatural.original_increment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ReflectedDualNatural.lean:156:0: 'KM.ReflectedDualNatural.reflected_secondSeries_eq_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ReflectedDualNatural.lean:157:0: 'KM.ReflectedDualNatural.reflectedDual_naturalHalfLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3528/3676] Built KM.MinimalSemigroup (1.9s)
+✔ [3529/3676] Built KM.Graphical.LocalJumpDerivative (2.4s)
+ℹ [3530/3676] Built KM.Graphical.PastFlowFactorization (2.5s)
+info: KM/Graphical/PastFlowFactorization.lean:286:0: 'KM.Graphical.PastFlowFactorization.completedClock_pastPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/PastFlowFactorization.lean:287:0: 'KM.Graphical.PastFlowFactorization.pastFactor_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/PastFlowFactorization.lean:288:0: 'KM.Graphical.PastFlowFactorization.ae_endpointFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/PastFlowFactorization.lean:289:0: 'KM.Graphical.PastFlowFactorization.pastFlow_indep_futureFlow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [3531/3676] Built KM.Graphical.TwoSidedClockPastFuture (2.5s)
+✔ [3532/3676] Built KM.AlternatingGibbsHorizonPrefix (2.6s)
+ℹ [3533/3676] Built KM.Graphical.BlockFlowDifferencesAlgebra (2.8s)
+info: KM/Graphical/BlockFlowDifferencesAlgebra.lean:182:0: 'KM.Graphical.BlockFlowDifferencesAlgebra.real_event_eq_det_double_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/BlockFlowDifferencesAlgebra.lean:183:0: 'KM.Graphical.BlockFlowDifferencesAlgebra.det_scale_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3534/3693] Built DetStructures.Gibbs.Stack (2.2s)
+ℹ [3535/3693] Built KM.WeightedTransferBounds (2.3s)
+info: KM/WeightedTransferBounds.lean:144:0: 'KM.WeightedTransferBounds.positiveProduct_column_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/WeightedTransferBounds.lean:145:0: 'KM.WeightedTransferBounds.product_entry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/WeightedTransferBounds.lean:146:0: 'KM.WeightedTransferBounds.terminalMajorant_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/WeightedTransferBounds.lean:147:0: 'KM.WeightedTransferBounds.cutoffBackwardTerm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3536/3693] Built KM.LowestMixedCorrelations (2.2s)
+info: KM/LowestMixedCorrelations.lean:181:0: 'KM.LowestMixedCorrelations.crossIntegral_original_dual_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/LowestMixedCorrelations.lean:182:0: 'KM.LowestMixedCorrelations.pair_kernel_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/LowestMixedCorrelations.lean:183:0: 'KM.LowestMixedCorrelations.canonical_pair_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/LowestMixedCorrelations.lean:184:0: 'KM.LowestMixedCorrelations.infinite_pair_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/LowestMixedCorrelations.lean:185:0: 'KM.LowestMixedCorrelations.process_correlations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/LowestMixedCorrelations.lean:186:0: 'KM.LowestMixedCorrelations.compact_packedLaw_correlations' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3537/3693] Built KM.BilateralNaturalComparisons (1.7s)
+info: KM/BilateralNaturalComparisons.lean:212:0: 'KM.BilateralNaturalComparisons.weight_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BilateralNaturalComparisons.lean:213:0: 'KM.BilateralNaturalComparisons.weight_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BilateralNaturalComparisons.lean:214:0: 'KM.BilateralNaturalComparisons.right_naturalHalfLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BilateralNaturalComparisons.lean:215:0: 'KM.BilateralNaturalComparisons.left_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BilateralNaturalComparisons.lean:216:0: 'KM.BilateralNaturalComparisons.left_secondSeries_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BilateralNaturalComparisons.lean:217:0: 'KM.BilateralNaturalComparisons.left_naturalHalfLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3538/3703] Built KM.HeatRemainderExpansion (3.4s)
+✔ [3539/3703] Built DetStructures.Gibbs.Density (2.2s)
+✔ [3540/3703] Built KM.Graphical.NegativeFlowFactorization (2.0s)
+✔ [3541/3703] Built KM.Graphical.TransitionSemigroup (4.5s)
+✔ [3542/3703] Built KM.AlternatingGibbsHorizonLocality (2.4s)
+✔ [3543/3703] Built KM.PolynomialTransferDictionary (2.5s)
+ℹ [3544/3703] Built KM.HistoryStabilization (2.3s)
+info: KM/HistoryStabilization.lean:117:0: 'KM.HistoryStabilization.basis_real_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/HistoryStabilization.lean:118:0: 'KM.HistoryStabilization.blockHistory_real_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/HistoryStabilization.lean:119:0: 'KM.HistoryStabilization.cutoffHistory_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3545/3703] Built KM.CountableBackwardPropagation (1.9s)
+info: KM/CountableBackwardPropagation.lean:129:0: 'KM.CountableBackwardPropagation.backwardTerm_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CountableBackwardPropagation.lean:130:0: 'KM.CountableBackwardPropagation.backward_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CountableBackwardPropagation.lean:131:0: 'KM.CountableBackwardPropagation.cutoffBackwardTerm_tsum_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/CountableBackwardPropagation.lean:132:0: 'KM.CountableBackwardPropagation.finiteBackward_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3547/3703] Built KM.BilateralDualNatural (1.0s)
+info: KM/BilateralDualNatural.lean:245:0: 'KM.BilateralDualNatural.dual_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BilateralDualNatural.lean:246:0: 'KM.BilateralDualNatural.dual_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BilateralDualNatural.lean:247:0: 'KM.BilateralDualNatural.positive_prefix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BilateralDualNatural.lean:248:0: 'KM.BilateralDualNatural.dual_right_first_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BilateralDualNatural.lean:249:0: 'KM.BilateralDualNatural.dual_left_first_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BilateralDualNatural.lean:250:0: 'KM.BilateralDualNatural.dual_right_second_eq_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BilateralDualNatural.lean:251:0: 'KM.BilateralDualNatural.dual_naturalBilateral' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3548/3703] Built DetStructures.Gibbs.Support (1.8s)
+✔ [3549/3703] Built DetStructures.Gibbs.Inverse (1.9s)
+✔ [3550/3703] Built KM.Graphical.FullPastFlowFactorization (2.1s)
+✔ [3551/3703] Built KM.Graphical.FiniteGraphicalLaw (2.3s)
+✔ [3552/3703] Built KM.Graphical.RealSemigroup (1.8s)
+✔ [3553/3703] Built KM.Graphical.GraphicalFDD (3.0s)
+ℹ [3554/3703] Built KM.NaturalSpectralApproximation (2.5s)
+info: KM/NaturalSpectralApproximation.lean:243:0: 'KM.NaturalSpectralApproximation.integral_approximation_polynomial_eventually_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/NaturalSpectralApproximation.lean:244:0: 'KM.NaturalSpectralApproximation.exists_weak_subsequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalSpectralApproximation.lean:245:0: 'KM.NaturalSpectralApproximation.exponential_polynomial_active_of_weak_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [3555/3703] Built KM.TaylorKernelAlgebra (2.9s)
+✔ [3556/3703] Built KM.PaddedTransferKernel (3.1s)
+ℹ [3557/3703] Built KM.BackwardHeatRemainder (2.6s)
+info: KM/BackwardHeatRemainder.lean:233:0: 'KM.BackwardHeatRemainder.backward_joint_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BackwardHeatRemainder.lean:234:0: 'KM.BackwardHeatRemainder.backward_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BackwardHeatRemainder.lean:235:0: 'KM.BackwardHeatRemainder.backward_succ_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BackwardHeatRemainder.lean:236:0: 'KM.BackwardHeatRemainder.backward_eq_heatRemainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3558/3705] Built KM.SpectralLinearFactorTridiagonal (2.6s)
+✔ [3559/3705] Built DetStructures.Gibbs (1.9s)
+✔ [3560/3705] Built KM.Graphical.FiniteEndpointPartition (1.9s)
+✔ [3561/3705] Built KM.Graphical.FiniteClockLocality (1.0s)
+✔ [3562/3705] Built KM.Graphical.JumpKernelBounds (2.3s)
+✔ [3563/3705] Built KM.Graphical.FiniteGraphicalExpansion (3.9s)
+✔ [3564/3707] Built KM.TaylorHeatCancellation (3.1s)
+ℹ [3566/3707] Built KM.CountableExtendedKernel (2.7s)
+info: KM/CountableExtendedKernel.lean:226:0: 'KM.CountableExtendedKernel.finitePrefixExpansion_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CountableExtendedKernel.lean:227:0: 'KM.CountableExtendedKernel.originalKernel_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CountableExtendedKernel.lean:228:0: 'KM.CountableExtendedKernel.dualKernel_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CountableExtendedKernel.lean:229:0: 'KM.CountableExtendedKernel.originalCutoffKernel_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CountableExtendedKernel.lean:230:0: 'KM.CountableExtendedKernel.dualCutoffKernel_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CountableExtendedKernel.lean:231:0: 'KM.CountableExtendedKernel.original_prefixGram_det_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CountableExtendedKernel.lean:232:0: 'KM.CountableExtendedKernel.dual_prefixGram_det_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CountableExtendedKernel.lean:233:0: 'KM.CountableExtendedKernel.original_correlations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CountableExtendedKernel.lean:234:0: 'KM.CountableExtendedKernel.dual_correlations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CountableExtendedKernel.lean:235:0: 'KM.CountableExtendedKernel.original_process_correlations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CountableExtendedKernel.lean:236:0: 'KM.CountableExtendedKernel.dual_process_correlations' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3567/3707] Built DetStructures.Multilevel.InitialPrefix.Tower (2.2s)
+✔ [3568/3707] Built KM.Graphical.AuxiliaryDualClockLaw (2.2s)
+✔ [3569/3707] Built KM.Graphical.FiniteGraphicalGeneral (2.5s)
+✔ [3570/3707] Built KM.Graphical.BirthDeathIdentification (3.4s)
+✔ [3573/3707] Built KM.CoherentFactorKernel (1.0s)
+ℹ [3574/3710] Built KM.PrefixKernelIdentification (3.7s)
+info: KM/PrefixKernelIdentification.lean:488:0: 'KM.PrefixKernelIdentification.prefixKernel_eq_backward_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/PrefixKernelIdentification.lean:489:0: 'KM.PrefixKernelIdentification.backward_polynomialCombination_heat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/PrefixKernelIdentification.lean:490:0: 'KM.PrefixKernelIdentification.prefixKernel_heat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/PrefixKernelIdentification.lean:491:0: 'KM.PrefixKernelIdentification.prefixKernel_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/PrefixKernelIdentification.lean:492:0: 'KM.PrefixKernelIdentification.prefixKernel_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3575/3710] Built KM.Graphical.FiniteGraphicalFDD (2.2s)
+ℹ [3576/3710] Built KM.Graphical.BirthDeathPaths (2.4s)
+info: KM/Graphical/BirthDeathPaths.lean:219:0: 'KM.Graphical.BirthDeathPaths.kernel_mass_embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BirthDeathPaths.lean:220:0: 'KM.Graphical.BirthDeathPaths.cylinder_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BirthDeathPaths.lean:221:0: 'KM.Graphical.BirthDeathPaths.measure_eq_of_ordered_cylinders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/BirthDeathPaths.lean:222:0: 'KM.Graphical.BirthDeathPaths.pathLaw_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BirthDeathPaths.lean:223:0: 'KM.Graphical.BirthDeathPaths.finiteObservationLaw_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3577/3710] Built KM.Graphical.FiniteLyapunov (3.5s)
+✔ [3579/3710] Built KM.Graphical.DualBirthDeathLaw (1.0s)
+✔ [3580/3710] Built KM.PolynomialMultiplierTransfers (2.2s)
+✔ [3582/3710] Built KM.CompactMixedCorrelations (1.8s)
+ℹ [3583/3710] Built KM.Graphical.CoalescingBirthDeathFamily (1.9s)
+info: KM/Graphical/CoalescingBirthDeathFamily.lean:156:0: 'KM.Graphical.CoalescingBirthDeathFamily.relativeTrajectoryLaw_eq_birthDeath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/CoalescingBirthDeathFamily.lean:157:0: 'KM.Graphical.CoalescingBirthDeathFamily.flowLaw_relative_marginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/CoalescingBirthDeathFamily.lean:158:0: 'KM.Graphical.CoalescingBirthDeathFamily.ae_coalescing_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/CoalescingBirthDeathFamily.lean:159:0: 'KM.Graphical.CoalescingBirthDeathFamily.actual_coalescing_birthDeath_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [3584/3710] Built KM.MinimalConservativity (1.9s)
+✔ [3585/3710] Built KM.Graphical.NaturalGraphicalStabilization (2.4s)
+✔ [3587/3710] Built KM.Graphical.DualBackwardFDD (2.2s)
+✔ [3588/3710] Built KM.MinimalRealSemigroup (2.1s)
+ℹ [3589/3712] Built KM.Graphical.NaturalDualComparison (1.9s)
+info: KM/Graphical/NaturalDualComparison.lean:101:0: 'KM.Graphical.NaturalDualComparison.finite_dual_le_reflected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalDualComparison.lean:102:0: 'KM.Graphical.NaturalDualComparison.finite_dual_ge_cemetery' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3591/3712] Built KM.Graphical.NaturalGraphicalFDD (2.1s)
+✔ [3592/3712] Built KM.Graphical.DualFiniteFDD (2.2s)
+ℹ [3593/3716] Built KM.NaturalLinkIntertwining (2.3s)
+info: KM/NaturalLinkIntertwining.lean:209:0: 'KM.NaturalLinkIntertwining.same_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalLinkIntertwining.lean:210:0: 'KM.NaturalLinkIntertwining.intertwiningSame' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3595/3716] Built KM.Graphical.NaturalDualStabilization (2.2s)
+info: KM/Graphical/NaturalDualStabilization.lean:113:0: 'KM.Graphical.NaturalDualStabilization.ae_reflected_localized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/NaturalDualStabilization.lean:114:0: 'KM.Graphical.NaturalDualStabilization.ae_horizon_stabilization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [3596/3716] Built KM.Graphical.NaturalIndependentPaths (2.2s)
+✔ [3597/3716] Built KM.Graphical.NaturalCoalescingFamily (2.2s)
+✔ [3598/3716] Built KM.Graphical.DualPathFDD (1.0s)
+ℹ [3601/3717] Built KM.NaturalUpIntertwining (2.1s)
+info: KM/NaturalUpIntertwining.lean:210:0: 'KM.NaturalUpIntertwining.up_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalUpIntertwining.lean:211:0: 'KM.NaturalUpIntertwining.intertwiningUp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalUpIntertwining.lean:212:0: 'KM.NaturalUpIntertwining.intertwinings' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3602/3717] Built KM.Graphical.BilateralClockComparison (2.3s)
+info: KM/Graphical/BilateralClockComparison.lean:297:0: 'KM.Graphical.BilateralClockComparison.right_finiteLaw_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BilateralClockComparison.lean:298:0: 'KM.Graphical.BilateralClockComparison.finite_le_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BilateralClockComparison.lean:299:0: 'KM.Graphical.BilateralClockComparison.map_mirrorSample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BilateralClockComparison.lean:300:0: 'KM.Graphical.BilateralClockComparison.finite_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3603/3717] Built KM.Graphical.NaturalDualFiniteLaw (2.6s)
+info: KM/Graphical/NaturalDualFiniteLaw.lean:322:0: 'KM.Graphical.NaturalDualFiniteLaw.liveKernel_eq_actual_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalDualFiniteLaw.lean:323:0: 'KM.Graphical.NaturalDualFiniteLaw.projection_intertwines' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalDualFiniteLaw.lean:324:0: 'KM.Graphical.NaturalDualFiniteLaw.actual_exp_live_eq_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalDualFiniteLaw.lean:325:0: 'KM.Graphical.NaturalDualFiniteLaw.finiteTransition_eq_actual_finite_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/NaturalDualFiniteLaw.lean:326:0: 'KM.Graphical.NaturalDualFiniteLaw.flow_endpoint_eq_transitionMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3604/3717] Built KM.Graphical.FiniteWindowCongruence (2.0s)
+info: KM/Graphical/FiniteWindowCongruence.lean:187:0: 'KM.Graphical.FiniteWindowCongruence.flow_eq_of_finite_survival' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/FiniteWindowCongruence.lean:188:0: 'KM.Graphical.FiniteWindowCongruence.ae_flow_window_iff_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/FiniteWindowCongruence.lean:189:0: 'KM.Graphical.FiniteWindowCongruence.ae_independent_window_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/FiniteWindowCongruence.lean:190:0: 'KM.Graphical.FiniteWindowCongruence.run_filter_of_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/FiniteWindowCongruence.lean:191:0: 'KM.Graphical.FiniteWindowCongruence.finite_congr_of_large_stays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/FiniteWindowCongruence.lean:192:0: 'KM.Graphical.FiniteWindowCongruence.finite_window_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/FiniteWindowCongruence.lean:193:0: 'KM.Graphical.FiniteWindowCongruence.ae_flow_window_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3605/3720] Built KM.Graphical.IndependentFiniteLocality (2.1s)
+info: KM/Graphical/IndependentFiniteLocality.lean:233:0: 'KM.Graphical.IndependentFiniteLocality.bounded_graphical_product_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/IndependentFiniteLocality.lean:234:0: 'KM.Graphical.IndependentFiniteLocality.measurableSet_killedObservation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/IndependentFiniteLocality.lean:235:0: 'KM.Graphical.IndependentFiniteLocality.killedObservation_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/IndependentFiniteLocality.lean:236:0: 'KM.Graphical.IndependentFiniteLocality.finite_killedObservation_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/IndependentFiniteLocality.lean:237:0: 'KM.Graphical.IndependentFiniteLocality.channelRate_localized_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/IndependentFiniteLocality.lean:238:0: 'KM.Graphical.IndependentFiniteLocality.paths_law_eq_localized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/IndependentFiniteLocality.lean:239:0: 'KM.Graphical.IndependentFiniteLocality.paths_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/IndependentFiniteLocality.lean:240:0: 'KM.Graphical.IndependentFiniteLocality.paths_law_eq_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/IndependentFiniteLocality.lean:241:0: 'KM.Graphical.IndependentFiniteLocality.paths_law_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/IndependentFiniteLocality.lean:242:0: 'KM.Graphical.IndependentFiniteLocality.ae_joint_horizon_stabilization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [3608/3721] Built KM.Graphical.NaturalFlowStationarity (1.8s)
+✔ [3609/3721] Built KM.Graphical.SharedKilledGenerator (1.7s)
+✔ [3610/3721] Built KM.Graphical.SharedKilledFinite (2.5s)
+ℹ [3611/3721] Built KM.Graphical.BilateralBoxDuality (2.8s)
+info: KM/Graphical/BilateralBoxDuality.lean:213:0: 'KM.Graphical.BilateralBoxDuality.generator_intertwines' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BilateralBoxDuality.lean:214:0: 'KM.Graphical.BilateralBoxDuality.exp_intertwines' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BilateralBoxDuality.lean:215:0: 'KM.Graphical.BilateralBoxDuality.flow_atom_eq_liveKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BilateralBoxDuality.lean:216:0: 'KM.Graphical.BilateralBoxDuality.liveKernel_intertwines' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BilateralBoxDuality.lean:217:0: 'KM.Graphical.BilateralBoxDuality.probability_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3612/3721] Built KM.Graphical.BoundedDualGraphicalLaw (2.1s)
+info: KM/Graphical/BoundedDualGraphicalLaw.lean:95:0: 'KM.Graphical.BoundedDualGraphicalLaw.ae_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BoundedDualGraphicalLaw.lean:96:0: 'KM.Graphical.BoundedDualGraphicalLaw.flow_live_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BoundedDualGraphicalLaw.lean:97:0: 'KM.Graphical.BoundedDualGraphicalLaw.transition_eq_endpointLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [3613/3721] Built KM.Graphical.NaturalRateApproximation (2.2s)
+ℹ [3615/3721] Built KM.Graphical.UnboundedKilledPaths (2.3s)
+info: KM/Graphical/UnboundedKilledPaths.lean:303:0: 'KM.Graphical.UnboundedKilledPaths.safeBox_embed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/UnboundedKilledPaths.lean:304:0: 'KM.Graphical.UnboundedKilledPaths.bounded_graphical_row_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/UnboundedKilledPaths.lean:305:0: 'KM.Graphical.UnboundedKilledPaths.bounded_observation_eq_pathLaw_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/UnboundedKilledPaths.lean:306:0: 'KM.Graphical.UnboundedKilledPaths.bounded_finite_observation_eq_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/UnboundedKilledPaths.lean:307:0: 'KM.Graphical.UnboundedKilledPaths.finite_observation_eq_finiteKilled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/UnboundedKilledPaths.lean:308:0: 'KM.Graphical.UnboundedKilledPaths.killedPathLaw_eq_kmDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3616/3721] Built KM.Graphical.NaturalClockFactorization (2.1s)
+ℹ [3618/3721] Built KM.Graphical.NaturalNonnegativeFlow (2.1s)
+info: KM/Graphical/NaturalNonnegativeFlow.lean:245:0: 'KM.Graphical.NaturalNonnegativeFlow.exists_quiet_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalNonnegativeFlow.lean:246:0: 'KM.Graphical.NaturalNonnegativeFlow.nonnegativeGood_of_rationalGood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/NaturalNonnegativeFlow.lean:247:0: 'KM.Graphical.NaturalNonnegativeFlow.ae_nonnegativeGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalNonnegativeFlow.lean:248:0: 'KM.Graphical.NaturalNonnegativeFlow.flow_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalNonnegativeFlow.lean:249:0: 'KM.Graphical.NaturalNonnegativeFlow.flow_isCadlag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalNonnegativeFlow.lean:250:0: 'KM.Graphical.NaturalNonnegativeFlow.ae_flow_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3619/3721] Built KM.NaturalSpectralApproximationTransition (2.0s)
+info: KM/NaturalSpectralApproximationTransition.lean:123:0: 'KM.NaturalSpectralApproximation.localized_transition_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/NaturalSpectralApproximationTransition.lean:124:0: 'KM.NaturalSpectralApproximation.transition_eq_integral_of_weak_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/NaturalSpectralApproximationTransition.lean:125:0: 'KM.NaturalSpectralApproximation.exists_spectralMeasure_transition_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/NaturalSpectralApproximationTransition.lean:126:0: 'KM.NaturalSpectralApproximation.transition_eq_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3620/3721] Built KM.Graphical.FiniteRateApproximation (2.0s)
+✔ [3623/3721] Built KM.Graphical.NaturalSiegmundDuality (1.9s)
+ℹ [3624/3721] Built KM.Graphical.NaturalKilledProcess (2.6s)
+info: KM/Graphical/NaturalKilledProcess.lean:502:0: 'KM.Graphical.NaturalKilledProcess.ae_underlying_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalKilledProcess.lean:503:0: 'KM.Graphical.NaturalKilledProcess.process_absorbing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalKilledProcess.lean:504:0: 'KM.Graphical.NaturalKilledProcess.process_cadlag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalKilledProcess.lean:505:0: 'KM.Graphical.NaturalKilledProcess.pathLaw_live_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalKilledProcess.lean:506:0: 'KM.Graphical.NaturalKilledProcess.pathLaw_cemetery_eq_one_sub_tsum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/NaturalKilledProcess.lean:507:0: 'KM.Graphical.NaturalKilledProcess.cadlagLaw_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalKilledProcess.lean:508:0: 'KM.Graphical.NaturalKilledProcess.cadlagLaw_live_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3625/3723] Built KM.Graphical.BilateralGraphicalStabilization (2.4s)
+info: KM/Graphical/BilateralGraphicalStabilization.lean:241:0: 'KM.Graphical.BilateralGraphicalStabilization.ae_right_localized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/BilateralGraphicalStabilization.lean:242:0: 'KM.Graphical.BilateralGraphicalStabilization.stays_of_two_auxiliary_survivals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/BilateralGraphicalStabilization.lean:243:0: 'KM.Graphical.BilateralGraphicalStabilization.ae_horizon_stabilization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/BilateralGraphicalStabilization.lean:244:0: 'KM.Graphical.BilateralGraphicalStabilization.ae_nonnegativeGood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/BilateralGraphicalStabilization.lean:245:0: 'KM.Graphical.BilateralGraphicalStabilization.finiteTransition_mass_monotone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/BilateralGraphicalStabilization.lean:246:0: 'KM.Graphical.BilateralGraphicalStabilization.flow_endpoint_eq_transitionMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3627/3723] Built KM.Graphical.NaturalDualNonnegativeFlow (2.1s)
+info: KM/Graphical/NaturalDualNonnegativeFlow.lean:111:0: 'KM.Graphical.NaturalDualNonnegativeFlow.ae_shifted_finite_stabilization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/NaturalDualNonnegativeFlow.lean:112:0: 'KM.Graphical.NaturalDualNonnegativeFlow.ae_nonnegativeGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalDualNonnegativeFlow.lean:113:0: 'KM.Graphical.NaturalDualNonnegativeFlow.ae_flow_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3628/3723] Built KM.NaturalHarmonicSemigroups (2.2s)
+info: KM/NaturalHarmonicSemigroups.lean:137:0: 'KM.RecursiveHarmonic.natural_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalHarmonicSemigroups.lean:138:0: 'KM.RecursiveHarmonic.natural_original_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalHarmonicSemigroups.lean:139:0: 'KM.RecursiveHarmonic.natural_dual_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalHarmonicSemigroups.lean:238:0: 'KM.KilledSemigroup.halfLine_kmDet_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalHarmonicSemigroups.lean:239:0: 'KM.KilledSemigroup.halfLine_kmDet_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalHarmonicSemigroups.lean:240:0: 'KM.KilledSemigroup.halfLine_killedMass_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalHarmonicSemigroups.lean:393:0: 'KM.DoobTransform.natural_intertwiningUp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalHarmonicSemigroups.lean:394:0: 'KM.DoobTransform.natural_intertwiningSame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalHarmonicSemigroups.lean:395:0: 'KM.DoobTransform.natural_original_stochasticSemigroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalHarmonicSemigroups.lean:396:0: 'KM.DoobTransform.natural_lower_stochasticSemigroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalHarmonicSemigroups.lean:397:0: 'KM.DoobTransform.natural_dual_stochasticSemigroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3631/3726] Built KM.Graphical.NaturalCoalescingSpace (2.1s)
+✔ [3632/3726] Built KM.Graphical.NaturalFlowMarkov (1.8s)
+ℹ [3633/3726] Built KM.Graphical.NaturalKilledMarkov (4.9s)
+info: KM/Graphical/NaturalKilledMarkov.lean:654:0: 'KM.Graphical.NaturalKilledMarkov.pi_indep_vectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalKilledMarkov.lean:655:0: 'KM.Graphical.NaturalKilledMarkov.futureEvent_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalKilledMarkov.lean:656:0: 'KM.Graphical.NaturalKilledMarkov.ae_cut_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalKilledMarkov.lean:657:0: 'KM.Graphical.NaturalKilledMarkov.past_event_live_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalKilledMarkov.lean:658:0: 'KM.Graphical.NaturalKilledMarkov.history_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalKilledMarkov.lean:659:0: 'KM.Graphical.NaturalKilledMarkov.pathLaw_fdd_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalKilledMarkov.lean:660:0: 'KM.Graphical.NaturalKilledMarkov.cadlagLaw_fdd_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalKilledMarkov.lean:661:0: 'KM.Graphical.NaturalKilledMarkov.history_endpoint_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalKilledMarkov.lean:662:0: 'KM.Graphical.NaturalKilledMarkov.kmDet_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3634/3729] Built KM.NaturalCoherentHeatMass (1.9s)
+info: KM/NaturalCoherentHeatMass.lean:168:0: 'KM.CoherentSpectralMass.heatMass_eq_doobKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalCoherentHeatMass.lean:169:0: 'KM.CoherentSpectralMass.mass_one_eq_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalCoherentHeatMass.lean:170:0: 'KM.CoherentSpectralMass.heatMass_countingProbability' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3637/3729] Built KM.NaturalDoobHorizon (1.8s)
+info: KM/NaturalDoobHorizon.lean:214:0: 'KM.NaturalDoobHorizon.terminal_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobHorizon.lean:215:0: 'KM.NaturalDoobHorizon.law_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobHorizon.lean:216:0: 'KM.NaturalDoobHorizon.ae_horizonLive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobHorizon.lean:217:0: 'KM.NaturalDoobHorizon.ae_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3638/3729] Built KM.BilateralMinimalSemigroup (1.9s)
+info: KM/BilateralMinimalSemigroup.lean:203:0: 'KM.BilateralMinimalSemigroup.active_endpoint_eq_transitionMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/BilateralMinimalSemigroup.lean:204:0: 'KM.BilateralMinimalSemigroup.transition_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BilateralMinimalSemigroup.lean:205:0: 'KM.BilateralMinimalSemigroup.transitionMass_row_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BilateralMinimalSemigroup.lean:206:0: 'KM.BilateralMinimalSemigroup.transitionMass_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BilateralMinimalSemigroup.lean:207:0: 'KM.BilateralMinimalSemigroup.transition_countingProbability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/BilateralMinimalSemigroup.lean:208:0: 'KM.BilateralMinimalSemigroup.finiteTransition_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3639/3729] Built KM.Graphical.NaturalKilledCemeteryMarkov (2.7s)
+info: KM/Graphical/NaturalKilledCemeteryMarkov.lean:736:0: 'KM.Graphical.NaturalKilledCemeteryMarkov.killed_past_event_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/NaturalKilledCemeteryMarkov.lean:737:0: 'KM.Graphical.NaturalKilledCemeteryMarkov.kernel_eq_pathLaw_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/NaturalKilledCemeteryMarkov.lean:738:0: 'KM.Graphical.NaturalKilledCemeteryMarkov.kernel_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalKilledCemeteryMarkov.lean:739:0: 'KM.Graphical.NaturalKilledCemeteryMarkov.past_event_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalKilledCemeteryMarkov.lean:740:0: 'KM.Graphical.NaturalKilledCemeteryMarkov.ae_history_iff_pastHistory' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/NaturalKilledCemeteryMarkov.lean:741:0: 'KM.Graphical.NaturalKilledCemeteryMarkov.pathLaw_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalKilledCemeteryMarkov.lean:742:0: 'KM.Graphical.NaturalKilledCemeteryMarkov.cadlagLaw_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalKilledCemeteryMarkov.lean:743:0: 'KM.Graphical.NaturalKilledCemeteryMarkov.kernel_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalKilledCemeteryMarkov.lean:744:0: 'KM.Graphical.NaturalKilledCemeteryMarkov.pathLaw_fdd_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalKilledCemeteryMarkov.lean:745:0: 'KM.Graphical.NaturalKilledCemeteryMarkov.kernel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalKilledCemeteryMarkov.lean:746:0: 'KM.Graphical.NaturalKilledCemeteryMarkov.cadlagPathLaw_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3640/3729] Built KM.SpectralEvolution (2.3s)
+info: KM/SpectralEvolution.lean:132:0: 'KM.SpectralEvolution.packed_evolution_eq_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/SpectralEvolution.lean:133:0: 'KM.SpectralEvolution.evolution_heat_eq_doobKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3642/3729] Built KM.CoherentGeneratingFunction (2.0s)
+info: KM/CoherentGeneratingFunction.lean:151:0: 'KM.CoherentSpectralMass.lemma83_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CoherentGeneratingFunction.lean:152:0: 'KM.CoherentSpectralMass.lemma83_unordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CoherentGeneratingFunction.lean:153:0: 'KM.CoherentSpectralMass.lemma83_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3643/3729] Built KM.NaturalDoobHorizonFDD (2.1s)
+info: KM/NaturalDoobHorizonFDD.lean:321:0: 'KM.NaturalDoobHorizon.law_restriction_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobHorizonFDD.lean:322:0: 'KM.NaturalDoobHorizon.law_fdd_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobHorizonFDD.lean:323:0: 'KM.NaturalDoobHorizon.law_cylinder_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3644/3729] Built KM.Graphical.AdmissibleCoalescingLaw (1.8s)
+info: KM/Graphical/AdmissibleCoalescingLaw.lean:152:0: 'KM.Graphical.AdmissibleCoalescingLaw.ae_active_nonnegativeGood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/AdmissibleCoalescingLaw.lean:153:0: 'KM.Graphical.AdmissibleCoalescingLaw.flowLaw_forget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/AdmissibleCoalescingLaw.lean:154:0: 'KM.Graphical.AdmissibleCoalescingLaw.coordinateLaw_forget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/AdmissibleCoalescingLaw.lean:155:0: 'KM.Graphical.AdmissibleCoalescingLaw.relativePathLaw_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/AdmissibleCoalescingLaw.lean:156:0: 'KM.Graphical.AdmissibleCoalescingLaw.relative_endpoint_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3645/3729] Built KM.Graphical.BilateralSiegmundDuality (1.9s)
+✔ [3646/3735] Built KM.BilateralIntertwining (2.3s)
+ℹ [3648/3735] Built KM.SpectralEvolutionPolynomial (2.6s)
+info: KM/SpectralEvolutionPolynomial.lean:170:0: 'KM.SpectralEvolution.spectralEntry_polynomial_eq_repr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/SpectralEvolutionPolynomial.lean:171:0: 'KM.SpectralEvolution.spectralEntry_polynomial_coeff_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3649/3735] Built KM.SpectralEvolutionNormalization (2.2s)
+info: KM/SpectralEvolutionNormalization.lean:93:0: 'KM.SpectralEvolution.polynomialJet_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/SpectralEvolutionNormalization.lean:94:0: 'KM.SpectralEvolution.lemma91_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3650/3735] Built KM.NaturalOriginalDoobLocality (2.4s)
+ℹ [3651/3735] Built KM.NaturalDoobSegments (2.1s)
+info: KM/NaturalDoobSegments.lean:179:0: 'KM.NaturalDoobSegments.trajectoryLaw_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobSegments.lean:180:0: 'KM.NaturalDoobSegments.trajectoryLaw_map_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobSegments.lean:181:0: 'KM.NaturalDoobSegments.ae_all_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobSegments.lean:182:0: 'KM.NaturalDoobSegments.ae_endpoint_gluing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobSegments.lean:183:0: 'KM.NaturalDoobSegments.ae_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3652/3735] Built KM.Graphical.AdmissibleIndependentPaths (2.1s)
+info: KM/Graphical/AdmissibleIndependentPaths.lean:208:0: 'KM.Graphical.AdmissibleIndependentPaths.clockLaw_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/AdmissibleIndependentPaths.lean:209:0: 'KM.Graphical.AdmissibleIndependentPaths.process_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/AdmissibleIndependentPaths.lean:210:0: 'KM.Graphical.AdmissibleIndependentPaths.process_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/AdmissibleIndependentPaths.lean:211:0: 'KM.Graphical.AdmissibleIndependentPaths.realCoordinate_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/AdmissibleIndependentPaths.lean:212:0: 'KM.Graphical.AdmissibleIndependentPaths.independent_realCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/AdmissibleIndependentPaths.lean:213:0: 'KM.Graphical.AdmissibleIndependentPaths.cadlagCoordinate_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/AdmissibleIndependentPaths.lean:214:0: 'KM.Graphical.AdmissibleIndependentPaths.ae_cadlagCoordinate_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/AdmissibleIndependentPaths.lean:215:0: 'KM.Graphical.AdmissibleIndependentPaths.independent_cadlagCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/AdmissibleIndependentPaths.lean:216:0: 'KM.Graphical.AdmissibleIndependentPaths.cadlagCoordinate_map_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/AdmissibleIndependentPaths.lean:217:0: 'KM.Graphical.AdmissibleIndependentPaths.coordinate_product_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/AdmissibleIndependentPaths.lean:218:0: 'KM.Graphical.AdmissibleIndependentPaths.cadlagPathMap_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/AdmissibleIndependentPaths.lean:219:0: 'KM.Graphical.AdmissibleIndependentPaths.cadlagPathLaw_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/AdmissibleIndependentPaths.lean:220:0: 'KM.Graphical.AdmissibleIndependentPaths.ae_joint_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/AdmissibleIndependentPaths.lean:221:0: 'KM.Graphical.AdmissibleIndependentPaths.ae_process_cadlag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/AdmissibleIndependentPaths.lean:222:0: 'KM.Graphical.AdmissibleIndependentPaths.endpoint_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/AdmissibleIndependentPaths.lean:223:0: 'KM.Graphical.AdmissibleIndependentPaths.cadlagPathLaw_endpoint_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/AdmissibleIndependentPaths.lean:224:0: 'KM.Graphical.AdmissibleIndependentPaths.endpoint_product_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/AdmissibleIndependentPaths.lean:225:0: 'KM.Graphical.AdmissibleIndependentPaths.dual_cemetery_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/AdmissibleIndependentPaths.lean:226:0: 'KM.Graphical.AdmissibleIndependentPaths.cadlag_dual_cemetery_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3653/3735] Built KM.Graphical.NaturalProperFlow (2.0s)
+info: KM/Graphical/NaturalProperFlow.lean:202:0: 'KM.Graphical.NaturalProperFlow.upper_all_starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalProperFlow.lean:203:0: 'KM.Graphical.NaturalProperFlow.ae_halfLine_integerUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalProperFlow.lean:204:0: 'KM.Graphical.NaturalProperFlow.ae_halfLine_properGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalProperFlow.lean:205:0: 'KM.Graphical.NaturalProperFlow.bilateral_complement_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalProperFlow.lean:206:0: 'KM.Graphical.NaturalProperFlow.ae_bilateral_properGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalProperFlow.lean:207:0: 'KM.Graphical.NaturalProperFlow.ae_admissible_properGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3654/3735] Built KM.MainIntertwinings (1.7s)
+ℹ [3655/3760] Built KM.Graphical.AdmissibleBlockEntries (1.0s)
+info: KM/Graphical/AdmissibleBlockEntries.lean:132:0: 'KM.Graphical.AdmissibleBlockEntries.up_D_cumulative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/AdmissibleBlockEntries.lean:133:0: 'KM.Graphical.AdmissibleBlockEntries.same_D_cumulative' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3658/3760] Built KM.BilateralKilledKarlinMcGregor (2.2s)
+✔ [3659/3760] Built KM.SpectralLinearFactor (2.4s)
+ℹ [3660/3760] Built KM.SpectralEvolutionExpPolynomial (2.2s)
+info: KM/SpectralEvolutionExpPolynomial.lean:171:0: 'KM.SpectralEvolution.evolution_polynomial_zero_off_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/SpectralEvolutionExpPolynomial.lean:172:0: 'KM.SpectralEvolution.evolution_polynomial_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/SpectralEvolutionExpPolynomial.lean:173:0: 'KM.SpectralEvolution.evolution_expPolynomial_finite_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/SpectralEvolutionExpPolynomial.lean:174:0: 'KM.SpectralEvolution.evolution_expPolynomial_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/SpectralEvolutionExpPolynomial.lean:175:0: 'KM.SpectralEvolution.packed_expPolynomial_evolution_eq_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3661/3760] Built KM.AlternatingGibbsHorizonEscape (2.5s)
+info: KM/AlternatingGibbsHorizonEscape.lean:251:0: 'KM.AlternatingGibbsHorizonEscape.bounded_exit_le_natural_exit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/AlternatingGibbsHorizonEscape.lean:252:0: 'KM.AlternatingGibbsHorizonEscape.bounded_boxSafe_tendsto_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3662/3765] Built KM.NaturalDoobPaths (2.1s)
+info: KM/NaturalDoobPaths.lean:125:0: 'KM.NaturalDoobPaths.pathLaw_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobPaths.lean:126:0: 'KM.NaturalDoobPaths.process_cadlag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobPaths.lean:127:0: 'KM.NaturalDoobPaths.ae_path_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobPaths.lean:128:0: 'KM.NaturalDoobPaths.ae_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobPaths.lean:129:0: 'KM.NaturalDoobPaths.first_unit_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3663/3765] Built KM.DoobUnitPathChain (2.7s)
+info: KM/DoobUnitPathChain.lean:313:0: 'KM.DoobUnitPathChain.trajectory_pair_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/DoobUnitPathChain.lean:314:0: 'KM.DoobUnitPathChain.ae_closed_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/DoobUnitPathChain.lean:315:0: 'KM.DoobUnitPathChain.pathLaw_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/DoobUnitPathChain.lean:316:0: 'KM.DoobUnitPathChain.ae_path_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/DoobUnitPathChain.lean:317:0: 'KM.DoobUnitPathChain.ae_path_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/DoobUnitPathChain.lean:318:0: 'KM.DoobUnitPathChain.first_unit_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/DoobUnitPathChain.lean:319:0: 'KM.DoobUnitPathChain.next_segment_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/DoobUnitPathChain.lean:320:0: 'KM.DoobUnitPathChain.samplePrefix_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3664/3765] Built KM.Graphical.NaturalInverseCut (2.0s)
+info: KM/Graphical/NaturalInverseCut.lean:149:0: 'KM.Graphical.NaturalInverseCut.inverseCut_isGreatest' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalInverseCut.lean:150:0: 'KM.Graphical.NaturalInverseCut.dualFlow_eq_inverseCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalInverseCut.lean:151:0: 'KM.Graphical.NaturalInverseCut.order_dualFlow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalInverseCut.lean:152:0: 'KM.Graphical.NaturalInverseCut.dualFlow_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalInverseCut.lean:153:0: 'KM.Graphical.NaturalInverseCut.halfLineInverseCut_eq_dualFlow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/NaturalInverseCut.lean:154:0: 'KM.Graphical.NaturalInverseCut.ae_admissible_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3667/3765] Built KM.NaturalSpectralExpansion (2.6s)
+info: KM/NaturalSpectralExpansion.lean:247:0: 'KM.NaturalSpectralExpansion.original_transition_from_far_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/NaturalSpectralExpansion.lean:248:0: 'KM.NaturalSpectralExpansion.original_expansion_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalSpectralExpansion.lean:249:0: 'KM.NaturalSpectralExpansion.coefficient_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalSpectralExpansion.lean:250:0: 'KM.NaturalSpectralExpansion.original_ordered_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalSpectralExpansion.lean:251:0: 'KM.NaturalSpectralExpansion.dual_ordered_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3669/3765] Built KM.Graphical.AdmissibleKilledLocalization (2.3s)
+✔ [3670/3765] Built KM.CoherentFactorKernelAlgebra (2.8s)
+ℹ [3671/3765] Built KM.SpectralEvolutionComposition (2.9s)
+info: KM/SpectralEvolutionComposition.lean:155:0: 'KM.SpectralEvolution.spectralEntry_expPolynomial_comp_hasSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/SpectralEvolutionComposition.lean:156:0: 'KM.SpectralEvolution.expPolynomial_evolution_comp_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/SpectralEvolutionComposition.lean:157:0: 'KM.SpectralEvolution.coherent_expPolynomial_evolution_hasSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [3672/3765] Built KM.NaturalAlternatingHorizonFiniteHistory (2.5s)
+ℹ [3673/3765] Built KM.Graphical.IndependentKilledFinite (5.8s)
+info: KM/Graphical/IndependentKilledFinite.lean:679:0: 'KM.Graphical.IndependentKilledFinite.cutoff_paths_eq_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/IndependentKilledFinite.lean:680:0: 'KM.Graphical.IndependentKilledFinite.rowGenerator_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/IndependentKilledFinite.lean:681:0: 'KM.Graphical.IndependentKilledFinite.safe_box_eq_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/IndependentKilledFinite.lean:682:0: 'KM.Graphical.IndependentKilledFinite.observation_valid_eq_safeBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/IndependentKilledFinite.lean:683:0: 'KM.Graphical.IndependentKilledFinite.finite_observation_eq_finiteKilled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [3675/3765] Built KM.ScalingStatements (2.2s)
+ℹ [3676/3765] Built KM.NaturalDoobPathFDD (3.0s)
+info: KM/NaturalDoobPathFDD.lean:588:0: 'KM.NaturalDoobPathFDD.process_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobPathFDD.lean:589:0: 'KM.NaturalDoobPathFDD.pathLaw_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobPathFDD.lean:590:0: 'KM.NaturalDoobPathFDD.next_segment_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobPathFDD.lean:591:0: 'KM.NaturalDoobPathFDD.samplePrefix_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobPathFDD.lean:592:0: 'KM.NaturalDoobPathFDD.grid_fdd_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobPathFDD.lean:593:0: 'KM.NaturalDoobPathFDD.grid_eval_law_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobPathFDD.lean:594:0: 'KM.NaturalDoobPathFDD.finite_eval_eq_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobPathFDD.lean:595:0: 'KM.NaturalDoobPathFDD.pathLaw_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobPathFDD.lean:596:0: 'KM.NaturalDoobPathFDD.pathLaw_restriction_eq_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3679/3765] Built KM.Graphical.NaturalDualBackwardLaw (2.1s)
+info: KM/Graphical/NaturalDualBackwardLaw.lean:125:0: 'KM.Graphical.NaturalDualBackwardLaw.transition_from_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalDualBackwardLaw.lean:126:0: 'KM.Graphical.NaturalDualBackwardLaw.halfLine_endpoint_eq_direct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/NaturalDualBackwardLaw.lean:127:0: 'KM.Graphical.NaturalDualBackwardLaw.bilateral_endpoint_eq_direct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/NaturalDualBackwardLaw.lean:128:0: 'KM.Graphical.NaturalDualBackwardLaw.backward_endpoint_eq_direct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3681/3765] Built KM.NaturalSpectralExpansionConvolution (2.1s)
+info: KM/NaturalSpectralExpansionConvolution.lean:124:0: 'KM.NaturalSpectralExpansion.powerCoefficient_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalSpectralExpansionConvolution.lean:125:0: 'KM.NaturalSpectralExpansion.phi_powerCoefficient_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalSpectralExpansionConvolution.lean:126:0: 'KM.NaturalSpectralExpansion.hatPhi_powerCoefficient_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalSpectralExpansionConvolution.lean:127:0: 'KM.NaturalSpectralExpansion.virtual_powerCoefficient_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3682/3765] Built KM.CoherentFactorKernelPrefix (1.9s)
+ℹ [3683/3765] Built KM.Graphical.SharedKMCoupling (1.9s)
+info: KM/Graphical/SharedKMCoupling.lean:77:0: 'KM.Graphical.SharedKMCoupling.arrowGenerator_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/SharedKMCoupling.lean:78:0: 'KM.Graphical.SharedKMCoupling.finite_endpoint_eq_finiteKilled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/SharedKMCoupling.lean:79:0: 'KM.Graphical.SharedKMCoupling.endpoint_eq_kmDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3684/3765] Built KM.Graphical.AdmissibleKilledProcess (2.3s)
+info: KM/Graphical/AdmissibleKilledProcess.lean:180:0: 'KM.Graphical.AdmissibleKilledProcess.process_cadlag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/AdmissibleKilledProcess.lean:181:0: 'KM.Graphical.AdmissibleKilledProcess.cadlagLaw_liveEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3685/3765] Built KM.SpectralTaylorPairings (2.2s)
+info: KM/SpectralTaylorPairings.lean:109:0: 'KM.SpectralEvolution.lemma83_of_taylorPairings' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/SpectralTaylorPairings.lean:110:0: 'KM.SpectralEvolution.lemma91_of_taylorPairings' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3686/3765] Built KM.DoobUnitPathChainFiniteHistory (2.7s)
+info: KM/DoobUnitPathChainFiniteHistory.lean:345:0: 'KM.DoobUnitPathChainFiniteHistory.grid_cylinder_mass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/DoobUnitPathChainFiniteHistory.lean:346:0: 'KM.DoobUnitPathChainFiniteHistory.grid_eval_law_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/DoobUnitPathChainFiniteHistory.lean:347:0: 'KM.DoobUnitPathChainFiniteHistory.finite_eval_eq_some_horizon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/DoobUnitPathChainFiniteHistory.lean:348:0: 'KM.DoobUnitPathChainFiniteHistory.pathLaw_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/DoobUnitPathChainFiniteHistory.lean:349:0: 'KM.DoobUnitPathChainFiniteHistory.pathLaw_finite_eval_eq_horizon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/DoobUnitPathChainFiniteHistory.lean:350:0: 'KM.DoobUnitPathChainFiniteHistory.pathLaw_restriction_eq_horizon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3688/3765] Built KM.NaturalDoobMarkov (2.5s)
+info: KM/NaturalDoobMarkov.lean:234:0: 'KM.NaturalDoobMarkov.history_terminal_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobMarkov.lean:235:0: 'KM.NaturalDoobMarkov.horizon_terminal_density_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobMarkov.lean:236:0: 'KM.NaturalDoobMarkov.killed_cadlag_history_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobMarkov.lean:237:0: 'KM.NaturalDoobMarkov.past_event_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobMarkov.lean:238:0: 'KM.NaturalDoobMarkov.past_event_terminal_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalDoobMarkov.lean:239:0: 'KM.NaturalDoobMarkov.past_event_cemetery_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3689/3765] Built KM.Graphical.DualInfimumProper (2.1s)
+info: KM/Graphical/DualInfimumProper.lean:115:0: 'KM.Graphical.DualInfimumProper.probability_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/DualInfimumProper.lean:116:0: 'KM.Graphical.DualInfimumProper.ae_dual_properGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3690/3765] Built KM.LocalTaylorContour (2.8s)
+info: KM/LocalTaylorContour.lean:296:0: 'KM.LocalTaylorContour.differentiableOn_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/LocalTaylorContour.lean:297:0: 'KM.LocalTaylorContour.remainder_eqOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/LocalTaylorContour.lean:298:0: 'KM.LocalTaylorContour.remainder_pow_mul_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/LocalTaylorContour.lean:299:0: 'KM.LocalTaylorContour.remainder_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/LocalTaylorContour.lean:300:0: 'KM.LocalTaylorContour.realPolynomial_quotient_remainder_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/LocalTaylorContour.lean:301:0: 'KM.LocalTaylorContour.coefficientContour_eq_iteratedDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/LocalTaylorContour.lean:302:0: 'KM.LocalTaylorContour.remainder_zero_eq_coefficientContour' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/LocalTaylorContour.lean:303:0: 'KM.LocalTaylorContour.remainder_zero_eq_iteratedDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/LocalTaylorContour.lean:304:0: 'KM.LocalTaylorContour.cauchy_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3691/3765] Built KM.Graphical.NaturalDualBackwardFDD (2.5s)
+info: KM/Graphical/NaturalDualBackwardFDD.lean:371:0: 'KM.Graphical.NaturalDualBackwardFDD.thresholdCut_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalDualBackwardFDD.lean:372:0: 'KM.Graphical.NaturalDualBackwardFDD.thresholdCut_eq_dualFlow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/NaturalDualBackwardFDD.lean:373:0: 'KM.Graphical.NaturalDualBackwardFDD.fullPastFlow_indep_futureDual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/NaturalDualBackwardFDD.lean:374:0: 'KM.Graphical.NaturalDualBackwardFDD.history_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalDualBackwardFDD.lean:375:0: 'KM.Graphical.NaturalDualBackwardFDD.finite_FDD' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalDualBackwardFDD.lean:376:0: 'KM.Graphical.NaturalDualBackwardFDD.directKernel_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalDualBackwardFDD.lean:377:0: 'KM.Graphical.NaturalDualBackwardFDD.directKernel_to_cemetery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/NaturalDualBackwardFDD.lean:378:0: 'KM.Graphical.NaturalDualBackwardFDD.halfLine_finite_FDD' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/NaturalDualBackwardFDD.lean:379:0: 'KM.Graphical.NaturalDualBackwardFDD.bilateral_finite_FDD' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3692/3765] Built KM.NaturalCoherentConvolutions (2.6s)
+info: KM/NaturalCoherentConvolutions.lean:159:0: 'KM.CoherentSpectralMass.sameConvolution_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalCoherentConvolutions.lean:160:0: 'KM.CoherentSpectralMass.upConvolution_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalCoherentConvolutions.lean:161:0: 'KM.CoherentSpectralMass.upConvolution_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3693/3765] Built KM.Graphical.CoalescingCDF (2.9s)
+info: KM/Graphical/CoalescingCDF.lean:294:0: 'KM.Graphical.CoalescingCDF.integral_indicator_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/CoalescingCDF.lean:295:0: 'KM.Graphical.CoalescingCDF.proposition25' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/CoalescingCDF.lean:296:0: 'KM.Graphical.CoalescingCDF.proposition28' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3694/3765] Built KM.Graphical.AdmissibleKilledMarkov (2.6s)
+info: KM/Graphical/AdmissibleKilledMarkov.lean:316:0: 'KM.Graphical.AdmissibleKilledMarkov.killed_past_live_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3695/3765] Built KM.Graphical.AdmissibleKilledKM (1.0s)
+info: KM/Graphical/AdmissibleKilledKM.lean:62:0: 'KM.Graphical.AdmissibleKilledKM.finite_shared_eq_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/AdmissibleKilledKM.lean:63:0: 'KM.Graphical.AdmissibleKilledKM.cadlagLaw_liveEndpoint_eq_kmDet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [3697/3769] Built KM.NaturalAlternatingHorizonGlobal (2.6s)
+ℹ [3698/3769] Built KM.Graphical.DualInfimumInverse (2.5s)
+info: KM/Graphical/DualInfimumInverse.lean:206:0: 'KM.Graphical.DualInfimumInverse.update_ge_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/DualInfimumInverse.lean:207:0: 'KM.Graphical.DualInfimumInverse.inverseCut_eq_backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/DualInfimumInverse.lean:208:0: 'KM.Graphical.DualInfimumInverse.source_inverse_eq_backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/DualInfimumInverse.lean:209:0: 'KM.Graphical.DualInfimumInverse.backward_negative_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/DualInfimumInverse.lean:210:0: 'KM.Graphical.DualInfimumInverse.ae_admissible_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3699/3769] Built KM.CoherentFactorContour (2.7s)
+ℹ [3700/3769] Built KM.NaturalCoherentIntertwining (2.9s)
+info: KM/NaturalCoherentIntertwining.lean:176:0: 'KM.CoherentSpectralMass.signed_same_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalCoherentIntertwining.lean:177:0: 'KM.CoherentSpectralMass.signed_up_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalCoherentIntertwining.lean:178:0: 'KM.CoherentSpectralMass.proposition84_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalCoherentIntertwining.lean:179:0: 'KM.CoherentSpectralMass.proposition84_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalCoherentIntertwining.lean:180:0: 'KM.CoherentSpectralMass.up_empty_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3701/3769] Built KM.Graphical.CoalescingCDFWeak (2.0s)
+info: KM/Graphical/CoalescingCDFWeak.lean:206:0: 'KM.Graphical.CoalescingCDFWeak.integral_indicator_det_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/CoalescingCDFWeak.lean:207:0: 'KM.Graphical.CoalescingCDFWeak.lower_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/CoalescingCDFWeak.lean:208:0: 'KM.Graphical.CoalescingCDFWeak.upper_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3702/3769] Built KM.Graphical.AdmissibleKilledCemeteryMarkov (2.8s)
+info: KM/Graphical/AdmissibleKilledCemeteryMarkov.lean:314:0: 'KM.Graphical.AdmissibleKilledCemeteryMarkov.killed_past_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/AdmissibleKilledCemeteryMarkov.lean:315:0: 'KM.Graphical.AdmissibleKilledCemeteryMarkov.kernel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/AdmissibleKilledCemeteryMarkov.lean:316:0: 'KM.Graphical.AdmissibleKilledCemeteryMarkov.kernel_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/AdmissibleKilledCemeteryMarkov.lean:317:0: 'KM.Graphical.AdmissibleKilledCemeteryMarkov.kernel_cemetery' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/AdmissibleKilledCemeteryMarkov.lean:318:0: 'KM.Graphical.AdmissibleKilledCemeteryMarkov.kernel_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/AdmissibleKilledCemeteryMarkov.lean:319:0: 'KM.Graphical.AdmissibleKilledCemeteryMarkov.pathLaw_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3703/3769] Built KM.Graphical.SharedStoppedPath (2.4s)
+info: KM/Graphical/SharedStoppedPath.lean:180:0: 'KM.Graphical.SharedStoppedPath.valid_of_valid_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/SharedStoppedPath.lean:181:0: 'KM.Graphical.SharedStoppedPath.ae_killedMap_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/SharedStoppedPath.lean:182:0: 'KM.Graphical.SharedStoppedPath.endpoint_eq_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3704/3769] Built KM.AdmissibleDoobHorizon (2.7s)
+info: KM/AdmissibleDoobHorizon.lean:250:0: 'KM.AdmissibleDoobHorizon.terminal_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/AdmissibleDoobHorizon.lean:251:0: 'KM.AdmissibleDoobHorizon.law_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/AdmissibleDoobHorizon.lean:252:0: 'KM.AdmissibleDoobHorizon.ae_horizonLive' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3705/3769] Built KM.PolynomialMultiplierGram (3.5s)
+✔ [3707/3771] Built KM.NaturalAlternatingHorizonProjectivity (2.7s)
+ℹ [3708/3771] Built KM.Graphical.DualInfimumRegularity (2.7s)
+info: KM/Graphical/DualInfimumRegularity.lean:199:0: 'KM.Graphical.DualInfimumRegularity.compact_forward_stabilization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/DualInfimumRegularity.lean:200:0: 'KM.Graphical.DualInfimumRegularity.supReversePath_eq_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/DualInfimumRegularity.lean:201:0: 'KM.Graphical.DualInfimumRegularity.ae_supReversePath_isCaglad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/DualInfimumRegularity.lean:202:0: 'KM.Graphical.DualInfimumRegularity.ae_infReversePath_isCaglad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [3709/3772] Built KM.Graphical.DualInfimumLaw (2.5s)
+warning: KM/Graphical/DualInfimumLaw.lean:117:6: Unused tactic linter: `change (flow R 0 t x ω ≤ y) = (x ≤ y)` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: KM/Graphical/DualInfimumLaw.lean:150:0: 'KM.Graphical.DualInfimumLaw.map_primalSample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/DualInfimumLaw.lean:151:0: 'KM.Graphical.DualInfimumLaw.mem_primalEvents_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/DualInfimumLaw.lean:152:0: 'KM.Graphical.DualInfimumLaw.probability_duality_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/DualInfimumLaw.lean:153:0: 'KM.Graphical.DualInfimumLaw.backward_endpoint_eq_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/DualInfimumLaw.lean:154:0: 'KM.Graphical.DualInfimumLaw.backward_transitionMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3710/3772] Built KM.CoherentFactorContourIdentification (2.6s)
+info: KM/CoherentFactorContourIdentification.lean:161:0: 'KM.CoherentFactorKernel.finiteKernel_eq_contourKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CoherentFactorContourIdentification.lean:162:0: 'KM.CoherentFactorKernel.paperFiniteKernel_det_eq_contour' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3711/3772] Built KM.CoherentFactorLaw (2.4s)
+info: KM/CoherentFactorLaw.lean:219:0: 'KM.CoherentFactorLaw.evolution_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CoherentFactorLaw.lean:220:0: 'KM.CoherentFactorLaw.mass_countingProbability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CoherentFactorLaw.lean:221:0: 'KM.CoherentFactorLaw.top_bind_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CoherentFactorLaw.lean:222:0: 'KM.CoherentFactorLaw.top_bind_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CoherentFactorLaw.lean:223:0: 'KM.CoherentFactorLaw.original_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CoherentFactorLaw.lean:224:0: 'KM.CoherentFactorLaw.dual_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CoherentFactorLaw.lean:225:0: 'KM.CoherentFactorLaw.dual_map_dropTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CoherentFactorLaw.lean:226:0: 'KM.CoherentFactorLaw.original_map_dropTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3712/3772] Built KM.Graphical.AdmissibleKilledDeterminantLaw (2.0s)
+info: KM/Graphical/AdmissibleKilledDeterminantLaw.lean:27:0: 'KM.Graphical.AdmissibleKilledCemeteryMarkov.kernel_live_eq_kmDet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/AdmissibleKilledDeterminantLaw.lean:28:0: 'KM.Graphical.AdmissibleKilledCemeteryMarkov.kernel_cemetery_eq_kmDet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3713/3772] Built KM.Graphical.BlockDoobProjectionKM (2.2s)
+info: KM/Graphical/BlockDoobProjectionKM.lean:112:0: 'KM.Graphical.BlockDoobProjectionKM.kmDet_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobProjectionKM.lean:113:0: 'KM.Graphical.BlockDoobProjectionKM.stochasticSemigroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3714/3772] Built KM.AdmissibleDoobFDD (2.8s)
+info: KM/AdmissibleDoobFDD.lean:178:0: 'KM.AdmissibleDoobFDD.law_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/AdmissibleDoobFDD.lean:179:0: 'KM.AdmissibleDoobFDD.law_past_live_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/AdmissibleDoobFDD.lean:180:0: 'KM.AdmissibleDoobFDD.law_fdd_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3715/3772] Built KM.Graphical.SharedStoppedPathMarkov (7.4s)
+info: KM/Graphical/SharedStoppedPathMarkov.lean:195:0: 'KM.Graphical.SharedStoppedPath.past_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3716/3772] Built KM.PolynomialMultiplierWindow (3.2s)
+✔ [3718/3772] Built KM.PolynomialMultiplierTaylor (2.4s)
+ℹ [3720/3772] Built KM.NaturalInfiniteAlternatingTrace (2.1s)
+info: KM/NaturalInfiniteAlternatingTrace.lean:205:0: 'KM.NaturalInfiniteAlternating.gluedLaw_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3721/3772] Built KM.Graphical.DualInfimumRegularityEndpoints (2.1s)
+info: KM/Graphical/DualInfimumRegularityEndpoints.lean:295:0: 'KM.Graphical.DualInfimumRegularity.infReversePath_eq_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/DualInfimumRegularityEndpoints.lean:296:0: 'KM.Graphical.DualInfimumRegularity.ae_supReversePath_continuousAt_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/DualInfimumRegularityEndpoints.lean:297:0: 'KM.Graphical.DualInfimumRegularity.ae_infReversePath_continuousAt_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/DualInfimumRegularityEndpoints.lean:298:0: 'KM.Graphical.DualInfimumRegularity.infPathLaw_map_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/DualInfimumRegularityEndpoints.lean:299:0: 'KM.Graphical.DualInfimumRegularity.supPathLaw_map_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/DualInfimumRegularityEndpoints.lean:300:0: 'KM.Graphical.DualInfimumRegularity.infFamilyPathLaw_map_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/DualInfimumRegularityEndpoints.lean:301:0: 'KM.Graphical.DualInfimumRegularity.supFamilyPathLaw_map_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3723/3772] Built KM.CoherentFactorKernelHeat (2.3s)
+ℹ [3724/3772] Built KM.Graphical.DualInfimumFDD (2.4s)
+info: KM/Graphical/DualInfimumFDD.lean:186:0: 'KM.Graphical.DualInfimumFDD.backward_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/DualInfimumFDD.lean:187:0: 'KM.Graphical.DualInfimumFDD.history_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/DualInfimumFDD.lean:188:0: 'KM.Graphical.DualInfimumFDD.finite_FDD' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/DualInfimumFDD.lean:189:0: 'KM.Graphical.DualInfimumFDD.finite_FDD_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3725/3772] Built KM.CoherentFactorLawArray (2.0s)
+info: KM/CoherentFactorLawArray.lean:265:0: 'KM.CoherentFactorLaw.finitePMF_map_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CoherentFactorLawArray.lean:266:0: 'KM.CoherentFactorLaw.arrayMeasure_map_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CoherentFactorLawArray.lean:267:0: 'KM.CoherentFactorLaw.arrayMeasure_ae_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CoherentFactorLawArray.lean:268:0: 'KM.CoherentFactorLaw.arrayMeasure_original_cylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CoherentFactorLawArray.lean:269:0: 'KM.CoherentFactorLaw.arrayMeasure_dual_cylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CoherentFactorLawArray.lean:270:0: 'KM.CoherentFactorLaw.arrayMeasure_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CoherentFactorLawArray.lean:271:0: 'KM.CoherentFactorLaw.law_existsUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3726/3772] Built KM.CoherentFactorSeparation (3.2s)
+ℹ [3727/3772] Built KM.AdmissibleDoobPathLaw (2.3s)
+info: KM/AdmissibleDoobPathLaw.lean:139:0: 'KM.AdmissibleDoobPathLaw.pathLaw_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/AdmissibleDoobPathLaw.lean:140:0: 'KM.AdmissibleDoobPathLaw.pathLaw_restriction_eq_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/AdmissibleDoobPathLaw.lean:141:0: 'KM.AdmissibleDoobPathLaw.canonicalDual_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3728/3772] Built KM.Graphical.SharedStoppedPathLaw (2.2s)
+info: KM/Graphical/SharedStoppedPathLaw.lean:137:0: 'KM.Graphical.SharedStoppedPath.fdd_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/SharedStoppedPathLaw.lean:138:0: 'KM.Graphical.SharedStoppedPath.cadlagLaw_eq_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3730/3772] Built KM.PolynomialMultiplierPrefix (3.4s)
+⚠ [3731/3772] Built KM.CoherentFactorBiorthogonality (4.1s)
+warning: KM/CoherentFactorBiorthogonality.lean:226:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: KM/CoherentFactorBiorthogonality.lean:233:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+ℹ [3732/3773] Built KM.Graphical.BlockFlowProbability (3.3s)
+info: KM/Graphical/BlockFlowProbability.lean:202:0: 'KM.Graphical.BlockFlowProbability.upEvent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowProbability.lean:203:0: 'KM.Graphical.BlockFlowProbability.sameEvent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowProbability.lean:204:0: 'KM.Graphical.BlockFlowProbability.up_intermediate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowProbability.lean:205:0: 'KM.Graphical.BlockFlowProbability.same_intermediate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3733/3773] Built KM.NaturalInfiniteAlternating (4.1s)
+info: KM/NaturalInfiniteAlternating.lean:184:0: 'KM.NaturalInfiniteAlternating.pathLaw_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalInfiniteAlternating.lean:185:0: 'KM.NaturalInfiniteAlternating.pathLaw_map_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalInfiniteAlternating.lean:186:0: 'KM.NaturalInfiniteAlternating.pathLaw_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalInfiniteAlternating.lean:187:0: 'KM.NaturalInfiniteAlternating.pathLaw_ae_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalInfiniteAlternating.lean:188:0: 'KM.NaturalInfiniteAlternating.pathLaw_cylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalInfiniteAlternating.lean:189:0: 'KM.NaturalInfiniteAlternating.fixedTimeLaw_packedLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalInfiniteAlternating.lean:190:0: 'KM.NaturalInfiniteAlternating.packedLawExistence' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3734/3773] Built KM.AdmissibleDoobMarkov (2.0s)
+info: KM/AdmissibleDoobMarkov.lean:94:0: 'KM.AdmissibleDoobMarkov.past_event_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/AdmissibleDoobMarkov.lean:95:0: 'KM.AdmissibleDoobMarkov.canonicalDual_past_event_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3737/3773] Built KM.CoherentFactorLawSource (3.0s)
+info: KM/CoherentFactorLawSource.lean:155:0: 'KM.CoherentFactorLaw.bddAbove_exitRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CoherentFactorLawSource.lean:156:0: 'KM.CoherentFactorLaw.factor_dominance_iff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CoherentFactorLawSource.lean:157:0: 'KM.CoherentFactorLaw.sourceRange_iff_sitewise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CoherentFactorLawSource.lean:158:0: 'KM.CoherentFactorLaw.multiplier_ofSourceRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CoherentFactorLawSource.lean:159:0: 'KM.CoherentFactorLaw.source_law_existsUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3738/3775] Built KM.PolynomialMultiplierEnsemble (3.1s)
+✔ [3739/3775] Built KM.PolynomialMultiplierIdentification (3.8s)
+ℹ [3740/3775] Built KM.Graphical.BlockFlowProbabilitySemigroup (2.7s)
+info: KM/Graphical/BlockFlowProbabilitySemigroup.lean:245:0: 'KM.Graphical.BlockFlowProbability.event_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowProbabilitySemigroup.lean:246:0: 'KM.Graphical.BlockFlowProbability.upEvent_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowProbabilitySemigroup.lean:247:0: 'KM.Graphical.BlockFlowProbability.sameEvent_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowProbabilitySemigroup.lean:248:0: 'KM.Graphical.BlockFlowProbability.upJointMass_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowProbabilitySemigroup.lean:249:0: 'KM.Graphical.BlockFlowProbability.sameJointMass_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3741/3775] Built KM.NaturalAlternatingMarkovFiniteHistory (2.4s)
+info: KM/NaturalAlternatingMarkovFiniteHistory.lean:141:0: 'KM.NaturalAlternatingMarkov.globalLaw_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalAlternatingMarkovFiniteHistory.lean:142:0: 'KM.NaturalAlternatingMarkov.globalLaw_cylinder_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalAlternatingMarkovFiniteHistory.lean:143:0: 'KM.NaturalAlternatingMarkov.globalLaw_snoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3743/3775] Built KM.CoherentFactorLawHeat (2.2s)
+info: KM/CoherentFactorLawHeat.lean:90:0: 'KM.CoherentFactorLaw.heat_top_eq_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CoherentFactorLawHeat.lean:91:0: 'KM.CoherentFactorLaw.heat_arrayMeasure_eq_fixedTimeLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/CoherentFactorLawHeat.lean:92:0: 'KM.CoherentFactorLaw.arrayMeasure_eq_fixedTimeLaw_of_no_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/CoherentFactorLawHeat.lean:93:0: 'KM.CoherentFactorLaw.compactHeat_eq_fixedTimeLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3744/3775] Built KM.Graphical.BlockFlowDifferencesRows (2.8s)
+ℹ [3745/3777] Built KM.CoherentFactorArrayInclusion (2.4s)
+info: KM/CoherentFactorArrayInclusion.lean:66:0: 'KM.CoherentFactorLaw.correlations_of_original_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3747/3780] Built KM.PolynomialMultiplierCorrelations (2.0s)
+ℹ [3748/3780] Built KM.Graphical.BlockDoobPathHistory (2.4s)
+info: KM/Graphical/BlockDoobPathHistory.lean:274:0: 'KM.Graphical.BlockDoobPathHistory.ClockSystem.history_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobPathHistory.lean:275:0: 'KM.Graphical.BlockDoobPathHistory.ClockSystem.history_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/BlockDoobPathHistory.lean:276:0: 'KM.Graphical.BlockDoobPathHistory.upClock_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobPathHistory.lean:277:0: 'KM.Graphical.BlockDoobPathHistory.sameClock_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3749/3780] Built KM.Graphical.BlockFlowProbabilityMarginals (2.2s)
+info: KM/Graphical/BlockFlowProbabilityMarginals.lean:172:0: 'KM.Graphical.BlockFlowProbability.upEvent_y_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowProbabilityMarginals.lean:173:0: 'KM.Graphical.BlockFlowProbability.sameEvent_y_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowProbabilityMarginals.lean:174:0: 'KM.Graphical.BlockFlowProbability.upJointMass_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowProbabilityMarginals.lean:175:0: 'KM.Graphical.BlockFlowProbability.sameJointMass_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3750/3780] Built KM.Graphical.BlockFlowLinkIntertwining (2.2s)
+info: KM/Graphical/BlockFlowLinkIntertwining.lean:180:0: 'KM.Graphical.BlockFlowLinkIntertwining.proposition213_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowLinkIntertwining.lean:181:0: 'KM.Graphical.BlockFlowLinkIntertwining.proposition213_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3751/3780] Built KM.Graphical.BlockFlowProbabilityHomogeneous (2.1s)
+info: KM/Graphical/BlockFlowProbabilityHomogeneous.lean:178:0: 'KM.Graphical.BlockFlowProbability.upJointKernel_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowProbabilityHomogeneous.lean:179:0: 'KM.Graphical.BlockFlowProbability.sameJointKernel_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowProbabilityHomogeneous.lean:180:0: 'KM.Graphical.BlockFlowProbability.upJointKernel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowProbabilityHomogeneous.lean:181:0: 'KM.Graphical.BlockFlowProbability.sameJointKernel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3752/3780] Built KM.NaturalAlternatingMarkov (2.4s)
+info: KM/NaturalAlternatingMarkov.lean:110:0: 'KM.NaturalAlternatingMarkov.full_past_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3755/3780] Built KM.Graphical.BlockFlowDifferencesEvents (3.0s)
+info: KM/Graphical/BlockFlowDifferencesEvents.lean:259:0: 'KM.Graphical.BlockFlowDifferencesEvents.upEvent_eq_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowDifferencesEvents.lean:260:0: 'KM.Graphical.BlockFlowDifferencesEvents.sameEvent_eq_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3757/3780] Built KM.CoherentFactorCorrelations (2.6s)
+info: KM/CoherentFactorCorrelations.lean:125:0: 'KM.CoherentFactorKernel.theorem104' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3758/3780] Built KM.Graphical.BlockDoobPathGeometry (2.5s)
+info: KM/Graphical/BlockDoobPathGeometry.lean:246:0: 'KM.Graphical.BlockDoobPathHistory.reflected_isCadlag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobPathGeometry.lean:247:0: 'KM.Graphical.BlockDoobPathHistory.ClockSystem.pathMap_ae_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobPathGeometry.lean:248:0: 'KM.Graphical.BlockDoobPathHistory.ae_upClock_observe_isCadlag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/BlockDoobPathGeometry.lean:249:0: 'KM.Graphical.BlockDoobPathHistory.ae_sameClock_observe_isCadlag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3759/3787] Built KM.Graphical.BlockFlowProbabilityBackwardAtoms (3.0s)
+info: KM/Graphical/BlockFlowProbabilityBackwardAtoms.lean:267:0: 'KM.Graphical.BlockFlowProbability.upBackward_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowProbabilityBackwardAtoms.lean:268:0: 'KM.Graphical.BlockFlowProbability.sameBackward_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowProbabilityBackwardAtoms.lean:269:0: 'KM.Graphical.BlockFlowProbability.upYEvent_eq_kmDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowProbabilityBackwardAtoms.lean:270:0: 'KM.Graphical.BlockFlowProbability.sameYEvent_eq_kmDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3761/3787] Built KM.NaturalAlternatingMarkovKernel (2.7s)
+info: KM/NaturalAlternatingMarkovKernel.lean:198:0: 'KM.NaturalAlternatingMarkov.transitionMeasure_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalAlternatingMarkovKernel.lean:199:0: 'KM.NaturalAlternatingMarkov.full_past_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalAlternatingMarkovKernel.lean:200:0: 'KM.NaturalAlternatingMarkov.full_past_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3762/3787] Built KM.Graphical.BlockFlowDifferences (2.0s)
+info: KM/Graphical/BlockFlowDifferences.lean:213:0: 'KM.Graphical.BlockFlowDifferences.upKernel_eq_upJointKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowDifferences.lean:214:0: 'KM.Graphical.BlockFlowDifferences.sameKernel_eq_sameJointKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/BlockFlowDifferences.lean:215:0: 'KM.Graphical.BlockFlowDifferences.upKernel_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowDifferences.lean:216:0: 'KM.Graphical.BlockFlowDifferences.sameKernel_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowDifferences.lean:217:0: 'KM.Graphical.BlockFlowDifferences.upKernel_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowDifferences.lean:218:0: 'KM.Graphical.BlockFlowDifferences.sameKernel_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowDifferences.lean:219:0: 'KM.Graphical.BlockFlowDifferences.upKernel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowDifferences.lean:220:0: 'KM.Graphical.BlockFlowDifferences.sameKernel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3763/3787] Built KM.Graphical.DualInfimumRegularitySpatialLaw (2.9s)
+info: KM/Graphical/DualInfimumRegularitySpatialLaw.lean:440:0: 'KM.Graphical.DualInfimumRegularity.upBackward_spatialLaw_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/DualInfimumRegularitySpatialLaw.lean:441:0: 'KM.Graphical.DualInfimumRegularity.sameBackward_spatialLaw_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/DualInfimumRegularitySpatialLaw.lean:442:0: 'KM.Graphical.DualInfimumRegularity.upBackward_spatialLaw_finite_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/DualInfimumRegularitySpatialLaw.lean:443:0: 'KM.Graphical.DualInfimumRegularity.sameBackward_spatialLaw_finite_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/DualInfimumRegularitySpatialLaw.lean:444:0: 'KM.Graphical.DualInfimumRegularity.upBackward_spatialLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/DualInfimumRegularitySpatialLaw.lean:445:0: 'KM.Graphical.DualInfimumRegularity.sameBackward_spatialLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3765/3788] Built KM.Graphical.BlockFlowProbabilityProjection (2.1s)
+info: KM/Graphical/BlockFlowProbabilityProjection.lean:149:0: 'KM.Graphical.BlockFlowProbability.kmDet_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowProbabilityProjection.lean:150:0: 'KM.Graphical.BlockFlowProbability.proposition211_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowProbabilityProjection.lean:151:0: 'KM.Graphical.BlockFlowProbability.proposition211_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowProbabilityProjection.lean:152:0: 'KM.Graphical.BlockFlowProbability.upJointMass_row_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowProbabilityProjection.lean:153:0: 'KM.Graphical.BlockFlowProbability.sameJointMass_row_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3768/3788] Built KM.ScalingHeatRemainder (2.3s)
+ℹ [3769/3788] Built KM.NaturalInfiniteAlternatingMarkovKernel (1.0s)
+info: KM/NaturalInfiniteAlternatingMarkovKernel.lean:115:0: 'KM.NaturalInfiniteAlternatingMarkov.transitionMeasure_map_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/NaturalInfiniteAlternatingMarkovKernel.lean:116:0: 'KM.NaturalInfiniteAlternatingMarkov.transitionMeasure_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/NaturalInfiniteAlternatingMarkovKernel.lean:117:0: 'KM.NaturalInfiniteAlternatingMarkov.transitionKernel_markov' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3772/3790] Built KM.Graphical.BlockFlowLiteralProjection (1.9s)
+info: KM/Graphical/BlockFlowLiteralProjection.lean:67:0: 'KM.Graphical.BlockFlowLiteralProjection.proposition211_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowLiteralProjection.lean:68:0: 'KM.Graphical.BlockFlowLiteralProjection.proposition211_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowLiteralProjection.lean:69:0: 'KM.Graphical.BlockFlowLiteralProjection.proposition213_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowLiteralProjection.lean:70:0: 'KM.Graphical.BlockFlowLiteralProjection.proposition213_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowLiteralProjection.lean:71:0: 'KM.Graphical.BlockFlowLiteralProjection.upKernel_row_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockFlowLiteralProjection.lean:72:0: 'KM.Graphical.BlockFlowLiteralProjection.sameKernel_row_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3774/3790] Built KM.NaturalInfiniteAlternatingMarkov (2.3s)
+info: KM/NaturalInfiniteAlternatingMarkov.lean:217:0: 'KM.NaturalInfiniteAlternatingMarkov.full_past_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/NaturalInfiniteAlternatingMarkov.lean:218:0: 'KM.NaturalInfiniteAlternatingMarkov.full_past_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3775/3790] Built KM.Graphical.BlockDoobProjection (2.2s)
+info: KM/Graphical/BlockDoobProjection.lean:319:0: 'KM.Graphical.BlockDoobProjection.theorem214_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobProjection.lean:320:0: 'KM.Graphical.BlockDoobProjection.theorem214_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobProjection.lean:321:0: 'KM.Graphical.BlockDoobProjection.theorem216_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobProjection.lean:322:0: 'KM.Graphical.BlockDoobProjection.theorem216_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobProjection.lean:323:0: 'KM.Graphical.BlockDoobProjection.upKernelH_stochasticSemigroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/BlockDoobProjection.lean:324:0: 'KM.Graphical.BlockDoobProjection.sameKernelH_stochasticSemigroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [3776/3790] Built KM.ScalingPoissonBasic (1.7s)
+✔ [3778/3790] Built KM.ScalingPoissonDomination (2.3s)
+ℹ [3779/3790] Built KM.Graphical.BlockDoobPathWeights (2.2s)
+info: KM/Graphical/BlockDoobPathWeights.lean:147:0: 'KM.Graphical.BlockDoobPathHistory.upInterval_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobPathWeights.lean:148:0: 'KM.Graphical.BlockDoobPathHistory.sameInterval_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobPathWeights.lean:149:0: 'KM.Graphical.BlockDoobPathHistory.ClockSystem.weighted_history' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3781/3790] Built KM.Graphical.BlockDoobProjectionFDD (2.1s)
+info: KM/Graphical/BlockDoobProjectionFDD.lean:139:0: 'KM.Graphical.BlockDoobProjectionFDD.proposition215_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobProjectionFDD.lean:140:0: 'KM.Graphical.BlockDoobProjectionFDD.theorem216_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobProjectionFDD.lean:141:0: 'KM.Graphical.BlockDoobProjectionFDD.proposition215_conditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/BlockDoobProjectionFDD.lean:142:0: 'KM.Graphical.BlockDoobProjectionFDD.theorem216_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3782/3816] Built KM.ScalingHeatDomination (2.5s)
+warning: KM/ScalingHeatDomination.lean:80:10: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: KM/ScalingHeatDomination.lean:80:14: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: KM/ScalingHeatDomination.lean:80:14: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ℹ [3837/3892] Built KM.Graphical.BlockDoobPathHorizon (2.3s)
+info: KM/Graphical/BlockDoobPathHorizon.lean:224:0: 'KM.Graphical.BlockDoobPathHistory.upHorizonLaw_observations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobPathHorizon.lean:225:0: 'KM.Graphical.BlockDoobPathHistory.sameHorizonLaw_observations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/BlockDoobPathHorizon.lean:226:0: 'KM.Graphical.BlockDoobPathHistory.upHorizonLaw_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobPathHorizon.lean:227:0: 'KM.Graphical.BlockDoobPathHistory.sameHorizonLaw_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/BlockDoobPathHorizon.lean:228:0: 'KM.Graphical.BlockDoobPathHistory.upHorizonLaw_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobPathHorizon.lean:229:0: 'KM.Graphical.BlockDoobPathHistory.sameHorizonLaw_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobPathHorizon.lean:230:0: 'KM.Graphical.BlockDoobPathHistory.upHorizonLaw_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobPathHorizon.lean:231:0: 'KM.Graphical.BlockDoobPathHistory.sameHorizonLaw_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3839/3892] Built KM.SpectralEvolutionIntertwiningScalar (1.0s)
+⚠ [3841/3892] Built KM.Graphical.BlockRawTraceRegularity (1.9s)
+warning: KM/Graphical/BlockRawTraceRegularity.lean:80:0: automatically included section variable(s) unused in theorem `KM.Graphical.BlockRawTrace.map_decodeTrace_rationalTrace`:
+  [DiscreteTopology α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DiscreteTopology α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3842/3892] Built KM.ScalingSingleLevel (2.5s)
+✔ [3843/3892] Built KM.ScalingParticleHoleAlgebra (2.1s)
+ℹ [3844/3892] Built KM.Graphical.BlockDoobPathSurvival (1.8s)
+info: KM/Graphical/BlockDoobPathSurvival.lean:137:0: 'KM.Graphical.BlockDoobPathHistory.upSurvivalLaw_observations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/BlockDoobPathSurvival.lean:138:0: 'KM.Graphical.BlockDoobPathHistory.sameSurvivalLaw_observations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/BlockDoobPathSurvival.lean:139:0: 'KM.Graphical.BlockDoobPathHistory.ae_upSurvivalLaw_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobPathSurvival.lean:140:0: 'KM.Graphical.BlockDoobPathHistory.ae_sameSurvivalLaw_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3846/3894] Built KM.Graphical.BlockDoobPathFDD (1.9s)
+info: KM/Graphical/BlockDoobPathFDD.lean:135:0: 'KM.Graphical.BlockDoobPathHistory.upHorizonLaw_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobPathFDD.lean:136:0: 'KM.Graphical.BlockDoobPathHistory.sameHorizonLaw_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3847/3894] Built KM.Graphical.BlockRawKernel (2.4s)
+✔ [3849/3899] Built KM.SpectralEvolutionIntertwining (2.0s)
+ℹ [3851/3899] Built KM.Graphical.BlockDoobPath (3.2s)
+info: KM/Graphical/BlockDoobPath.lean:129:0: 'KM.Graphical.BlockDoobPathHistory.upPathLaw_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobPath.lean:130:0: 'KM.Graphical.BlockDoobPathHistory.samePathLaw_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobPath.lean:131:0: 'KM.Graphical.BlockDoobPathHistory.upPathLaw_restriction_eq_horizon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/BlockDoobPath.lean:132:0: 'KM.Graphical.BlockDoobPathHistory.samePathLaw_restriction_eq_horizon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/BlockDoobPath.lean:133:0: 'KM.Graphical.BlockDoobPathHistory.upHorizonLaw_projective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobPath.lean:134:0: 'KM.Graphical.BlockDoobPathHistory.sameHorizonLaw_projective' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3852/3899] Built KM.Graphical.BlockRawSurvivorFDD (2.0s)
+✔ [3853/3901] Built KM.Graphical.BlockRawHistory (2.7s)
+✔ [3854/3913] Built KM.Graphical.BlockRawQuiet (3.1s)
+ℹ [3857/3913] Built KM.Graphical.BlockDoobPathMarkov (2.6s)
+info: KM/Graphical/BlockDoobPathMarkov.lean:204:0: 'KM.Graphical.BlockDoobPathHistory.upPathLaw_past_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobPathMarkov.lean:205:0: 'KM.Graphical.BlockDoobPathHistory.samePathLaw_past_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3858/3913] Built KM.ScalingPoissonLimit (3.3s)
+✔ [3859/3913] Built KM.Graphical.BlockRawSkeleton (1.9s)
+✔ [3861/3918] Built KM.Graphical.BlockRawFiniteLaw (2.1s)
+⚠ [3862/3918] Built KM.Graphical.BlockRawDomination (2.2s)
+warning: KM/Graphical/BlockRawDomination.lean:92:8: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hitsOn, hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: KM/Graphical/BlockRawDomination.lean:163:29: This simp argument is unused:
+  probability
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [expect, Set.indicator_apply, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: KM/Graphical/BlockRawDomination.lean:163:42: This simp argument is unused:
+  expect
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [probability, Set.indicator_apply, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: KM/Graphical/BlockRawDomination.lean:163:50: This simp argument is unused:
+  Set.indicator_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [probability, expect, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3865/3918] Built KM.Graphical.BlockRawContinuity (2.6s)
+✔ [3866/3918] Built KM.GibbsFiltering (2.9s)
+ℹ [3867/3918] Built KM.Graphical.BlockDoobPathProjection (2.7s)
+info: KM/Graphical/BlockDoobPathProjection.lean:246:0: 'KM.Graphical.BlockDoobPathHistory.upLinkedPathLaw_projected_fdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/BlockDoobPathProjection.lean:247:0: 'KM.Graphical.BlockDoobPathHistory.sameLinkedPathLaw_projected_fdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [3868/3918] Built KM.ScalingHeatConvergence (2.4s)
+✔ [3869/3918] Built KM.TorusCharacteristic (2.4s)
+⚠ [3870/3918] Built KM.Graphical.BlockRawTrace (2.6s)
+warning: KM/Graphical/BlockRawTrace.lean:39:0: automatically included section variable(s) unused in theorem `KM.Graphical.BlockRawTrace.project_measurable`:
+  [Countable α]
+  [MeasurableSingletonClass α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Countable α] [MeasurableSingletonClass α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KM/Graphical/BlockRawTrace.lean:172:0: automatically included section variable(s) unused in theorem `KM.Graphical.BlockRawTrace.coherent_restrict`:
+  [Countable α]
+  [MeasurableSpace α]
+  [MeasurableSingletonClass α]
+  [Nonempty α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Countable α] [MeasurableSpace α] [MeasurableSingletonClass α] [Nonempty α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KM/Graphical/BlockRawTrace.lean:186:0: automatically included section variable(s) unused in theorem `KM.Graphical.BlockRawTrace.trace_measurable`:
+  [Countable α]
+  [MeasurableSingletonClass α]
+  [Nonempty α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Countable α] [MeasurableSingletonClass α] [Nonempty α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3872/3918] Built KM.Graphical.BlockRawAtoms (2.2s)
+✔ [3873/3918] Built KM.Graphical.BlockRawNoResurrection (1.0s)
+⚠ [3875/3940] Built KM.Graphical.BlockRawOscillationGrid (3.2s)
+warning: KM/Graphical/BlockRawOscillationGrid.lean:36:0: automatically included section variable(s) unused in theorem `KM.Graphical.BlockRawOscillationGrid.gridWitness_mono`:
+  [MeasurableSpace (Option α)]
+  [MeasurableSingletonClass (Option α)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace (Option α)] [MeasurableSingletonClass (Option α)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KM/Graphical/BlockRawOscillationGrid.lean:42:0: automatically included section variable(s) unused in theorem `KM.Graphical.BlockRawOscillationGrid.gridWitness_antitone`:
+  [MeasurableSpace (Option α)]
+  [MeasurableSingletonClass (Option α)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace (Option α)] [MeasurableSingletonClass (Option α)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KM/Graphical/BlockRawOscillationGrid.lean:48:0: automatically included section variable(s) unused in theorem `KM.Graphical.BlockRawOscillationGrid.witness_antitone`:
+  [MeasurableSpace (Option α)]
+  [MeasurableSingletonClass (Option α)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace (Option α)] [MeasurableSingletonClass (Option α)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KM/Graphical/BlockRawOscillationGrid.lean:55:0: automatically included section variable(s) unused in theorem `KM.Graphical.BlockRawOscillationGrid.iUnion_gridWitness`:
+  [MeasurableSpace (Option α)]
+  [MeasurableSingletonClass (Option α)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace (Option α)] [MeasurableSingletonClass (Option α)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KM/Graphical/BlockRawOscillationGrid.lean:127:0: automatically included section variable(s) unused in theorem `KM.Graphical.BlockRawOscillationGrid.not_witness_of_boundedOscillation`:
+  [MeasurableSpace (Option α)]
+  [MeasurableSingletonClass (Option α)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace (Option α)] [MeasurableSingletonClass (Option α)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KM/Graphical/BlockRawOscillationGrid.lean:323:35: `List.getLast?_eq_getLast` has been deprecated: Use `List.getLast?_eq_some_getLast` instead
+
+Hint: Replace the deprecated name:
+  List.getLast?_eq_s̲o̲m̲e̲_̲getLast
+warning: KM/Graphical/BlockRawOscillationGrid.lean:306:0: automatically included section variable(s) unused in theorem `KM.Graphical.BlockRawOscillationGrid.hitsOn_of_gridWitness`:
+  [MeasurableSpace (Option α)]
+  [MeasurableSingletonClass (Option α)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace (Option α)] [MeasurableSingletonClass (Option α)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KM/Graphical/BlockRawOscillationGrid.lean:354:0: automatically included section variable(s) unused in theorem `KM.Graphical.BlockRawOscillationGrid.witness_of_hitsOn_sorted`:
+  [MeasurableSpace (Option α)]
+  [MeasurableSingletonClass (Option α)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace (Option α)] [MeasurableSingletonClass (Option α)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KM/Graphical/BlockRawOscillationGrid.lean:384:8: automatically included section variable(s) unused in theorem `_private.KM.Graphical.BlockRawOscillationGrid.0.KM.Graphical.BlockRawOscillationGrid.alternating_dropLast_live`:
+  [MeasurableSpace (Option α)]
+  [MeasurableSingletonClass (Option α)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace (Option α)] [MeasurableSingletonClass (Option α)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KM/Graphical/BlockRawOscillationGrid.lean:439:8: automatically included section variable(s) unused in theorem `_private.KM.Graphical.BlockRawOscillationGrid.0.KM.Graphical.BlockRawOscillationGrid.alternating_tail_pos`:
+  [MeasurableSpace (Option α)]
+  [MeasurableSingletonClass (Option α)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace (Option α)] [MeasurableSingletonClass (Option α)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [3876/3940] Built KM.Graphical.BlockDoobPathProjectionLaw (2.4s)
+info: KM/Graphical/BlockDoobPathProjectionLaw.lean:317:0: 'KM.Graphical.BlockDoobPathHistory.proposition215_pathLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobPathProjectionLaw.lean:318:0: 'KM.Graphical.BlockDoobPathHistory.theorem216_pathLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobPathProjectionLaw.lean:319:0: 'KM.Graphical.BlockDoobPathHistory.proposition215_path_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/BlockDoobPathProjectionLaw.lean:320:0: 'KM.Graphical.BlockDoobPathHistory.theorem216_path_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/Graphical/BlockDoobPathProjectionLaw.lean:321:0: 'KM.Graphical.BlockDoobPathHistory.proposition215_path_conditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/Graphical/BlockDoobPathProjectionLaw.lean:322:0: 'KM.Graphical.BlockDoobPathHistory.theorem216_path_conditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [3877/3940] Built KM.ScalingTheorem (2.2s)
+warning: KM/ScalingTheorem.lean:52:18: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: KM/ScalingTheorem.lean:79:18: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+info: KM/ScalingTheorem.lean:128:0: 'KM.ScalingLimit.theorem14_corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/ScalingTheorem.lean:129:0: 'KM.ScalingLimit.correctedKernel_eq_printed_of_no_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3878/3940] Built KM.Graphical.BlockRawRational (2.2s)
+✔ [3879/3940] Built KM.Graphical.BlockRawRealTimes (2.2s)
+⚠ [3880/3940] Built KM.Graphical.BlockRawSurvivorLaw (2.0s)
+warning: KM/Graphical/BlockRawSurvivorLaw.lean:25:0: automatically included section variable(s) unused in theorem `KM.Graphical.BlockRawSurvivorLaw.tupleMeasure_atom`:
+  [TopologicalSpace (Option α)]
+  [DiscreteTopology (Option α)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace (Option α)] [DiscreteTopology (Option α)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3882/3940] Built KM.ExchangeableProduct (2.3s)
+ℹ [3883/3940] Built KM.GeneralGibbsPoissonMoment (2.1s)
+info: KM/GeneralGibbsPoissonMoment.lean:44:0: 'KM.GeneralGibbs.poisson_mean_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsPoissonMoment.lean:45:0: 'KM.GeneralGibbs.poisson_weights_mean_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3884/3940] Built KM.GibbsPastFiltering (2.4s)
+✔ [3885/3940] Built KM.GeneralGibbsInputs (2.1s)
+✔ [3886/3940] Built KM.ScalingOccupationConvergence (1.0s)
+✔ [3887/3940] Built KM.Graphical.BlockRawActualLower (2.3s)
+⚠ [3888/3940] Built KM.Graphical.BlockRawGridDomination (1.0s)
+warning: KM/Graphical/BlockRawGridDomination.lean:28:0: automatically included section variable(s) unused in theorem `KM.Graphical.BlockRawGridDomination.tupleMeasure_eq`:
+  [TopologicalSpace (Option α)]
+  [DiscreteTopology (Option α)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace (Option α)] [DiscreteTopology (Option α)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KM/Graphical/BlockRawGridDomination.lean:32:0: automatically included section variable(s) unused in theorem `KM.Graphical.BlockRawGridDomination.tuplePMF_map_ofFn`:
+  [Countable α]
+  [TopologicalSpace (Option α)]
+  [DiscreteTopology (Option α)]
+  [MeasurableSpace (Option α)]
+  [MeasurableSingletonClass (Option α)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Countable
+  α] [TopologicalSpace
+  (Option
+    α)] [DiscreteTopology (Option α)] [MeasurableSpace (Option α)] [MeasurableSingletonClass (Option α)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3889/3940] Built KM.PrefixProbability (2.5s)
+✔ [3890/3940] Built DetStructures.Multilevel.FiniteIntertwining (3.4s)
+✔ [3891/3940] Built KM.GibbsPastMixture (2.3s)
+ℹ [3892/3940] Built KM.GeneralGibbsOneSitePotentials (2.9s)
+info: KM/GeneralGibbsOneSitePotentials.lean:204:0: 'KM.GeneralGibbs.halfLineComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsOneSitePotentials.lean:205:0: 'KM.GeneralGibbs.originalHalfLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsOneSitePotentials.lean:206:0: 'KM.GeneralGibbs.dualHalfLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsOneSitePotentials.lean:207:0: 'KM.GeneralGibbs.bilateralPotential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsOneSitePotentials.lean:208:0: 'KM.GeneralGibbs.BaseRates.originalPotential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsOneSitePotentials.lean:209:0: 'KM.GeneralGibbs.BaseRates.dualPotential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsOneSitePotentials.lean:210:0: 'KM.GeneralGibbs.BaseRates.sitePotential' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3893/3940] Built KM.GeneralGibbsProbability (2.3s)
+✔ [3894/3940] Built KM.GeneralGibbsGenerator (2.5s)
+✔ [3895/3940] Built KM.ScalingOccupationLaw (2.3s)
+✔ [3896/3940] Built KM.Graphical.BlockRawTraceContinuity (2.4s)
+✔ [3897/3940] Built KM.Graphical.BlockRawFiniteRange (2.2s)
+✔ [3898/3940] Built KM.Graphical.BlockRawRationalGrid (2.2s)
+✔ [3900/3973] Built KM.FactorizationExtremality (2.5s)
+✔ [3901/3973] Built DetStructures.Multilevel.GeneratorLift (2.1s)
+✔ [3902/3973] Built KM.GeneralGibbsValidity (2.5s)
+✔ [3903/3973] Built KM.ScalingOccupationCompact (2.1s)
+✔ [3904/3973] Built KM.Graphical.BlockRawPathConstruction (2.1s)
+✔ [3905/3973] Built KM.Graphical.BlockRawUniformDomination (2.1s)
+✔ [3906/3973] Built KM.EventuallyUnitTorus (2.1s)
+✔ [3907/3973] Built KM.Remark114Basis (2.2s)
+✔ [3908/3973] Built DetStructures.KarlinMcGregor.Truncation (2.6s)
+✔ [3909/3973] Built KM.Graphical.BlockFirstJump (3.1s)
+✔ [3910/3973] Built KM.CountableGeneratorLift (2.3s)
+✔ [3911/3973] Built KM.GeneralGibbsBoundedPaths (2.3s)
+✔ [3912/3973] Built KM.ScalingParticleHole (2.2s)
+✔ [3913/3973] Built KM.ScalingInterlacing (2.2s)
+✔ [3914/3973] Built KM.Graphical.BlockRawPaths (1.8s)
+✔ [3915/3973] Built KM.Graphical.BlockRawOscillation (2.2s)
+✔ [3916/3973] Built KM.Remark114Orthogonality (2.4s)
+✔ [3917/3973] Built DetStructures.KarlinMcGregor.Semigroup (1.0s)
+✔ [3918/3973] Built KM.GeneralGibbsAdjacentRates (1.9s)
+✔ [3919/3973] Built KM.Graphical.ChamberFirstJump (2.0s)
+ℹ [3920/3973] Built KM.GeneralGibbsExitEstimate (3.2s)
+info: KM/GeneralGibbsExitEstimate.lean:352:0: 'KM.GeneralGibbs.ExitEstimate.survivalRec_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsExitEstimate.lean:353:0: 'KM.GeneralGibbs.ExitEstimate.survival_measure_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsExitEstimate.lean:354:0: 'KM.GeneralGibbs.ExitEstimate.survival_real_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsExitEstimate.lean:355:0: 'KM.GeneralGibbs.ExitEstimate.survival_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsExitEstimate.lean:356:0: 'KM.GeneralGibbs.ExitEstimate.exit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3921/3973] Built KM.GeneralGibbsClockDisplacement (2.9s)
+✔ [3922/3973] Built KM.GeneralGibbsProjectivity (2.6s)
+✔ [3923/3973] Built KM.GeneralGibbsStateEquiv (3.2s)
+✔ [3924/3973] Built KM.GeneralGibbsSourceBounds (2.9s)
+✔ [3925/3973] Built KM.Graphical.BlockRawPast (2.9s)
+✔ [3926/3973] Built KM.Graphical.BlockRawLifetime (2.3s)
+✔ [3927/3973] Built KM.Remark114Injectivity (2.6s)
+✔ [3928/3973] Built DetStructures.KarlinMcGregor (1.9s)
+✔ [3929/3973] Built KM.GeneralGibbsKilledBoxes (2.8s)
+✔ [3930/3973] Built KM.GeneralGibbsInitialPaths (2.3s)
+✔ [3931/3973] Built KM.Graphical.BlockRawProcesses (2.2s)
+✔ [3932/3973] Built KM.Remark114GeneratingProduct (2.6s)
+✔ [3933/3973] Built KM.Remark114Branching (2.7s)
+⚠ [3934/3973] Built DetStructures.Path.NonCollision (2.3s)
+warning: DetStructures/Path/NonCollision.lean:67:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [3935/3973] Built KM.GeneralGibbsMinimalSemigroup (2.7s)
+✔ [3936/3973] Built KM.GeneralGibbsTopGeometry (3.1s)
+✔ [3937/3973] Built KM.GeneralGibbsBoundedMinimal (2.4s)
+✔ [3938/3973] Built KM.GeneralGibbsPathProjection (2.6s)
+✔ [3939/3973] Built KM.Graphical.BlockRawSurvivingPaths (2.7s)
+✔ [3940/3973] Built KM.Graphical.BlockRawStopping (3.2s)
+✔ [3941/3973] Built KM.Graphical.BlockRawExit (2.2s)
+✔ [3942/3973] Built KM.Remark114Extremality (2.4s)
+✔ [3943/3973] Built DetStructures.Path.BirthGeometry (2.3s)
+✔ [3944/3973] Built KM.GeneralGibbsAppendGenerator (2.7s)
+✔ [3945/3973] Built KM.GeneralGibbsTopDrift (2.8s)
+✔ [3946/3973] Built KM.GeneralGibbsStatements (2.2s)
+✔ [3947/3973] Built KM.GeneralGibbsSurvivalProjection (2.2s)
+✔ [3948/3973] Built KM.Graphical.BlockRawFuture (2.8s)
+ℹ [3949/3973] Built KM.GeneralGibbsAppendCarrier (2.7s)
+info: KM/GeneralGibbsAppendCarrier.lean:197:0: 'KM.GeneralGibbs.AppendCarrier.equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsAppendCarrier.lean:198:0: 'KM.GeneralGibbs.AppendCarrier.assembleGrid_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsAppendCarrier.lean:199:0: 'KM.GeneralGibbs.AppendCarrier.clockGenerator_eq_lowerExtended' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/GeneralGibbsAppendCarrier.lean:200:0: 'KM.GeneralGibbs.AppendCarrier.lowerExtended_eq_clockGenerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [3950/3973] Built KM.GeneralGibbsConservativity (2.5s)
+✔ [3951/3973] Built KM.GeneralGibbsHorizonLocality (2.6s)
+ℹ [3952/3973] Built KM.GeneralGibbsAppendLift (2.3s)
+info: KM/GeneralGibbsAppendLift.lean:69:0: 'KM.GeneralGibbs.AppendLift.generator_intertwining' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3953/3973] Built KM.GeneralGibbsRightGenerator (2.9s)
+✔ [3954/3973] Built KM.GeneralGibbsBottom (2.9s)
+⚠ [3955/3973] Built KM.GeneralGibbsHorizon (2.5s)
+warning: KM/GeneralGibbsHorizon.lean:109:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [3956/3973] Built KM.GeneralGibbsForwardEquation (3.2s)
+✔ [3957/3973] Built KM.GeneralGibbsAdjacentGeometry (5.0s)
+ℹ [3958/3973] Built KM.GeneralGibbsGlobal (2.6s)
+info: KM/GeneralGibbsGlobal.lean:234:0: 'KM.GeneralGibbs.globalLaw_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsGlobal.lean:235:0: 'KM.GeneralGibbs.globalLaw_ae_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsGlobal.lean:236:0: 'KM.GeneralGibbs.globalLaw_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsGlobal.lean:237:0: 'KM.GeneralGibbs.globalLaw_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsGlobal.lean:238:0: 'KM.GeneralGibbs.globalLaw_map_evaluateHorizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsGlobal.lean:239:0: 'KM.GeneralGibbs.globalLaw_map_clampPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3959/3973] Built KM.GeneralGibbsHorizonProjection (2.3s)
+✔ [3960/3973] Built KM.GeneralGibbsForwardUniqueness (4.5s)
+✔ [3961/3973] Built KM.GeneralGibbsAdjacentGenerator (4.3s)
+✔ [3962/3973] Built KM.GeneralGibbsGlobalInitial (2.3s)
+ℹ [3963/3973] Built KM.GeneralGibbsAppendTransfer (2.6s)
+info: KM/GeneralGibbsAppendTransfer.lean:313:0: 'KM.GeneralGibbs.AppendTransfer.semigroup_intertwining' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3964/3973] Built KM.GeneralGibbsGlobalProjection (2.3s)
+ℹ [3965/3973] Built KM.GeneralGibbsPrefixDerivative (2.4s)
+info: KM/GeneralGibbsPrefixDerivative.lean:126:0: 'KM.GeneralGibbs.minimalKernel_mixture_hasDerivWithinAt_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsPrefixDerivative.lean:127:0: 'KM.GeneralGibbs.prefix_generator_intertwining_of_semigroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsPrefixDerivative.lean:208:0: 'KM.GeneralGibbs.AppendTransfer.appendPrefixLink_intertwining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [3966/3973] Built KM.GeneralGibbsBottomProjection (2.4s)
+ℹ [3967/3973] Built KM.GeneralGibbsLinkedPaths (2.3s)
+info: KM/GeneralGibbsLinkedPaths.lean:134:0: 'KM.GeneralGibbs.linked_density_countingPushforward' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsLinkedPaths.lean:135:0: 'KM.GeneralGibbs.globalPathLawFrom_linked_observed_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsLinkedPaths.lean:136:0: 'KM.GeneralGibbs.globalPathLawFrom_linked_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsLinkedPaths.lean:137:0: 'KM.GeneralGibbs.globalPathLawFrom_linked_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsLinkedPaths.lean:197:0: 'KM.GeneralGibbs.globalPathLawFrom_linked_map_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsLinkedPaths.lean:198:0: 'KM.GeneralGibbs.globalPathLawFrom_row_of_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KM/GeneralGibbsLinkedPaths.lean:283:0: 'KM.GeneralGibbs.AppendTransfer.arrayLink_prefix_countingPushforward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: KM/GeneralGibbsLinkedPaths.lean:284:0: 'KM.GeneralGibbs.AppendTransfer.appendPrefixLink_prefix_countingPushforward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [3968/3973] Built KM.GeneralGibbsAdjacentSource (5.0s)
+✔ [3969/3973] Built KM.GeneralGibbsIncreasingInduction (2.8s)
+✔ [3970/3973] Built KM.GeneralGibbsAlternatingInduction (2.0s)
+✔ [3971/3973] Built KM.GeneralGibbsAlternatingProjection (2.3s)
+✔ [3972/3973] Built KM (1.7s)
+Build completed successfully (3973 jobs).

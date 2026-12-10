@@ -32,6 +32,35 @@ lake exe cache get
 lake build
 ```
 
+### Compilation and axiom checks without Comparator
+
+The following commands compile the complete companion library, both existing
+solution suites, the frozen full-type consumers and the transitive axiom
+reports. They do not invoke Comparator or independent kernels.
+
+```sh
+lake --no-cache build @detStructures/DetStructures
+(
+  set -eu
+  config=lakefile.verification.toml
+  test ! -e "$config"
+  trap 'rm -f "$config"' EXIT
+  cat lakefile.toml comparators/lakefile.fragment.toml > "$config"
+  lake -f "$config" --no-cache build Core.Solution Solution
+  lake -f "$config" env lean verification/Check.lean > .lake/statement-and-axiom.log
+  cp verification/evidence/cloud-20261210/statement-types.lean.txt .lake/statement-types.lean
+  lake -f "$config" env lean .lake/statement-types.lean
+)
+python3 verification/check.py --axiom-log .lake/statement-and-axiom.log
+```
+
+The full-type consumers use the frozen contracts in `verification/statements.json`.
+This checks the exported solutions in the combined import environment. The
+separate challenge import environments are checked by Comparator; their most
+recent recorded outcomes are historical.
+
+### Comparator checks
+
 On Linux with Python 3.11 or later and Bubblewrap supporting user namespaces:
 
 ```sh

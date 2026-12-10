@@ -1,0 +1,182 @@
+KMPaperCheck.theorem11_up_real : ∀ (R : KM.Rates),
+  KM.AdmissibleRates R →
+    ∀ (n : ℕ) (t : ℝ),
+      0 ≤ t →
+        ∀ (x : KM.Chamber R.lattice (n + 1)) (y : KM.Chamber R.lattice n),
+          ∃ c,
+            HasSum (fun z => KM.kmDet R false t x z * KM.linkUp R z y) c ∧
+              HasSum (fun z => KM.linkUp R x z * KM.kmDet R true t z y) c
+'KMPaperCheck.theorem11_up_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+KMPaperCheck.theorem11_same_real : ∀ (R : KM.Rates),
+  KM.AdmissibleRates R →
+    ∀ (n : ℕ) (t : ℝ),
+      0 ≤ t →
+        ∀ (x y : KM.Chamber R.lattice n),
+          ∃ c,
+            HasSum (fun z => KM.kmDet R true t x z * KM.linkSame R z y) c ∧
+              HasSum (fun z => KM.linkSame R x z * KM.kmDet R false t z y) c
+'KMPaperCheck.theorem11_same_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+KMPaperCheck.theorem13_compact : ∀ (R : KM.Rates),
+  R.lattice = KM.Lattice.halfLine →
+    KM.PositiveRates R →
+      ∀ (w : MeasureTheory.Measure ℝ),
+        KM.SpectralMeasureSpec R w →
+          IsCompact w.support →
+            (∀ (t : ℝ), 0 ≤ t → ∃! μ, KM.PackedLaw R t μ) ∧
+              ∀ (t : ℝ),
+                0 ≤ t →
+                  ∀ (r : ℝ),
+                    KM.GoodRadius w r →
+                      ∀ (μ : MeasureTheory.Measure KM.InfiniteState),
+                        KM.PackedLaw R t μ → KM.Correlations μ (KM.kernel R w t r)
+'KMPaperCheck.theorem13_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+KMPaperCheck.lemma21 : ∀ (R : KM.Rates),
+  KM.AdmissibleRates R →
+    ∀ (t : ℝ),
+      0 ≤ t →
+        ∀ (x y : KM.Site R.lattice),
+          (∑' (z : KM.Site R.lattice), if z ≤ y then KM.transitionMass R false t x z else 0) =
+            ∑' (z : KM.Site R.lattice), if x ≤ z then KM.transitionMass R true t y z else 0
+'KMPaperCheck.lemma21' depends on axioms: [propext, Classical.choice, Quot.sound]
+KMPaperCheck.theorem14_and_105 : ∀ (R : KM.Rates),
+  R.lattice = KM.Lattice.halfLine →
+    KM.PositiveRates R →
+      ∀ (w : MeasureTheory.Measure ℝ),
+        KM.SpectralMeasureSpec R w →
+          IsCompact w.support →
+            ∀ (r : ℝ),
+              KM.GoodRadius w r →
+                ∀ (τ η : ℝ),
+                  0 < τ →
+                    0 < η →
+                      ∀ (z z' : KM.Point),
+                        Filter.Tendsto
+                          (fun N =>
+                            KM.kernel R w (↑N * τ) r (KM.ScalingLimit.shiftPoint (KM.ScalingLimit.displacement η N) z)
+                              (KM.ScalingLimit.shiftPoint (KM.ScalingLimit.displacement η N) z'))
+                          Filter.atTop (nhds (KM.ScalingLimit.correctedKernel R w (η / τ) z z'))
+'KMPaperCheck.theorem14_and_105' depends on axioms: [propext, Classical.choice, Quot.sound]
+@KMPaperCheck.proposition112 : ∀ {Index : ℕ → Type u_1} (B : KMPaperCheck.PositiveTorusBasis Index)
+  {F : KMPaperCheck.EventuallyUnit → ℂ},
+  F ∈ KMPaperCheck.torusMixtureClass B →
+    ∀ (p : PMF (Index 0)),
+      (∀ (n : ℕ) (z : KM.PrefixProbability.Prefix Circle n),
+          F (KMPaperCheck.insertPrefix n z) = ∏ i, KMPaperCheck.mixture B 0 p fun x => z i) →
+        F ∈ Set.extremePoints ℝ (KMPaperCheck.torusMixtureClass B)
+'KMPaperCheck.proposition112' depends on axioms: [propext, Classical.choice, Quot.sound]
+@KMPaperCheck.scaling_weak : ∀ {R : KM.Rates} {w : MeasureTheory.Measure ℝ} (hR : KM.PositiveRates R)
+  (hL : R.lattice = KM.Lattice.halfLine) (hw : KM.SpectralMeasureSpec R w) (hc : IsCompact w.support) {τ η : ℝ},
+  0 < τ →
+    0 < η →
+      ∃! μ,
+        (∀ (k : ℕ) (z : Fin k → KM.Point),
+            Function.Injective z →
+              ↑((↑μ).real {ω | ∀ (i : Fin k), ω (z i) = true}) =
+                (Matrix.of fun i j => KM.ScalingLimit.correctedKernel R w (η / τ) (z i) (z j)).det) ∧
+          Filter.Tendsto (KMPaperCheck.scaledPackedOccupation (KM.CompactPaths.environment hR hL hw hc) τ η)
+              Filter.atTop (nhds μ) ∧
+            ∀ᵐ (ω : KM.Point → Bool) ∂↑μ, KMPaperCheck.InterlacingConfiguration ω
+'KMPaperCheck.scaling_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+@KMPaperCheck.remark106 : ∀ {R : KM.Rates} {w : MeasureTheory.Measure ℝ},
+  KM.PositiveRates R →
+    R.lattice = KM.Lattice.halfLine →
+      KM.SpectralMeasureSpec R w →
+        ∀ {α : ℝ} {μ : MeasureTheory.Measure (KM.Point → Bool)} [MeasureTheory.IsProbabilityMeasure μ],
+          (∀ (k : ℕ) (z : Fin k → KM.Point),
+              Function.Injective z →
+                ↑(μ.real {ω | ∀ (i : Fin k), ω (z i) = true}) =
+                  (Matrix.of fun i j => KM.ScalingLimit.correctedKernel R w α (z i) (z j)).det) →
+            ∀ (l : KM.Level) {k : ℕ} (z : Fin k → ℕ),
+              Function.Injective z →
+                ↑(μ.real {ω | ∀ (i : Fin k), ω (l, z i) = true}) =
+                    (Matrix.of fun i j => ↑(KMPaperCheck.singleLevelParticleKernel R w α l (z i) (z j))).det ∧
+                  ↑(μ.real {ω | ∀ (i : Fin k), ω (l, z i) = false}) =
+                    (Matrix.of fun i j => ↑(KMPaperCheck.singleLevelHoleKernel R w α l (z i) (z j))).det
+'KMPaperCheck.remark106' depends on axioms: [propext, Classical.choice, Quot.sound]
+KMPaperCheck.proposition36 : ∀ (L : KM.Lattice) (n : ℕ) (D : KM.GeneralGibbs.Increasing L n),
+  D.Compatible →
+    ∀ (w : KM.Chamber L (n + 1) → ℝ),
+      DetStructures.CountingProbability w →
+        ∃ μ,
+          MeasureTheory.IsProbabilityMeasure μ ∧
+            KM.GeneralGibbs.ArrayPathFDD μ D.freeRates (D.legalGibbsMass w) ∧
+              KM.GeneralGibbs.RowPathFDD μ (D.legalGibbsMass w)
+                  (fun a => ((KM.GeneralGibbs.increasingStateEquiv L n).symm a).row 0)
+                  (KM.GeneralGibbs.bottomKernel D.bottom) ∧
+                (∀ (i : Fin n),
+                    KM.GeneralGibbs.RowPathFDD μ (D.legalGibbsMass w)
+                      (fun a => ((KM.GeneralGibbs.increasingStateEquiv L n).symm a).row i.succ) (D.up i).upperKernel) ∧
+                  ∀ (T : ℝ),
+                    0 < T →
+                      ∀ (a : KM.GeneralGibbs.LegalState L KM.GeneralGibbs.Layout.increasing (n + 1)),
+                        μ {f | KM.PathSpace.eval T f = a} =
+                          ENNReal.ofReal (D.legalGibbsMass (KM.GeneralGibbs.evolveTop w D.topKernel T) a)
+'KMPaperCheck.proposition36' depends on axioms: [propext, Classical.choice, Quot.sound]
+KMPaperCheck.proposition38 : ∀ (L : KM.Lattice) (n : ℕ) (D : KM.GeneralGibbs.Alternating L n),
+  D.Compatible →
+    ∀ (w : KM.Chamber L (n + 1) → ℝ),
+      DetStructures.CountingProbability w →
+        ∃ μ,
+          MeasureTheory.IsProbabilityMeasure μ ∧
+            KM.GeneralGibbs.ArrayPathFDD μ D.freeRates (D.legalGibbsMass w) ∧
+              KM.GeneralGibbs.RowPathFDD μ (D.legalGibbsMass w)
+                  (fun a => ((KM.GeneralGibbs.alternatingStateEquiv L n).symm a).odd 0)
+                  (KM.GeneralGibbs.bottomKernel D.bottom) ∧
+                (∀ (i : Fin n),
+                    KM.GeneralGibbs.RowPathFDD μ (D.legalGibbsMass w)
+                      (fun a => ((KM.GeneralGibbs.alternatingStateEquiv L n).symm a).even i) (D.same i).upperKernel) ∧
+                  (∀ (i : Fin n),
+                      KM.GeneralGibbs.RowPathFDD μ (D.legalGibbsMass w)
+                        (fun a => ((KM.GeneralGibbs.alternatingStateEquiv L n).symm a).odd i.succ)
+                        (D.up i).upperKernel) ∧
+                    ∀ (T : ℝ),
+                      0 < T →
+                        ∀ (a : KM.GeneralGibbs.LegalState L KM.GeneralGibbs.Layout.alternating (2 * n + 1)),
+                          μ {f | KM.PathSpace.eval T f = a} =
+                            ENNReal.ofReal (D.legalGibbsMass (KM.GeneralGibbs.evolveTop w D.topKernel T) a)
+'KMPaperCheck.proposition38' depends on axioms: [propext, Classical.choice, Quot.sound]
+@KMPaperCheck.theorem104 : ∀ {R : KM.Rates} (hL : R.lattice = KM.Lattice.halfLine) (hA : KM.AdmissibleRates R)
+  {w : MeasureTheory.Measure ℝ} (hw : KM.SpectralMeasureSpec R w) (hc : IsCompact w.support) (t : ℝ) (ht : 0 ≤ t)
+  {m : ℕ} (α : Fin m → ℝ) (hα : KM.CoherentFactorLaw.SourceRange R α),
+  have P := KM.CoherentFactorLaw.ofSourceRange ⋯ hL hw hc t ht α hα;
+  have p := KM.CoherentFactorLaw.factorPolynomial (List.ofFn α);
+  ∃! μ,
+    KM.CoherentFactorLaw.LawSpec hL P μ ∧
+      KM.Correlations μ (KM.CoherentFactorKernel.paperFiniteKernel R w t p) ∧
+        ∀ (r : ℝ),
+          KM.CoherentFactorKernel.SeparatedRadius w t p r →
+            KM.Correlations μ (KM.CoherentFactorKernel.contourKernel R w t p r)
+'KMPaperCheck.theorem104' depends on axioms: [propext, Classical.choice, Quot.sound]
+@KMPaperCheck.remark114 : ∀ {R : KM.Rates} (hL : R.lattice = KM.Lattice.halfLine) (hA : KM.AdmissibleRates R)
+  {w : MeasureTheory.Measure ℝ},
+  KM.SpectralMeasureSpec R w →
+    ∀ {Iplus : ℝ},
+      0 < Iplus →
+        w.support ⊆ Set.Icc 0 Iplus →
+          KM.Remark114.LaurentPositive R hL Iplus →
+            ∀ (t : ℝ),
+              0 ≤ t →
+                ∀ (p : Polynomial ℝ),
+                  Polynomial.eval 0 p = 1 →
+                    (∀ (n : ℕ) (y : KM.Chamber R.lattice (n + 1)),
+                        0 ≤
+                          KM.CoherentSpectralMass.mass R hL false w (fun x => Real.exp (-t * x) * Polynomial.eval x p) n
+                            y) →
+                      (fun n ν =>
+                          KM.CoherentSpectralMass.mass R hL false w (fun x => Real.exp (-t * x) * Polynomial.eval x p) n
+                            (KM.HalfLineChambers.sourceOrdered R hL ν)) ∈
+                        Set.extremePoints ℝ (KMPaperCheck.originalCoherentClass ⋯ hL)
+'KMPaperCheck.remark114' depends on axioms: [propext, Classical.choice, Quot.sound]
+@KMPaperCheck.remark114_factor : ∀ {R : KM.Rates} (hL : R.lattice = KM.Lattice.halfLine) (hA : KM.AdmissibleRates R)
+  {w : MeasureTheory.Measure ℝ},
+  KM.SpectralMeasureSpec R w →
+    ∀ {Iplus : ℝ},
+      0 < Iplus →
+        w.support ⊆ Set.Icc 0 Iplus →
+          KM.Remark114.LaurentPositive R hL Iplus →
+            ∀ (P : KM.CoherentFactorLaw.Parameters R),
+              (fun n ν =>
+                  KM.CoherentSpectralMass.mass R hL false w (KM.CoherentFactorLaw.multiplier P) n
+                    (KM.HalfLineChambers.sourceOrdered R hL ν)) ∈
+                Set.extremePoints ℝ (KMPaperCheck.originalCoherentClass ⋯ hL)
+'KMPaperCheck.remark114_factor' depends on axioms: [propext, Classical.choice, Quot.sound]

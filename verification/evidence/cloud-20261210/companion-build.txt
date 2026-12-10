@@ -1,0 +1,183 @@
+✔ [2818/2827] Built DetStructures.Graph (1.8s)
+✔ [2821/2827] Built DetStructures.BirthDuality (2.1s)
+✔ [2823/2876] Built DetStructures.IntegerGraph (2.7s)
+✔ [2824/2876] Built DetStructures.Uniformization.Admissibility (2.5s)
+✔ [2863/2890] Built DetStructures.Packed (1.0s)
+✔ [2870/2890] Built DetStructures.Contour.Poles (2.2s)
+✔ [2873/2890] Built DetStructures.Uniformization.ProjectionConsistency (2.4s)
+✔ [2876/2894] Built DetStructures.Contour.Kernel (2.6s)
+✔ [2878/2894] Built DetStructures.Uniformization.FiniteDynamics (1.9s)
+✔ [2881/2896] Built DetStructures.Contour.Series (1.9s)
+✔ [2884/2896] Built DetStructures.PackedLaw.Finite (2.2s)
+✔ [2886/2896] Built DetStructures.BirthContour (2.8s)
+✔ [2887/2896] Built DetStructures.HarmonicSemigroup.Generator (2.1s)
+✔ [2888/2896] Built DetStructures.PackedLaw.Decode (2.0s)
+✔ [2891/2896] Built DetStructures.PackedLaw.Uniqueness (2.1s)
+✔ [2892/2979] Built DetStructures.Foundations (1.9s)
+✔ [3218/3287] Built DetStructures.HarmonicSemigroup.Discrete (2.2s)
+✔ [3219/3287] Built DetStructures.Intertwining.Indicators (2.2s)
+✔ [3220/3287] Built DetStructures.TwoLevel.Dynamics.Geometry (2.1s)
+✔ [3221/3287] Built DetStructures.TwoLevel.Zero (1.8s)
+✔ [3226/3378] Built DetStructures.TwoLevel.BirthDerivative (1.0s)
+✔ [3230/3378] Built DetStructures.DoobTransform (1.8s)
+✔ [3231/3378] Built DetStructures.HarmonicSemigroup (1.7s)
+✔ [3232/3378] Built DetStructures.Intertwining.CDF (1.9s)
+✔ [3233/3378] Built DetStructures.TwoLevel.Dynamics.Boundary (1.0s)
+✔ [3234/3378] Built DetStructures.TwoLevel.Dynamics.Model (2.2s)
+✔ [3238/3380] Built DetStructures.TwoLevel.CumulativeDerivative (1.9s)
+✔ [3245/3380] Built DetStructures.SpectralMoments.Discrete (2.1s)
+✔ [3246/3380] Built DetStructures.Multilevel.StackDynamics.Raw (2.1s)
+✔ [3247/3380] Built DetStructures.TwoLevel.Marginals.BlockAlgebra (2.2s)
+✔ [3248/3380] Built DetStructures.Intertwining (1.9s)
+✔ [3249/3380] Built DetStructures.TwoLevel.InitialDeterminant.Geometry (1.9s)
+✔ [3252/3380] Built DetStructures.TwoLevel.Dynamics.Completion (2.0s)
+✔ [3258/3380] Built DetStructures.TwoLevel.Backward (2.4s)
+✔ [3259/3380] Built DetStructures.SpectralMoments (2.3s)
+✔ [3260/3380] Built DetStructures.Multilevel.StackDynamics.UpperClock (1.0s)
+✔ [3261/3380] Built DetStructures.TwoLevel.Marginals.FiniteSum (2.0s)
+✔ [3262/3380] Built DetStructures.Plancherel (1.8s)
+✔ [3264/3380] Built DetStructures.TwoLevel.InitialDeterminant.Entries (1.9s)
+✔ [3268/3380] Built DetStructures.TwoLevel.Dynamics (1.6s)
+✔ [3270/3380] Built DetStructures.PackedLaw.Trajectory (2.0s)
+✔ [3271/3380] Built DetStructures.TwoLevel.Initial (1.9s)
+✔ [3272/3380] Built DetStructures.SpectralMoments.Compact (1.0s)
+✔ [3273/3380] Built DetStructures.Multilevel.StackDynamics (1.0s)
+✔ [3274/3380] Built DetStructures.TwoLevel.Marginals (2.2s)
+✔ [3275/3381] Built DetStructures.Intertwining.IntegerPlancherel (1.9s)
+✔ [3279/3384] Built DetStructures.TwoLevel.InitialDeterminant.Peeling (1.7s)
+✔ [3281/3384] Built DetStructures.Multilevel.Fibre (1.8s)
+✔ [3282/3384] Built DetStructures.TwoLevel.FiniteTruncation (1.9s)
+✔ [3283/3384] Built DetStructures.TwoLevel.Support (1.0s)
+✔ [3284/3384] Built DetStructures.PackedLaw (1.7s)
+✔ [3285/3384] Built DetStructures.Biorthogonal.Power (1.8s)
+✔ [3286/3384] Built DetStructures.Multilevel.StackDynamics.Generator (1.8s)
+✔ [3287/3384] Built DetStructures.TwoLevel.UpperProcess (2.2s)
+✔ [3289/3384] Built DetStructures.TwoLevel.Marginals.UpperColumns (2.0s)
+✔ [3292/3384] Built DetStructures.EynardMehta (1.6s)
+✔ [3294/3384] Built DetStructures.TwoLevel.InitialDeterminant (1.0s)
+✔ [3295/3384] Built DetStructures.Correlations.Restriction (1.9s)
+✔ [3296/3384] Built DetStructures.PackedSupport (1.6s)
+✔ [3297/3384] Built DetStructures.Biorthogonal.Contour (1.7s)
+✔ [3299/3384] Built DetStructures.CountableEnsemble.KernelLimit.Resolvent (2.0s)
+✔ [3300/3384] Built DetStructures.TwoLevel.Marginals.UpperSummability (2.1s)
+✔ [3302/3384] Built DetStructures.TwoLevel.Marginals.UpperAlgebra (1.9s)
+✔ [3303/3384] Built DetStructures.Multilevel.InitialPrefix.Raw (1.9s)
+✔ [3304/3384] Built DetStructures.TwoLevel.ClockIdentification (1.9s)
+✔ [3305/3384] Built DetStructures.Correlations.Series (1.9s)
+✔ [3307/3384] Built DetStructures.Correlations (1.6s)
+✔ [3309/3384] Built DetStructures.Biorthogonal.Residue (1.8s)
+✔ [3310/3384] Built DetStructures.TwoLevel.UpperMarginal (1.0s)
+✔ [3311/3388] Built DetStructures.Multilevel.InitialPrefix (1.8s)
+✔ [3313/3388] Built DetStructures.Correlations.Cutoff (1.8s)
+✔ [3314/3388] Built DetStructures.Biorthogonal (2.1s)
+✔ [3315/3388] Built DetStructures.TwoLevel.LowerMarginal.Boundaries (1.9s)
+✔ [3316/3388] Built DetStructures.TwoLevel.LowerMarginal.Columns (2.3s)
+✔ [3319/3388] Built DetStructures.Multilevel.Evolution.Support (2.0s)
+✔ [3320/3388] Built DetStructures.Correlations.Limit (1.9s)
+✔ [3321/3388] Built DetStructures.CountableEnsemble.Gram (1.9s)
+✔ [3322/3389] Built DetStructures.Convolutions.Core (1.9s)
+✔ [3324/3389] Built DetStructures.TwoLevel.LowerMarginal.Cutoff (1.9s)
+✔ [3325/3389] Built DetStructures.Multilevel.Evolution.Prefix (1.9s)
+✔ [3326/3389] Built DetStructures.Correlations.FromCutoff (1.8s)
+✔ [3327/3398] Built DetStructures.CountableEnsemble.KernelLimit.SpatialMatrix (1.9s)
+✔ [3328/3398] Built DetStructures.Convolutions.Spatial (1.0s)
+✔ [3329/3398] Built DetStructures.CountableEnsemble.Bounds (1.9s)
+✔ [3330/3398] Built DetStructures.Convolutions.Virtual (2.2s)
+✔ [3333/3398] Built DetStructures.DeterminantalDensity.Links (2.5s)
+✔ [3334/3398] Built DetStructures.TwoLevel.LowerMarginal (1.0s)
+✔ [3336/3398] Built DetStructures.CountableEnsemble.Propagation (1.0s)
+✔ [3337/3398] Built DetStructures.Multilevel.Evolution (2.3s)
+✔ [3340/3398] Built DetStructures.Convolutions (1.6s)
+✔ [3341/3398] Built DetStructures.DeterminantalDensity.Top (2.3s)
+✔ [3342/3398] Built DetStructures.TwoLevel.Doob (1.9s)
+✔ [3344/3398] Built DetStructures.CountableEnsemble (1.7s)
+✔ [3345/3398] Built DetStructures.Convolutions.Endpoints (1.8s)
+✔ [3346/3398] Built DetStructures.KernelAssembly.Algebra (1.0s)
+✔ [3347/3398] Built DetStructures.BiorthogonalSpan (2.3s)
+✔ [3348/3398] Built DetStructures.DeterminantalDensity (2.2s)
+✔ [3349/3398] Built DetStructures.TwoLevel.Theorem220 (1.8s)
+✔ [3351/3398] Built DetStructures.TwoLevel.FiniteDoob (2.5s)
+✔ [3353/3400] Built DetStructures.KernelAssembly.Contours (1.8s)
+✔ [3355/3401] Built DetStructures.Multilevel.FiniteArray (1.9s)
+✔ [3358/3401] Built DetStructures.KernelAssembly.FiniteSum (1.9s)
+✔ [3359/3401] Built DetStructures.Multilevel.ArrayGenerator.Base (1.8s)
+✔ [3360/3402] Built DetStructures.Multilevel.FiniteArray.Geometry (1.9s)
+✔ [3364/3402] Built DetStructures.Multilevel.ArrayTruncation (1.0s)
+✔ [3365/3402] Built DetStructures.KernelAssembly (1.0s)
+✔ [3366/3402] Built DetStructures.DeterminantalDensity.FiniteModel.Core (2.3s)
+✔ [3367/3406] Built DetStructures.Multilevel.ArrayGenerator.Clocks (2.2s)
+✔ [3370/3407] Built DetStructures.Multilevel.ArrayGenerator.Fibre (2.3s)
+✔ [3371/3407] Built DetStructures.Convolutions.Deformation (2.1s)
+✔ [3372/3407] Built DetStructures.DeterminantalDensity.FiniteModel.Chains (1.8s)
+✔ [3374/3407] Built DetStructures.Multilevel.TwoLevelGenerator (1.0s)
+✔ [3376/3407] Built DetStructures.Multilevel.ArrayGenerator.Lift (1.9s)
+✔ [3377/3407] Built DetStructures.Convolutions.Bounds (1.8s)
+✔ [3379/3407] Built DetStructures.DeterminantalDensity.FiniteModel (2.2s)
+✔ [3380/3409] Built DetStructures.Multilevel.ArrayGenerator.Induction (2.1s)
+✔ [3382/3409] Built DetStructures.Convolutions.Tail (2.0s)
+✔ [3383/3414] Built DetStructures.DeterminantalDensity.FiniteModel.Events (2.1s)
+✔ [3386/3414] Built DetStructures.Multilevel.ArrayGenerator (1.8s)
+✔ [3387/3414] Built DetStructures.Convolutions.Propagation (2.0s)
+✔ [3391/3414] Built DetStructures.DeterminantalDensity.FiniteModel.Correlations (2.0s)
+✔ [3392/3414] Built DetStructures.Multilevel.SemigroupIntertwining (1.9s)
+✔ [3393/3414] Built DetStructures.VirtualBasisGauge.Coefficients (2.4s)
+✔ [3395/3414] Built DetStructures.Convolutions.IteratedPropagation (2.4s)
+✔ [3396/3414] Built DetStructures.Multilevel.Proposition222 (1.7s)
+✔ [3398/3415] Built DetStructures.VirtualBasisGauge.Matrix (1.9s)
+✔ [3400/3423] Built DetStructures.PackedDeterminantalLaw (1.9s)
+✔ [3402/3423] Built DetStructures.VirtualBasisGauge.Conversion (1.0s)
+✔ [3404/3425] Built DetStructures.Main.Zero (1.7s)
+✔ [3406/3425] Built DetStructures.VirtualBasisGauge.Pairing (1.8s)
+✔ [3410/3472] Built DetStructures.Main.CanonicalLaw (1.6s)
+⚠ [3442/3472] Replayed DetStructures.Path.Continuous
+warning: DetStructures/Path/Continuous.lean:67:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: DetStructures/Path/Continuous.lean:78:0: automatically included section variable(s) unused in theorem `DetStructures.Path.timeState_survival_iff`:
+  [Countable α]
+  [MeasurableSpace α]
+  [MeasurableSingletonClass α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Countable α] [MeasurableSpace α] [MeasurableSingletonClass α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DetStructures/Path/Continuous.lean:96:46: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [3446/3472] Replayed DetStructures.Path.Survival
+warning: DetStructures/Path/Survival.lean:67:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [3457/3472] Built DetStructures.VirtualBasisGauge (1.6s)
+⚠ [3459/3472] Replayed DetStructures.Path.NonCollision
+warning: DetStructures/Path/NonCollision.lean:67:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [3461/3472] Built DetStructures.Path.PoissonClock (1.6s)
+✔ [3462/3472] Built DetStructures.CountableEnsemble.VirtualGram (1.7s)
+✔ [3463/3472] Built DetStructures.VirtualBasisGauge.Independence (1.8s)
+✔ [3464/3472] Built DetStructures.CountableEnsemble.KernelLimit.Gauge (1.7s)
+✔ [3465/3472] Built DetStructures.Path (1.7s)
+✔ [3466/3472] Built DetStructures.CountableEnsemble.KernelLimit.ModelEntries (2.0s)
+✔ [3467/3472] Built DetStructures.CountableEnsemble.KernelLimit.Expansion (1.8s)
+✔ [3468/3472] Built DetStructures.CountableEnsemble.KernelLimit.Convergence (1.5s)
+✔ [3469/3472] Built DetStructures.CountableEnsemble.KernelLimit (1.7s)
+✔ [3470/3472] Built DetStructures.Main (1.6s)
+✔ [3471/3472] Built DetStructures (1.5s)
+Build completed successfully (3472 jobs).

@@ -1,0 +1,6 @@
+Every KM, DetStructures and Comparator import resolves within the package.
+Source snapshot: 742 files checked.
+Lean source contracts: 705.
+Bundled companion source and fixed public dependency pins checked.
+Thirteen challenge signatures and isolated placeholders checked.
+All thirteen required transitive axiom reports use only permitted axioms.
