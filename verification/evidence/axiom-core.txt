@@ -1,0 +1,8 @@
+'KMPaperCheck.theorem11_up_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KMPaperCheck.theorem11_same_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KMPaperCheck.theorem13_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KMPaperCheck.lemma21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KMPaperCheck.theorem14_and_105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KMPaperCheck.proposition112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KMPaperCheck.scaling_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KMPaperCheck.remark106' depends on axioms: [propext, Classical.choice, Quot.sound]

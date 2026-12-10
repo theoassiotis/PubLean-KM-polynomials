@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Core.Challenge",
+  "solution_module": "Core.Solution",
+  "theorem_names": [
+    "KMPaperCheck.theorem11_up_real",
+    "KMPaperCheck.theorem11_same_real",
+    "KMPaperCheck.theorem13_compact",
+    "KMPaperCheck.lemma21",
+    "KMPaperCheck.theorem14_and_105",
+    "KMPaperCheck.proposition112",
+    "KMPaperCheck.scaling_weak",
+    "KMPaperCheck.remark106"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

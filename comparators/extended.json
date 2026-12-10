@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "KMPaperCheck.proposition36",
+    "KMPaperCheck.proposition38",
+    "KMPaperCheck.theorem104",
+    "KMPaperCheck.remark114",
+    "KMPaperCheck.remark114_factor"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

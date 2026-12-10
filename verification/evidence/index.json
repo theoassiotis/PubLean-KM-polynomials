@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "evidence": [
+    {
+      "file": "core-paranoid.txt",
+      "historical_date": "2026-12-05",
+      "original_raw_sha256": "c2ef3615b11d5140478671b4f99ea9ba3af5708300490bcf6ae4b8bd131b0d74",
+      "excerpt_sha256": "941da565a5b1ea656f5e63b679c954a06d12cd08731b9f9d937af99710627443",
+      "treatment": "Selected checker/outcome lines only. Source paths, setup metadata and unrelated output omitted."
+    },
+    {
+      "file": "extended-paranoid.txt",
+      "historical_date": "2026-12-05",
+      "original_raw_sha256": "0296c011a1471703120e3ac1ecbf241e3ca160f0042499250a246d5ece443efd",
+      "excerpt_sha256": "5e2da607bd79eb652827b44ef7362763d386e1b3fed44870c0423a078cc6b941",
+      "treatment": "Selected checker/outcome lines only. Source paths, setup metadata and unrelated output omitted."
+    },
+    {
+      "file": "axiom-core.txt",
+      "historical_date": "2026-12-05",
+      "original_raw_sha256": "4581e86772c322e17c4cfdd1cad36f13de2b5d6fb69fa23740d58d35df67aca1",
+      "excerpt_sha256": "4581e86772c322e17c4cfdd1cad36f13de2b5d6fb69fa23740d58d35df67aca1",
+      "treatment": "Selected checker/outcome lines only. Source paths, setup metadata and unrelated output omitted."
+    },
+    {
+      "file": "axiom-extended.txt",
+      "historical_date": "2026-12-05",
+      "original_raw_sha256": "0fd9c0324a6bade48f165d9323f8a92dd759ba733b08644d6eabfc2918956568",
+      "excerpt_sha256": "0fd9c0324a6bade48f165d9323f8a92dd759ba733b08644d6eabfc2918956568",
+      "treatment": "Selected checker/outcome lines only. Source paths, setup metadata and unrelated output omitted."
+    },
+    {
+      "file": "ordinary-build.txt",
+      "historical_date": "2026-12-05",
+      "original_raw_sha256": "698c021cb89c956c4e14a8c0e96c55427d5df0669517795f9305afa77471852c",
+      "excerpt_sha256": "e10fe77e069c88c62c3fa2ae1f5e3bfcf3e19539dff8de19d8b804ccc5dcff8a",
+      "treatment": "Selected checker/outcome lines only. Source paths, setup metadata and unrelated output omitted."
+    },
+    {
+      "file": "initial-mismatch.txt",
+      "historical_date": "2026-12-05",
+      "original_raw_sha256": "413d56bfb883e44d34fd6d1ebd409bc79aba26fe78dfb1f6fd35af24a5f251dc",
+      "excerpt_sha256": "7d00dac4af183a35a6aa24c7ada63c34d2aa6e901e718a74a629d069c3ac0342",
+      "treatment": "Selected checker/outcome lines only. Source paths, setup metadata and unrelated output omitted."
+    },
+    {
+      "file": "sandbox-probes.txt",
+      "historical_date": "2026-12-05",
+      "original_raw_sha256": "4341f85853b85ee3f28124b6da13b19dd698369d0161467168107912e47f583a",
+      "excerpt_sha256": "64579f67264026da90e02eecd0d7abbe5d314c11c3b9e890f55fd1770d46adce",
+      "treatment": "Prose summary of the original namespace-probe outcomes. Host paths and unrelated environment details omitted."
+    }
+  ],
+  "source_binding": "All corresponding KM, bundled companion and comparator executable-token contracts equal the historical inputs. Comment edits and relocated comparator paths have not been recompiled in this snapshot. Public dependency revisions and Lean toolchain match the recorded runs.",
+  "current_contracts": "../lean-sources.json",
+  "adaptations": [
+    "Comments cleaned without changing executable tokens.",
+    "Companion source bundled as a local path dependency.",
+    "Comparator source directory moved from comparator to comparators without changing module names."
+  ]
+}

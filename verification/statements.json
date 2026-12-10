@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "statements": [
+    {
+      "declaration": "KMPaperCheck.theorem11_up_real",
+      "challenge_file": "comparators/Core/Challenge.lean",
+      "signature": "theorem theorem11_up_real (R : Rates) (hA : AdmissibleRates R) (n : ℕ)\n    (t : ℝ) (ht : 0 ≤ t) (x : Chamber R.lattice (n+1)) (y : Chamber R.lattice n) :\n    ∃ c : ℝ, HasSum (fun z => kmDet R false t x z * linkUp R z y) c ∧\n      HasSum (fun z => linkUp R x z * kmDet R true t z y) c",
+      "signature_token_sha256": "0f5aa2511e94f811f620135be90b3502852bf843a5e91e0ddb648abf4b0f8a8f",
+      "status": "proved",
+      "external_hypotheses": "See CORRESPONDENCE.md and the explicit signature."
+    },
+    {
+      "declaration": "KMPaperCheck.theorem11_same_real",
+      "challenge_file": "comparators/Core/Challenge.lean",
+      "signature": "theorem theorem11_same_real (R : Rates) (hA : AdmissibleRates R) (n : ℕ)\n    (t : ℝ) (ht : 0 ≤ t) (x y : Chamber R.lattice n) :\n    ∃ c : ℝ, HasSum (fun z => kmDet R true t x z * linkSame R z y) c ∧\n      HasSum (fun z => linkSame R x z * kmDet R false t z y) c",
+      "signature_token_sha256": "97b5444434dd7d1c616816d09b1c3667b33256a2ea216baa6e626afe03fb9f4a",
+      "status": "proved",
+      "external_hypotheses": "See CORRESPONDENCE.md and the explicit signature."
+    },
+    {
+      "declaration": "KMPaperCheck.theorem13_compact",
+      "challenge_file": "comparators/Core/Challenge.lean",
+      "signature": "theorem theorem13_compact (R : Rates) (hL : R.lattice = .halfLine) (hR : PositiveRates R)\n    (w : Measure ℝ) (hw : SpectralMeasureSpec R w) (hc : IsCompact w.support) :\n    (∀ t : ℝ, 0 ≤ t → ∃! μ : Measure InfiniteState, PackedLaw R t μ) ∧\n      ∀ t : ℝ, 0 ≤ t → ∀ r : ℝ, GoodRadius w r →\n        ∀ μ : Measure InfiniteState, PackedLaw R t μ → Correlations μ (kernel R w t r)",
+      "signature_token_sha256": "0b06538744bfa8258819c9b2e91c1927becc14a431089f40de6f586bc4be9eef",
+      "status": "proved",
+      "external_hypotheses": "See CORRESPONDENCE.md and the explicit signature."
+    },
+    {
+      "declaration": "KMPaperCheck.lemma21",
+      "challenge_file": "comparators/Core/Challenge.lean",
+      "signature": "theorem lemma21 (R : Rates) (hA : AdmissibleRates R) (t : ℝ) (ht : 0 ≤ t)\n    (x y : Site R.lattice) :\n    (∑' z : Site R.lattice, if z ≤ y then transitionMass R false t x z else 0) =\n    (∑' z : Site R.lattice, if x ≤ z then transitionMass R true t y z else 0)",
+      "signature_token_sha256": "1b922bc14f6f40da755342a12d6fc96aff2519a2a46e3bf59df72ddba96464de",
+      "status": "proved",
+      "external_hypotheses": "See CORRESPONDENCE.md and the explicit signature."
+    },
+    {
+      "declaration": "KMPaperCheck.theorem14_and_105",
+      "challenge_file": "comparators/Core/Challenge.lean",
+      "signature": "theorem theorem14_and_105 :\n  ∀ (R : Rates), R.lattice = .halfLine → PositiveRates R →\n    ∀ (w : Measure ℝ), SpectralMeasureSpec R w → IsCompact w.support →\n    ∀ (r : ℝ), GoodRadius w r →\n    ∀ (τ η : ℝ), 0 < τ → 0 < η → ∀ z z' : Point,\n      Tendsto (fun N : ℕ => KM.kernel R w ((N : ℝ) * τ) r\n          (shiftPoint (displacement η N) z) (shiftPoint (displacement η N) z'))\n        atTop (𝓝 (correctedKernel R w (η/τ) z z'))",
+      "signature_token_sha256": "fc16d85ba797c93222b3ed592e0efa7a5f7d188b31aae40773cca3b826aa7d5f",
+      "status": "proved",
+      "external_hypotheses": "See CORRESPONDENCE.md and the explicit signature."
+    },
+    {
+      "declaration": "KMPaperCheck.proposition112",
+      "challenge_file": "comparators/Core/Challenge.lean",
+      "signature": "theorem proposition112 {Index : ℕ → Type*}\n    (B : PositiveTorusBasis Index) {F : EventuallyUnit → ℂ}\n    (hF : F ∈ torusMixtureClass B) (p : PMF (Index 0))\n    (hfactor : ∀ n z, F (insertPrefix n z) = ∏ i, mixture B 0 p (fun _ => z i)) :\n    F ∈ (torusMixtureClass B).extremePoints ℝ",
+      "signature_token_sha256": "d4b88a5cac5cc77fab4cf8ec48fda9ef5425032ee2e95d64398000a4d6ecad0b",
+      "status": "proved",
+      "external_hypotheses": "See CORRESPONDENCE.md and the explicit signature."
+    },
+    {
+      "declaration": "KMPaperCheck.scaling_weak",
+      "challenge_file": "comparators/Core/Challenge.lean",
+      "signature": "theorem scaling_weak {R : Rates} {w : Measure ℝ} (hR : PositiveRates R)\n    (hL : R.lattice = .halfLine) (hw : SpectralMeasureSpec R w)\n    (hc : IsCompact w.support) {τ η : ℝ} (hτ : 0 < τ) (hη : 0 < η) :\n    ∃! μ : ProbabilityMeasure (Point → Bool),\n      (∀ (k : ℕ) (z : Fin k → Point), Function.Injective z →\n        ((μ : Measure (Point → Bool)).real {ω | ∀ i, ω (z i) = true} : ℂ) =\n          (Matrix.of fun i j => correctedKernel R w (η / τ) (z i) (z j)).det) ∧\n      Tendsto (scaledPackedOccupation (CompactPaths.environment hR hL hw hc) τ η)\n        atTop (@nhds _ occupationWeakTopology μ) ∧\n      (∀ᵐ ω ∂(μ : Measure (Point → Bool)), InterlacingConfiguration ω)",
+      "signature_token_sha256": "ba1acb9140e48c624f70dbca16494cd694c2cae167422d18ad564ce4f5a6fcb4",
+      "status": "proved",
+      "external_hypotheses": "See CORRESPONDENCE.md and the explicit signature."
+    },
+    {
+      "declaration": "KMPaperCheck.remark106",
+      "challenge_file": "comparators/Core/Challenge.lean",
+      "signature": "theorem remark106 {R : Rates} {w : Measure ℝ} (hR : PositiveRates R)\n    (hL : R.lattice = .halfLine) (hw : SpectralMeasureSpec R w)\n    {α : ℝ} {μ : Measure (Point → Bool)} [IsProbabilityMeasure μ]\n    (hμ : ∀ (k : ℕ) (z : Fin k → Point), Function.Injective z →\n      (μ.real {ω | ∀ i, ω (z i) = true} : ℂ) =\n        (Matrix.of fun i j => correctedKernel R w α (z i) (z j)).det)\n    (l : Level) {k : ℕ} (z : Fin k → ℕ) (hz : Function.Injective z) :\n    ((μ.real {ω | ∀ i, ω (l, z i) = true} : ℂ) =\n      (Matrix.of fun i j => (singleLevelParticleKernel R w α l (z i) (z j) : ℂ)).det) ∧\n    ((μ.real {ω | ∀ i, ω (l, z i) = false} : ℂ) =\n      (Matrix.of fun i j => (singleLevelHoleKernel R w α l (z i) (z j) : ℂ)).det)",
+      "signature_token_sha256": "25d3892432eac414a6eb356cf7751246b453de3c919c197d19b511bdef35d2b5",
+      "status": "proved",
+      "external_hypotheses": "See CORRESPONDENCE.md and the explicit signature."
+    },
+    {
+      "declaration": "KMPaperCheck.proposition36",
+      "challenge_file": "comparators/Challenge.lean",
+      "signature": "theorem proposition36 :\n  ∀ (L : Lattice) (n : ℕ) (D : Increasing L n), D.Compatible →\n    ∀ w : Chamber L (n+1) → ℝ, CountingProbability w →\n      ∃ μ : Measure (ArrayPath L .increasing (n+1)),\n        IsProbabilityMeasure μ ∧ ArrayPathFDD μ D.freeRates (D.legalGibbsMass w) ∧\n        RowPathFDD μ (D.legalGibbsMass w) (fun a => ((increasingStateEquiv L n).symm a).row 0)\n          (bottomKernel D.bottom) ∧\n        (∀ i : Fin n, RowPathFDD μ (D.legalGibbsMass w)\n          (fun a => ((increasingStateEquiv L n).symm a).row i.succ) (D.up i).upperKernel) ∧\n        ∀ (T : ℝ), 0 < T → ∀ a : LegalState L .increasing (n+1),\n          μ {f | PathSpace.eval T f = a} =\n            ENNReal.ofReal (D.legalGibbsMass (evolveTop w D.topKernel T) a)",
+      "signature_token_sha256": "52673ed0a83676f5ab51089713b206865d62d0c9f5523c5c0c46f522037e537c",
+      "status": "proved",
+      "external_hypotheses": "See CORRESPONDENCE.md and the explicit signature."
+    },
+    {
+      "declaration": "KMPaperCheck.proposition38",
+      "challenge_file": "comparators/Challenge.lean",
+      "signature": "theorem proposition38 :\n  ∀ (L : Lattice) (n : ℕ) (D : Alternating L n), D.Compatible →\n    ∀ w : Chamber L (n+1) → ℝ, CountingProbability w →\n      ∃ μ : Measure (ArrayPath L .alternating (2*n+1)),\n        IsProbabilityMeasure μ ∧ ArrayPathFDD μ D.freeRates (D.legalGibbsMass w) ∧\n        RowPathFDD μ (D.legalGibbsMass w) (fun a => ((alternatingStateEquiv L n).symm a).odd 0)\n          (bottomKernel D.bottom) ∧\n        (∀ i : Fin n, RowPathFDD μ (D.legalGibbsMass w)\n          (fun a => ((alternatingStateEquiv L n).symm a).even i) (D.same i).upperKernel) ∧\n        (∀ i : Fin n, RowPathFDD μ (D.legalGibbsMass w)\n          (fun a => ((alternatingStateEquiv L n).symm a).odd i.succ) (D.up i).upperKernel) ∧\n        ∀ (T : ℝ), 0 < T → ∀ a : LegalState L .alternating (2*n+1),\n          μ {f | PathSpace.eval T f = a} =\n            ENNReal.ofReal (D.legalGibbsMass (evolveTop w D.topKernel T) a)",
+      "signature_token_sha256": "962f88a2faceedd6bc31a1200856471497590a193306a2dd2b4c031aa4636d12",
+      "status": "proved",
+      "external_hypotheses": "See CORRESPONDENCE.md and the explicit signature."
+    },
+    {
+      "declaration": "KMPaperCheck.theorem104",
+      "challenge_file": "comparators/Challenge.lean",
+      "signature": "theorem theorem104 {R : Rates} (hL : R.lattice = .halfLine) (hA : AdmissibleRates R)\n    {w : Measure ℝ} (hw : SpectralMeasureSpec R w) (hc : IsCompact w.support)\n    (t : ℝ) (ht : 0 ≤ t) {m : ℕ} (α : Fin m → ℝ) (hα : SourceRange R α) :\n    let P := ofSourceRange hA.1 hL hw hc t ht α hα\n    let p := factorPolynomial (List.ofFn α)\n    ∃! μ : Measure InfiniteState, LawSpec hL (w := w) P μ ∧\n      Correlations μ (paperFiniteKernel R w t p) ∧\n      ∀ r : ℝ, SeparatedRadius w t p r → Correlations μ (contourKernel R w t p r)",
+      "signature_token_sha256": "e138204ee438d73f03ffa7fedca524d1b653c677e73174228fb1298ce42270a4",
+      "status": "proved",
+      "external_hypotheses": "See CORRESPONDENCE.md and the explicit signature."
+    },
+    {
+      "declaration": "KMPaperCheck.remark114",
+      "challenge_file": "comparators/Challenge.lean",
+      "signature": "theorem remark114 {R : Rates} (hL : R.lattice = .halfLine)\n    (hA : AdmissibleRates R) {w : Measure ℝ} (hw : SpectralMeasureSpec R w)\n    {Iplus : ℝ} (hI : 0 < Iplus) (hS : w.support ⊆ Icc 0 Iplus)\n    (hP : LaurentPositive R hL Iplus) (t : ℝ) (ht : 0 ≤ t)\n    (p : Polynomial ℝ) (h₀ : p.eval 0 = 1)\n    (hn : ∀ n y, 0 ≤ mass R hL false w (fun x => Real.exp (-t*x)*p.eval x) n y) :\n    (fun n ν => mass R hL false w (fun x => Real.exp (-t*x)*p.eval x) n\n      (sourceOrdered R hL ν)) ∈ (originalCoherentClass hA.1 hL).extremePoints ℝ",
+      "signature_token_sha256": "3e34fea28f113bad33b3d18eee8b84d5b5e9aecb04af0f425a592779ca8ad7ce",
+      "status": "proved",
+      "external_hypotheses": "See CORRESPONDENCE.md and the explicit signature."
+    },
+    {
+      "declaration": "KMPaperCheck.remark114_factor",
+      "challenge_file": "comparators/Challenge.lean",
+      "signature": "theorem remark114_factor {R : Rates} (hL : R.lattice = .halfLine)\n    (hA : AdmissibleRates R) {w : Measure ℝ} (hw : SpectralMeasureSpec R w)\n    {Iplus : ℝ} (hI : 0 < Iplus) (hS : w.support ⊆ Icc 0 Iplus)\n    (hP : LaurentPositive R hL Iplus) (P : CoherentFactorLaw.Parameters R) :\n    (fun n ν => mass R hL false w (CoherentFactorLaw.multiplier P) n\n      (sourceOrdered R hL ν)) ∈ (originalCoherentClass hA.1 hL).extremePoints ℝ",
+      "signature_token_sha256": "090ab4a46afb694f28f813cdd74efed9ca2f861be648b81b8c1f8c772745e8a2",
+      "status": "proved",
+      "external_hypotheses": "See CORRESPONDENCE.md and the explicit signature."
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+error: Challenge and solution theorem statement do not match: 'KMPaperCheck.scaling_weak'
+Comparator exit status: 1

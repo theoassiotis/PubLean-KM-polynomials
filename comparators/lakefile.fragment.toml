@@ -1,0 +1,24 @@
+
+[[lean_lib]]
+name = "CheckVocabulary"
+srcDir = "comparators"
+
+[[lean_lib]]
+name = "Challenge"
+srcDir = "comparators"
+
+[[lean_lib]]
+name = "Solution"
+srcDir = "comparators"
+
+[[lean_lib]]
+name = "Core.Vocabulary"
+srcDir = "comparators"
+
+[[lean_lib]]
+name = "Core.Challenge"
+srcDir = "comparators"
+
+[[lean_lib]]
+name = "Core.Solution"
+srcDir = "comparators"
